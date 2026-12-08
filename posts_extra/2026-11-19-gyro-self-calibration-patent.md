@@ -3,6 +3,7 @@ title: "中科航芯把自校准写进陀螺专利，标定这笔债得重新算
 date: 2026-11-19T12:14:59+08:00
 slug: "gyro-self-calibration-patent"
 description: "封面：AI创作。人物情绪、陀螺形态与光线为概念化表达。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880058&idx=1&sn=2508e9e0cea8b727c8182679d1a670b4&chksm=bf9c8498910c8086f8da7655da3edd5e5fe4e4ca6e77c8ee98d66534cab3660990a649262d99"
 ---
 ![中科航芯自校准主题横屏封面：主人公抱着标定债账本质问谁来还](/images/wx/9661c4f2bac98b039b044d44e0df53b7.webp)
 

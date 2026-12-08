@@ -3,6 +3,7 @@ title: "昆泰芯KTO9348HI：五条码道读出一个绝对位置"
 date: 2026-12-01T15:03:40+08:00
 slug: "kto9348hi-five-code-tracks"
 description: "从五轨扫描拆解KTO9348HI的绝对位置架构，解释游标差拍、粗码道和后级解算的分工。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880086&idx=1&sn=8dc3c80f766d94a5548063232e99ef18&chksm=bf817f7fa1cb5a0ba9dc0db3dd7c0cbd60ff9eac3374921103a98008302f5bd871fb249ead68"
 ---
 上周，11月24日至26日，SPS在德国纽伦堡举行。昆泰芯的展台介绍里，光学编码器是重点之一。借这次展会，我想把其中一款产品拆开讲：KTO9348HI。
 

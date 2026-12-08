@@ -3,6 +3,7 @@ title: "“这个关节不到200牛米”——我先问，这个数是电流算
 date: 2026-12-02T11:24:01+08:00
 slug: "joint-export-torque-measured"
 description: "从maxon实际扭矩对象的千分比与电流换算，追到双编码器差角的时间误差，解释关节申报前为何先要厘清扭矩测量链。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880108&idx=1&sn=96e201b79d797913557d8639b0511395&chksm=bf0fe2e0f7d5ea2f8ac4db0dab1649460a37e95b52bf1d78aa06ba17606a80069179000ec629"
 ---
 微信公众号｜如是有为
 

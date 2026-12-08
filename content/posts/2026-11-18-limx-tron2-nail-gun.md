@@ -3,6 +3,7 @@ title: "逐际把上半身挂上工业臂：打完这一钉，先确认位置"
 date: 2026-11-18T10:57:28+08:00
 slug: "limx-tron2-nail-gun"
 description: "橙色工业臂的末端，挂着一具深灰色双臂躯干。大臂负责把它送到作业位置，小臂负责拿工具、扶材料。两套机器人配合，一边持板，一边操作钉枪。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880075&idx=1&sn=6cf39beef89399b5ba97e60c4a93fad1&chksm=bfa248d3e0148e028add81f3074341d499e67b7a9412423a8206996c0e0ed7b3ce489f25ba77"
 ---
 橙色工业臂的末端，挂着一具深灰色双臂躯干。大臂负责把它送到作业位置，小臂负责拿工具、扶材料。两套机器人配合，一边持板，一边操作钉枪。
 

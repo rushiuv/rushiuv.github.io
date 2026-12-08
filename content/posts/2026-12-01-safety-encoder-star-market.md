@@ -3,6 +3,7 @@ title: "一家编码器企业冲刺科创板，一只安全编码器到底替系
 date: 2026-12-01T13:07:51+08:00
 slug: "safety-encoder-star-market"
 description: "从WIN36S的单编码器安全反馈切入，讨论内部冗余、普通精度与安全位置误差，以及国产编码器交付边界的变化。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880117&idx=1&sn=2050e7c2befaaf5810c87900d9e6d6cf&chksm=bf0e137088c0b9787313bdfbca8c7a5cabc50f84933f5e4d74b67d6afb15c3b5ad4920400df4"
 ---
 微信公众号｜如是有为
 

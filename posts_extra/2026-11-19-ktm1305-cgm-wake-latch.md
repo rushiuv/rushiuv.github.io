@@ -3,6 +3,7 @@ title: "昆泰芯KTM1305：CGM贴片取出后唤醒，再把开机信号锁高"
 date: 2026-11-19T17:54:40+08:00
 slug: "ktm1305-cgm-wake-latch"
 description: "封面为AI概念创作。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880046&idx=1&sn=b069d0c18f8b3f8c48be50d5c592b1c1&chksm=bfec585c85e2e04a6c89546d837e0ad50266d77d05075fcc03f89c1c03960ffefb0537491459"
 ---
 ![KTM1305竖屏封面](/images/wx/2161b5beeeb993d8336852cf3839fb38.webp)
 

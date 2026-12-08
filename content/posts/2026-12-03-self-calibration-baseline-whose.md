@@ -3,6 +3,7 @@ title: "KTM5220 的 21 位和 KTH71 的 16 位都按同一个“一键自校准�
 date: 2026-12-03T17:55:08+08:00
 slug: "self-calibration-baseline-whose"
 description: "从SPS展出的磁编码器出发，对照六款器件的校准对象、运动条件与参数保存，给出一键自校准验收四问。"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880182&idx=1&sn=24babb034efa7ae372300d64be62cbbf&chksm=bfbdb463281cf2a2560fb71532cd9dbc962810c27acb5e9cab364c0ef1e68c18c0b3a937a47f"
 ---
 ![主人公在SPS展台查看演示设备，一键自校准，基准是谁的？](/images/wx/46fa186f9c5c448616c849d357b51654.webp)
 

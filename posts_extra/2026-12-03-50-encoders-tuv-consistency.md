@@ -3,6 +3,7 @@ title: "从昆泰芯SPS展台说起，读懂编码器背后的德国认证"
 date: 2026-12-03T18:30:12+08:00
 slug: "50-encoders-tuv-consistency"
 description: "德国纽伦堡的SPS展会刚刚结束。昆泰芯展台照片里，KTH71／KTH78旁边写着“Hall Encoder ICs”，也就是霍尔编码器芯片。KTH71的介绍上，还有两个醒目的词：High-precision、Self-c"
+original: "https://mp.weixin.qq.com/s?__biz=MjM5ODMyOTkyNA==&mid=2647880188&idx=1&sn=d1430d48d493397ddb4701546fa4c6d1&chksm=bfbe363ab5874b8014a924ae6fe1f0a6c92ad7487448aecadbec8e3387a87be99ea03fc9983f"
 ---
 ![50个编码器，谁签一致性？读懂德国认证](/images/wx/bb66d51d67171e053ae06ef58d142643.webp)
 
