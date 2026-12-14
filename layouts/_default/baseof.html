@@ -1,4 +1,4 @@
-{{ $isHub := or (in (slice "wiki-index" "basics-index" "portal-topics" "foc-index" "applications-index" "archives") .Layout) (and (eq .Data.Plural "companies") (eq .Kind "taxonomy")) }}
+{{ $isHub := or (in (slice "wiki-index" "basics-index" "portal-topics" "lab-index" "foc-index" "applications-index" "archives") .Layout) (and (eq .Data.Plural "companies") (eq .Kind "taxonomy")) }}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -25,6 +25,7 @@
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 {{ if .Params.model_card }}{{ $tv := substr (crypto.SHA256 (readFile "static/css/model-technical.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/model-technical.css" | relURL }}?v={{ $tv }}">{{ end }}
 {{ if .Params.foc }}<link rel="stylesheet" href="/css/foc.css?v={{ substr (crypto.SHA256 (readFile "static/css/foc.css")) 0 12 }}">{{ end }}
+{{ if eq .Section "tools" }}<link rel="stylesheet" href="/css/lab.css?v={{ substr (crypto.SHA256 (readFile "static/css/lab.css")) 0 12 }}">{{ end }}
 </head>
 <body{{ if .IsHome }} class="is-home"{{ else if $isHub }} class="is-hub"{{ end }}>
 <a class="skip-link" href="#main-content">跳到正文</a>
@@ -36,6 +37,7 @@
       <a href="{{ "/wiki/basics/" | relURL }}"{{ if or .Params.basic_entry (eq .Layout "basics-index") }} aria-current="page"{{ end }}>基础知识</a>
       <a href="{{ "/wiki/" | relURL }}"{{ if or (eq .Layout "wiki-index") (eq .Params.wiki_type "model") (eq .Data.Plural "models") }} aria-current="page"{{ end }}>型号资料</a>
       <a href="{{ "/applications/" | relURL }}"{{ if eq .Section "applications" }} aria-current="page"{{ end }}>应用场景</a>
+      <a href="/tools/"{{ if eq .Section "tools" }} aria-current="page"{{ end }}>工程工具</a>
       <a href="{{ "/topics/" | relURL }}"{{ if or (eq .Section "topics") .Params.engineering_entry (eq .Layout "engineering-index") }} aria-current="page"{{ end }}>技术专题</a>
       <a href="{{ "/companies/" | relURL }}"{{ if eq .Data.Plural "companies" }} aria-current="page"{{ end }}>公司品牌</a>
       <a href="{{ "/archives/" | relURL }}"{{ if or (eq .Layout "archives") (eq .Section "posts") }} aria-current="page"{{ end }}>博客</a>

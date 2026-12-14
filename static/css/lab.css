@@ -1,0 +1,42 @@
+.lab { padding:32px 0 56px; color:var(--ink); }
+.lab h1 { margin:14px 0 8px; font-size:clamp(28px,3.6vw,44px); line-height:1.35; }
+.lab p { color:var(--ink-2); line-height:1.85; }
+.lab .lab-back { font-size:14px; }
+.instruments { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:28px; }
+.instruments a, .bench, #comparison table { border:1px solid var(--line); background:var(--paper,#fffefa); }
+.instruments a { color:var(--ink); border-radius:15px; overflow:hidden; transition:border-color .2s; }
+.instruments a:hover { border-color:#126d71; text-decoration:none; }
+.lab canvas { display:block; width:100%; height:auto; }
+.instruments h2 { margin:18px 16px 8px; font-size:18px; line-height:1.45; }
+.instruments h2 span { color:#126d71; }
+.instruments p { margin:0 16px 22px; font-size:14px; }
+.bench { display:grid; grid-template-columns:minmax(245px,32%) 1fr; margin:26px 0; border-radius:18px; overflow:hidden; }
+#inputs, .readings { min-width:0; padding:clamp(16px,3vw,34px); }
+#inputs { background:#f1f2e9; }
+.lab label, #results span { display:block; font-size:14px; line-height:1.6; }
+.lab input, .lab select { display:block; width:100%; min-width:0; box-sizing:border-box; padding:9px; margin:5px 0 14px; border:1px solid #adbdb9; border-radius:7px; font-family:inherit; font-size:16px; background:#fffefa; color:#183744; accent-color:#126d71; }
+.lab button { border:1px solid #245a76; padding:10px 18px; border-radius:24px; font-size:15px; background:#245a76; color:white; cursor:pointer; }
+#inputs button { background:transparent; color:#245a76; }
+.lab button:disabled { opacity:.5; cursor:default; }
+#results { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:14px; overflow-wrap:anywhere; }
+#results strong { display:block; color:#126460; font-size:clamp(18px,1.7vw,24px); font-variant-numeric:tabular-nums; }
+#plot { margin:24px 0; }
+#plot svg { display:block; margin:auto; width:min(100%,380px); height:auto; background:white; }
+#picks { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+#comparison { overflow:auto; max-height:68vh; }
+#comparison table { width:100%; border-spacing:0; font-size:14px; line-height:1.65; }
+#comparison td, #comparison th { padding:12px; border-bottom:1px solid var(--line); text-align:left; min-width:165px; vertical-align:top; }
+#comparison th { background:#eef3ed; }
+#comparison tr th:first-child { min-width:90px; max-width:150px; position:sticky; left:0; }
+#comparison thead th { position:sticky; top:0; z-index:1; }
+#comparison thead th:first-child { z-index:2; }
+.lab-notes { max-width:780px; margin-top:32px; }
+@media(max-width:1040px){.instruments { grid-template-columns:repeat(2,minmax(0,1fr)); }}
+@media(max-width:720px){
+  .bench { grid-template-columns:1fr; }
+  #fields,#picks { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 12px; }
+  .lab label { min-width:0; }
+  #plot canvas { min-width:460px; }
+  #plot { overflow:auto; }
+}
+@media(max-width:520px){.instruments { grid-template-columns:1fr; }}

@@ -1,0 +1,28 @@
+{{ define "main" }}
+<article class="lab" data-tool="{{ .Params.instrument }}">
+  <a class="lab-back" href="/tools/">← 工程工具</a>
+  <h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+  <noscript>计算与绘图需要启用 JavaScript。</noscript>
+  {{ if eq .Params.instrument "compare" }}
+    {{ $models := slice }}
+    {{ range where site.Pages "Params.wiki_type" "model" }}
+      {{ if and .File (not .Params.redirect_to) (findRE "(?m)^\\|[^|\\n]+\\|[^|\\n]+\\|[ \\t]*\\r?\\n\\|[ :\\-]+\\|[ :\\-]+\\|" .RawContent) }}
+        {{ $models = $models | append (dict "title" .Title "url" .RelPermalink "key" .File.ContentBaseName "source" (.Params.datasheet_url | default .Params.official_url) ) }}
+      {{ end }}
+    {{ end }}
+    <script type="application/json" id="catalog">{{ $models | jsonify | safeJS }}</script>
+    <form id="picks"></form><div id="comparison" aria-live="polite"></div>
+  {{ else }}
+    <div class="bench">
+      <form id="inputs"><div id="fields"></div><button type="reset">恢复示例</button></form>
+      <section class="readings">
+        <div id="results" aria-live="polite"></div>
+        <div id="plot"></div>
+        <button id="export" type="button">下载曲线 CSV</button>
+      </section>
+    </div>
+  {{ end }}
+  <section class="content lab-notes"><h2>计算依据与适用范围</h2>{{ .Content }}</section>
+</article>
+{{ partial "lab-script.html" . }}
+{{ end }}

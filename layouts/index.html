@@ -77,6 +77,9 @@
 {{ range where site.RegularPages "Params.basic_entry" true }}{{ $page := . }}{{ $keywords := slice .Params.basic_group }}{{ range site.Data.reference_coverage.basics }}{{ if eq .slug $page.File.ContentBaseName }}{{ $keywords = $keywords | append .topic }}{{ end }}{{ end }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "basic" "keywords" (delimit $keywords " ")) }}{{ end }}
 {{ range where site.RegularPages "Params.application_entry" true }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "application" "keywords" (printf "%s %s" .Params.application_group (.Params.reference_topic | default ""))) }}{{ end }}
 {{ range where site.RegularPages "Params.engineering_entry" true }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" (printf "%s %s" .Params.guide_group (delimit (.Params.keywords | default slice) " "))) }}{{ end }}
+{{ range where site.RegularPages "Section" "tools" }}
+  {{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" "工程工具 计算器 仿真") }}
+{{ end }}
 {{ range where site.Pages "Params.foc" true }}
   {{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" "FOC 教程 磁场定向控制") }}
 {{ end }}

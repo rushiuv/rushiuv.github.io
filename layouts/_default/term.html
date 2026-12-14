@@ -29,7 +29,7 @@
     {{ partial "engineering-backlinks.html" . }}
     {{ partial "model-family.html" . }}
     {{ partial "wiki-relations.html" . }}
-    {{ if .Params.model_card }}<nav class="model-basic-links" aria-label="参数基础知识"><span>看懂参数</span><a href="{{ "wiki/basics/resolution-accuracy/" | relURL }}">分辨率与精度</a><a href="{{ "wiki/basics/latency/" | relURL }}">延迟与带宽</a><a href="{{ "wiki/basics/interfaces/" | relURL }}">输出接口</a></nav>{{ end }}
+    {{ if .Params.model_card }}<nav class="model-basic-links" aria-label="参数基础知识"><span>看懂参数</span>{{ if and .File (findRE "(?m)^\\|[^|\\n]+\\|[^|\\n]+\\|[ \\t]*\\r?\\n\\|[ :\\-]+\\|[ :\\-]+\\|" .RawContent) }}<a href="/tools/compare/#model={{ .File.ContentBaseName | urlquery }}">加入参数对比</a>{{ end }}<a href="{{ "wiki/basics/resolution-accuracy/" | relURL }}">分辨率与精度</a><a href="{{ "wiki/basics/latency/" | relURL }}">延迟与带宽</a><a href="{{ "wiki/basics/interfaces/" | relURL }}">输出接口</a></nav>{{ end }}
     {{ else }}
     <p class="wiki-return"><a href="{{ .RelPermalink }}">← 返回 {{ .Title }} 词条正文</a></p>
     {{ end }}

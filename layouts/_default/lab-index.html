@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="hub-directory lab">
+  <header class="lab-title"><p class="portal-overline">ENGINEERING / 编码器设计与验证</p><h1 class="page-title">工程工具</h1></header>
+  <div class="instruments">
+    {{ range .RegularPages.ByWeight }}
+    <a href="{{ .RelPermalink }}">
+      <canvas width="480" height="154" aria-hidden="true" data-preview="{{ .Params.instrument }}"></canvas>
+      <h2>{{ .Title }} <span>↗</span></h2><p>{{ .Description }}</p>
+    </a>
+    {{ end }}
+  </div>
+</section>
+{{ partial "lab-script.html" . }}
+{{ end }}
