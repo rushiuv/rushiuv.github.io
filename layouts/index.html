@@ -49,6 +49,7 @@
 
 <section class="home-section" id="topics">
   <header class="home-section-head"><div><p class="home-overline">EXPLORE / 技术方向</p><h2>你正在研究什么？</h2></div><a href="{{ "topics/" | relURL }}">全部专题 <span>↗</span></a></header>
+  {{ partial "foc-entry.html" . }}
   <div class="home-topics">{{ range site.Data.portal.topics }}{{ $item := . }}{{ range site.Taxonomies.tags.ByCount }}{{ if eq .Page.LinkTitle $item.tag }}<a class="home-topic" href="{{ .Page.RelPermalink }}">{{ $topicArt := index (dict "磁编码器" "magnetic" "电感编码器" "inductive" "光电编码器" "optical" "编码器接口" "interface" "非线性校准" "calibration" "机器人关节" "robot") $item.tag }}<span class="home-topic-visual"><img src="{{ printf "images/editorial/topic-%s-20261025.webp" $topicArt | relURL }}" width="1254" height="1254" loading="lazy" decoding="async" alt="{{ $item.title }}主题插画"><span class="home-topic-number">{{ $item.number }}</span></span><div><h3>{{ $item.title }} <b>↗</b></h3><p>{{ $item.desc }}</p><span class="home-topic-meta">{{ .Count }} 篇文章 <i>·</i> {{ $item.short }}</span></div></a>{{ end }}{{ end }}{{ end }}</div>
 </section>
 
@@ -76,6 +77,9 @@
 {{ range where site.RegularPages "Params.basic_entry" true }}{{ $page := . }}{{ $keywords := slice .Params.basic_group }}{{ range site.Data.reference_coverage.basics }}{{ if eq .slug $page.File.ContentBaseName }}{{ $keywords = $keywords | append .topic }}{{ end }}{{ end }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "basic" "keywords" (delimit $keywords " ")) }}{{ end }}
 {{ range where site.RegularPages "Params.application_entry" true }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "application" "keywords" (printf "%s %s" .Params.application_group (.Params.reference_topic | default ""))) }}{{ end }}
 {{ range where site.RegularPages "Params.engineering_entry" true }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" (printf "%s %s" .Params.guide_group (delimit (.Params.keywords | default slice) " "))) }}{{ end }}
+{{ range where site.Pages "Params.foc" true }}
+  {{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" "FOC 教程 磁场定向控制") }}
+{{ end }}
 <script type="application/json" id="portal-search-data">{{ $index | jsonify | safeJS }}</script>
 <script src="{{ "js/portal.js" | relURL }}?v={{ readFile "static/js/portal.js" | crypto.SHA256 | truncate 12 "" }}" defer></script>
 {{ end }}

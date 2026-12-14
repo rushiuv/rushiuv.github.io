@@ -1,3 +1,6 @@
+{{ if and (eq .Params.wiki_type "model") (eq .Title "KTH7812") }}
+<section class="guide-backlinks"><h2>动手接线与调试</h2><div class="guide-link-list"><a href="/topics/foc/kth7812/">FOC 实操 · 从 SPI 读角到电流环与速度环 →</a></div></section>
+{{ end }}
 {{ $page := . }}{{ $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) }}{{ $links := slice }}
 {{ if .Params.related_guides }}{{ range .Params.related_guides }}{{ with site.GetPage (printf "/topics/guides/%s" .) }}{{ $links = $links | append . }}{{ else }}{{ errorf "Missing related method %s in %s" . $page.File.Path }}{{ end }}{{ end }}
 {{ else }}{{ range where site.RegularPages "Params.engineering_entry" true }}{{ $match := false }}{{ if $page.Params.basic_entry }}{{ $match = in (.Params.related_basics | default slice) $slug }}{{ else if eq $page.Section "applications" }}{{ $match = in (.Params.related_applications | default slice) $slug }}{{ else if eq $page.Params.wiki_type "model" }}{{ $match = in (.Params.related_model_slugs | default slice) $slug }}{{ end }}{{ if $match }}{{ $links = $links | append . }}{{ end }}{{ end }}{{ end }}

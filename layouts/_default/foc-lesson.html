@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ $course := .Parent }}
+<div class="basic-layout engineering-layout foc-reader">
+  <aside class="basic-sidebar">
+    <a class="basic-back" href="{{ $course.RelPermalink }}">← 有感 FOC 教程</a>
+    <nav aria-label="课程目录">
+      {{ range $course.RegularPages.ByWeight }}
+        <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ printf "%02d" .Weight }}　{{ .Title }}</a>
+      {{ end }}
+    </nav>
+  </aside>
+  <article class="basic-article engineering-article">
+    <header><p class="basics-kicker">FOC 教程 / 第 {{ .Weight }} 章 · {{ .Params.stage }}</p>
+      <h1>{{ .Title }}</h1><p class="basic-deck">{{ .Description }}</p>
+    </header>
+    {{ if .Fragments.Headings }}<aside class="basic-toc"><p class="basic-toc-title">本章目录</p>{{ .TableOfContents }}</aside>{{ end }}
+    <div class="content">{{ .Content | replaceRE "<table>" "<div class='guide-table-scroll'><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}</div>
+    <nav class="basic-related" aria-label="章节导航">
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}">← 上一章　{{ .Title }}</a>{{ end }}
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">下一章　{{ .Title }} →</a>{{ end }}
+      <a href="{{ $course.RelPermalink }}">全部章节 ↗</a>
+    </nav>
+    {{ partial "foc-files.html" . }}
+  </article>
+</div>
+{{ end }}

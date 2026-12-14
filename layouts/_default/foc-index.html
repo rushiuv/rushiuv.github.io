@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="hub-directory hub-directory-topics foc-hub">
+  <header class="topic-hub-hero">
+    <div>
+      <a class="portal-overline" href="/topics/">← 技术专题 / 系列教程</a>
+      <h1 class="page-title">{{ .Title }}</h1>
+      <p class="content">{{ .Description }}</p>
+      <div class="foc-actions"><a class="btn" href="system/">从第一章开始 →</a><a class="btn ghost" href="kth7812/">KTH7812 台架实操 ↗</a></div>
+    </div>
+    <figure><img src="/images/editorial/chromeos-industrial-20261018.webp" alt="工业控制与位置反馈应用" fetchpriority="high"></figure>
+  </header>
+  {{ $course := . }}
+  {{ range slice "从电机到旋转磁场" "从电流到位置" "从读角到实测" }}
+    <section class="foc-stage">
+      <h2>{{ . }}</h2>
+      {{ range where $course.RegularPages.ByWeight "Params.stage" . }}
+        <a href="{{ .RelPermalink }}"><span>{{ printf "%02d" .Weight }}</span><div><h3>{{ .Title }}</h3><p>{{ .Description }}</p></div><b aria-hidden="true">→</b></a>
+      {{ end }}
+    </section>
+  {{ end }}
+  {{ partial "foc-files.html" . }}
+  <details class="content"><summary>课程参考资料与适用范围</summary>{{ .Content }}</details>
+</div>
+{{ end }}

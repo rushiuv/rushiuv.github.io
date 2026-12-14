@@ -1,0 +1,20 @@
+.foc-actions { display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin:24px 0; }
+.foc-stage { max-width:920px; margin:0 auto 42px; }
+.foc-stage h2 { font-size:1.45rem; }
+.foc-stage a { display:grid; grid-template-columns:2.3em 1fr auto; gap:12px; align-items:baseline; padding:19px 8px; border-top:1px solid var(--line); color:var(--ink); }
+.foc-stage h3 { font-size:1.1rem; margin:0; }
+.foc-stage p { color:var(--ink-2); font-size:.94rem; margin:.3em 0 0; line-height:1.75; }
+.foc-stage a span { font:600 1rem var(--mono); color:var(--teal); }
+.foc-stage a:hover { text-decoration:none; background:var(--teal-soft); }
+.foc-reader article { min-width:0; }
+.foc-reader .content figure { margin:2em 0; }
+.foc-reader .content figure img { display:block; margin:auto; width:auto; max-width:100%; height:auto; border-radius:10px; }
+.foc-reader figcaption { text-align:center; color:var(--ink-2); font-size:.87rem; margin-top:10px; }
+.foc-reader math[display=block], .foc-reader .highlight { max-width:100%; overflow-x:auto; }
+.foc-reader .guide-table-scroll { overflow-x:auto; }
+.foc-reader .guide-table-scroll table { min-width:34rem; }
+@media(max-width:900px) {
+  .foc-reader .basic-sidebar { display:block; position:static; max-height:none; padding-bottom:0; }
+  .foc-reader .basic-sidebar nav { display:none; }
+  .foc-stage a { gap:6px; grid-template-columns:1.65em 1fr auto; }
+}
