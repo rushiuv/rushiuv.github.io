@@ -1,10 +1,24 @@
 {{ define "main" }}
 <div class="hub-directory hub-directory-topics">
 <header class="topic-hub-hero">
-  <div><p class="portal-overline">FIELD GUIDE / 研发与应用</p><h1 class="page-title">{{ .Title }}</h1><div class="content">{{ .Content }}</div><div class="topic-hub-stats"><span><strong>06</strong> 条问题导读</span><span><strong>12</strong> 篇精选阅读</span><span><strong>{{ len (where site.Pages "Params.topic_guide" true) }}</strong> 个主题档案</span><span><strong>{{ len (where site.RegularPages "Params.engineering_entry" true) }}</strong> 篇专题方法</span></div></div>
-  <figure><img src="{{ "images/editorial/chromeos-signals-20261018.webp" | relURL }}" alt="位置反馈信号与工程阅读的轻漫画场景插画" width="1536" height="1024" fetchpriority="high"><figcaption>问题 → 阅读路径 → 算与测</figcaption></figure>
+  <div>
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with site.GetPage "/topics/foc" }}
+    <p class="portal-overline">系列教程 / 共 {{ len .RegularPages }} 章</p>
+    <h2><a href="{{ .RelPermalink }}">有感 FOC 教程</a></h2>
+    <p class="content">从磁编码器读角开始，跟着一台七对极电机学换相，调好电流环、速度环和位置环。</p>
+    <div class="topics-course-actions">
+      <a class="btn" href="{{ .RelPermalink }}">进入 FOC 教程 →</a>
+      <a class="btn ghost" href="/topics/foc/kth7812/">KTH7812 台架实操 ↗</a>
+    </div>
+    {{ end }}
+  </div>
+  <figure><a href="/topics/foc/"><img src="/images/editorial/chromeos-industrial-20261018.webp" alt="打开有感 FOC 教程目录" width="1536" height="1024" fetchpriority="high"></a></figure>
 </header>
-{{ partial "foc-entry.html" . }}
+<div class="topics-browse">
+  <h2>按工程问题查找</h2>
+  <a href="#methods">方法、算例与验证 ↓</a>
+</div>
 <nav class="topic-hub-nav" aria-label="选择工程问题">{{ range site.Data.topic_paths.tracks }}<a href="#{{ .id }}"><span>{{ .number }}</span>{{ .title }}<b aria-hidden="true">↓</b></a>{{ end }}</nav>
 {{ with site.GetPage "/posts/2026-10-18-kth7111-1us-vs-510us.md" }}
 <aside class="topic-spotlight"><div><p class="portal-overline">先读这一篇 / 动态响应</p><h2>1 μs更新，为什么滤波时间常数却有510 μs？</h2><p>先把更新周期、数据年龄与动态响应分开，后面的选型、接口和双编码器问题才有共同的时间基准。</p></div><a class="btn" href="{{ .RelPermalink }}">从具体型号读起 <span aria-hidden="true">↗</span></a></aside>

@@ -79,3 +79,15 @@
 @media(max-width:1000px) { .hub-directory .basics-hero { padding:30px 28px; } }
 @media(max-width:700px) { .hub-directory .basics-hero { padding:26px 22px; } }
 @media(max-width:370px) { .hub-directory .basics-hero { padding:24px 20px; } }
+
+/* 技术专题首屏的系列课程入口 */
+.topics-course-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.topic-hub-hero:has(.topics-course-actions) h2 { margin:8px 0; font-size:clamp(24px,2.2vw,32px); }
+.topic-hub-hero:has(.topics-course-actions) h2 a { color:var(--hub-ink); }
+.topic-hub-hero:has(.topics-course-actions) .page-title { margin:0 0 24px; }
+@media (max-width:700px) {
+  .hub-directory .topic-hub-hero:has(.topics-course-actions) > figure { display:none; }
+  .topics-course-actions { gap:10px; }
+}
+.topics-browse { display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; justify-content:space-between; margin:24px 0; }
+.topics-browse h2 { margin:0; font-size:23px; }
