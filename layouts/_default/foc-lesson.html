@@ -20,6 +20,14 @@
       {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">下一章　{{ .Title }} →</a>{{ end }}
       <a href="{{ $course.RelPermalink }}">全部章节 ↗</a>
     </nav>
+    {{ if eq .File.ContentBaseName "encoders" }}
+    <nav class="basic-related" aria-label="编码器型号资料">
+      <h2>查型号和手册</h2>
+      {{ range slice "kth7812" "kth7824" "ktm5200" "kth7111" }}
+        {{ with site.GetPage (printf "/models/%s" .) }}<a href="{{ .RelPermalink }}">{{ .Title }} ↗</a>{{ end }}
+      {{ end }}
+    </nav>
+    {{ end }}
     {{ partial "foc-files.html" . }}
   </article>
 </div>

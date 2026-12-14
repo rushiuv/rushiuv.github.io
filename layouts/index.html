@@ -15,7 +15,7 @@
     </div>
     <div class="home-art-shell"><a class="home-hero-art" href="{{ "wiki/basics/" | relURL }}" aria-label="从编码器基础知识开始阅读"><span class="art-register" aria-hidden="true"></span><span class="art-caption" aria-hidden="true"><span>POSITION FEEDBACK</span><span>器件 · 磁路 · 信号链</span></span><img src="{{ "images/editorial/chromeos-home-20261018.webp" | relURL }}" alt="轻漫画工程场景：工程师比较电机、芯片与笔记，非安装示意图" width="1536" height="1024" loading="eager" fetchpriority="high"><span class="home-art-foot"><span>从器件到系统</span>{{ partial "home-mark.html" "signal" }}<span aria-hidden="true">↗</span></span></a></div>
   </div>
-  <div class="wrap"><div class="home-models"><span class="home-models-label">常用型号</span><div>{{ range $name := slice "KTM5300" "MT6835" "AS5047P" "KTM5900" "iC-MU" }}{{ range site.Taxonomies.models.ByCount }}{{ if eq .Page.LinkTitle $name }}<a href="{{ .Page.RelPermalink }}"><strong>{{ $name }}</strong><span>{{ .Count }} 篇</span><b aria-hidden="true">↗</b></a>{{ end }}{{ end }}{{ end }}</div><a class="home-models-all" href="{{ "wiki/" | relURL }}?kind=model">全部型号 →</a></div></div>
+  <div class="wrap"><div class="home-models"><span class="home-models-label">常用型号</span><div>{{ range $name := slice "KTM5300" "MT6835" "AS5047P" "KTM5900" "iC-MU" }}{{ range site.Taxonomies.models.ByCount }}{{ if eq .Page.LinkTitle $name }}<a href="{{ .Page.RelPermalink }}"><strong>{{ $name }}</strong><span>{{ .Count }} 篇</span><b aria-hidden="true">↗</b></a>{{ end }}{{ end }}{{ end }}</div><a class="home-models-all" href="{{ "wiki/" | relURL }}">全部型号 →</a></div></div>
 </section>
 {{ end }}
 
