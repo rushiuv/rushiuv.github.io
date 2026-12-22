@@ -99,3 +99,4 @@ y[n]=b\,x[n]+b\,x[n-1]+p\,y[n-1]
 - [2019 · 十　冲激响应不变法的截止误差](/wiki/basics/signal-processing/2019-10/)
 - [2021 · 十　把一阶模拟高通的半功率点放到 π/3](/wiki/basics/signal-processing/2021-10/)
 - [2023 · 十　滑动求和与 Kaiser 低通的设计自由度](/wiki/basics/signal-processing/2023-10/)
+- [2020 · 六·5　高通滤波器的实现方法](/wiki/basics/signal-processing/2020-06-05/)

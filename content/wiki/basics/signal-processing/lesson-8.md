@@ -70,8 +70,8 @@ e^{-j5.6\omega}e^{-j0.4\omega}=e^{-j6\omega}
 
 - [2019 · 九　哪些蝶形级会出现 W₃₂⁶](/wiki/basics/signal-processing/2019-09/)
 - [2020 · 七　把窄带谱放大五倍再做 DFT](/wiki/basics/signal-processing/2020-07/)
-- [2021 · 六　五个选择题串起变采样与抽取](/wiki/basics/signal-processing/2021-06/)
-- [2022 · 六　相位失真、混叠与重叠保留法](/wiki/basics/signal-processing/2022-06/)
 - [2022 · 七　相同的 X(2ω) 为什么产生不同序列](/wiki/basics/signal-processing/2022-07/)
 - [2023 · 四　用两路抽取的相位找回十二个频点](/wiki/basics/signal-processing/2023-04/)
 - [2023 · 八　怎样补上 0.4 个采样周期](/wiki/basics/signal-processing/2023-08/)
+- [2018 · 一·15　插值与输出采样周期](/wiki/basics/signal-processing/2018-01-15/)
+- [2021 · 六·2　升八倍再抽三倍的带宽](/wiki/basics/signal-processing/2021-06-02/)

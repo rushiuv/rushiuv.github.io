@@ -2,7 +2,7 @@
  "stats": {
   "questions": 83,
   "years": 10,
-  "topics": 18,
+  "topics": 25,
   "diagrams": 18
  },
  "years": [
@@ -269,7 +269,7 @@
     {
      "no": "一",
      "title": "二十个判断与短算题逐项拆解",
-     "topics": "LTI 系统的两种描述 / DTFT 与 DFT 的采样关系 / 窗函数法设计 FIR",
+     "topics": "20 个独立小问",
      "url": "/wiki/basics/signal-processing/2018-01/",
      "source_pages": "原册第 16、17、18 页"
     },
@@ -368,7 +368,7 @@
     {
      "no": "六",
      "title": "自相关、全通补偿与 FFT 记录长度",
-     "topics": "全通、镜像零点与最小相位 / DTFT 与 DFT 的采样关系",
+     "topics": "5 个独立小问",
      "url": "/wiki/basics/signal-processing/2019-06/",
      "source_pages": "原册第 23、24 页"
     },
@@ -446,7 +446,7 @@
     {
      "no": "六",
      "title": "数字频率折回、循环移位与高通选择",
-     "topics": "DTFT 与 DFT 的采样关系 / 四类广义线性相位 FIR",
+     "topics": "5 个独立小问",
      "url": "/wiki/basics/signal-processing/2020-06/",
      "source_pages": "原册第 27、28 页"
     },
@@ -524,7 +524,7 @@
     {
      "no": "六",
      "title": "五个选择题串起变采样与抽取",
-     "topics": "抽取、内插与有理倍变采样率 / 基 2 FFT 蝶形",
+     "topics": "5 个独立小问",
      "url": "/wiki/basics/signal-processing/2021-06/",
      "source_pages": "原册第 31、32 页"
     },
@@ -560,7 +560,7 @@
     {
      "no": "六",
      "title": "相位失真、混叠与重叠保留法",
-     "topics": "线性卷积与循环卷积 / 抽取、内插与有理倍变采样率",
+     "topics": "4 个独立小问",
      "url": "/wiki/basics/signal-processing/2022-06/",
      "source_pages": "原册第 34 页"
     },
@@ -638,7 +638,7 @@
     {
      "no": "七",
      "title": "自相关、车轮倒转和六点移位",
-     "topics": "实序列 DFT 的对称性 / 采样与频谱周期延拓",
+     "topics": "4 个独立小问",
      "url": "/wiki/basics/signal-processing/2023-07/",
      "source_pages": "原册第 38 页"
     },
@@ -671,7 +671,7 @@
  "topics": [
   {
    "name": "极点位置与时域波形",
-   "count": 12,
+   "count": 13,
    "pages": [
     {
      "year": 2014,
@@ -702,6 +702,12 @@
      "year": 2018,
      "no": "四",
      "url": "/wiki/basics/signal-processing/2018-04/"
+    },
+    {
+     "year": 2018,
+     "no": "一·8",
+     "url": "/wiki/basics/signal-processing/2018-01-08/",
+     "title": "差分方程的交替稳态"
     },
     {
      "year": 2019,
@@ -778,7 +784,7 @@
   },
   {
    "name": "ROC、因果性与稳定性",
-   "count": 15,
+   "count": 17,
    "pages": [
     {
      "year": 2014,
@@ -819,6 +825,18 @@
      "year": 2018,
      "no": "五",
      "url": "/wiki/basics/signal-processing/2018-05/"
+    },
+    {
+     "year": 2018,
+     "no": "一·1",
+     "url": "/wiki/basics/signal-processing/2018-01-01/",
+     "title": "因果性的时间判据"
+    },
+    {
+     "year": 2018,
+     "no": "一·11",
+     "url": "/wiki/basics/signal-processing/2018-01-11/",
+     "title": "从反馈框图判断稳定性"
     },
     {
      "year": 2019,
@@ -895,7 +913,7 @@
   },
   {
    "name": "采样与频谱周期延拓",
-   "count": 10,
+   "count": 12,
    "pages": [
     {
      "year": 2014,
@@ -933,9 +951,21 @@
      "url": "/wiki/basics/signal-processing/2018-03/"
     },
     {
+     "year": 2020,
+     "no": "六·1",
+     "url": "/wiki/basics/signal-processing/2020-06-01/",
+     "title": "数字频率的主值区间"
+    },
+    {
      "year": 2021,
      "no": "五",
      "url": "/wiki/basics/signal-processing/2021-05/"
+    },
+    {
+     "year": 2022,
+     "no": "六·2",
+     "url": "/wiki/basics/signal-processing/2022-06-02/",
+     "title": "卷积、平方与混叠"
     },
     {
      "year": 2023,
@@ -944,14 +974,15 @@
     },
     {
      "year": 2023,
-     "no": "七",
-     "url": "/wiki/basics/signal-processing/2023-07/"
+     "no": "七·3",
+     "url": "/wiki/basics/signal-processing/2023-07-03/",
+     "title": "车轮倒转与时间采样"
     }
    ]
   },
   {
    "name": "调制与频谱搬移",
-   "count": 9,
+   "count": 10,
    "pages": [
     {
      "year": 2014,
@@ -972,6 +1003,12 @@
      "year": 2018,
      "no": "三",
      "url": "/wiki/basics/signal-processing/2018-03/"
+    },
+    {
+     "year": 2018,
+     "no": "一·6",
+     "url": "/wiki/basics/signal-processing/2018-01-06/",
+     "title": "余弦调制与双边指数谱"
     },
     {
      "year": 2019,
@@ -1002,7 +1039,7 @@
   },
   {
    "name": "全通、镜像零点与最小相位",
-   "count": 5,
+   "count": 7,
    "pages": [
     {
      "year": 2014,
@@ -1020,9 +1057,22 @@
      "url": "/wiki/basics/signal-processing/2017-02/"
     },
     {
+     "year": 2018,
+     "no": "一·7",
+     "url": "/wiki/basics/signal-processing/2018-01-07/",
+     "title": "最小相位系统的零极点"
+    },
+    {
+     "year": 2018,
+     "no": "一·13",
+     "url": "/wiki/basics/signal-processing/2018-01-13/",
+     "title": "稳定的幅度均衡器"
+    },
+    {
      "year": 2019,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2019-06/"
+     "no": "六·3",
+     "url": "/wiki/basics/signal-processing/2019-06-03/",
+     "title": "全通级联与零点反射"
     },
     {
      "year": 2020,
@@ -1033,7 +1083,7 @@
   },
   {
    "name": "C/D—离散系统—D/C 等效链",
-   "count": 6,
+   "count": 8,
    "pages": [
     {
      "year": 2014,
@@ -1051,6 +1101,12 @@
      "url": "/wiki/basics/signal-processing/2018-07/"
     },
     {
+     "year": 2018,
+     "no": "一·14",
+     "url": "/wiki/basics/signal-processing/2018-01-14/",
+     "title": "抗混叠与重建的测量点"
+    },
+    {
      "year": 2019,
      "no": "十",
      "url": "/wiki/basics/signal-processing/2019-10/"
@@ -1061,6 +1117,12 @@
      "url": "/wiki/basics/signal-processing/2020-04/"
     },
     {
+     "year": 2020,
+     "no": "六·2",
+     "url": "/wiki/basics/signal-processing/2020-06-02/",
+     "title": "模拟与数字角频率换算"
+    },
+    {
      "year": 2023,
      "no": "八",
      "url": "/wiki/basics/signal-processing/2023-08/"
@@ -1069,7 +1131,7 @@
   },
   {
    "name": "线性卷积与循环卷积",
-   "count": 5,
+   "count": 7,
    "pages": [
     {
      "year": 2014,
@@ -1092,15 +1154,28 @@
      "url": "/wiki/basics/signal-processing/2018-02/"
     },
     {
+     "year": 2018,
+     "no": "一·2",
+     "url": "/wiki/basics/signal-processing/2018-01-02/",
+     "title": "单位脉冲与卷积"
+    },
+    {
+     "year": 2018,
+     "no": "一·16",
+     "url": "/wiki/basics/signal-processing/2018-01-16/",
+     "title": "两种长度的循环卷积"
+    },
+    {
      "year": 2022,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2022-06/"
+     "no": "六·4",
+     "url": "/wiki/basics/signal-processing/2022-06-04/",
+     "title": "重叠保留法的有效输出"
     }
    ]
   },
   {
    "name": "基 2 FFT 蝶形",
-   "count": 10,
+   "count": 13,
    "pages": [
     {
      "year": 2014,
@@ -1128,6 +1203,12 @@
      "url": "/wiki/basics/signal-processing/2018-08/"
     },
     {
+     "year": 2018,
+     "no": "一·18",
+     "url": "/wiki/basics/signal-processing/2018-01-18/",
+     "title": "偶数频点与半段配对"
+    },
+    {
      "year": 2019,
      "no": "九",
      "url": "/wiki/basics/signal-processing/2019-09/"
@@ -1139,13 +1220,26 @@
     },
     {
      "year": 2021,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2021-06/"
+     "no": "六·3",
+     "url": "/wiki/basics/signal-processing/2021-06-03/",
+     "title": "由全长变换恢复偶数拍"
+    },
+    {
+     "year": 2021,
+     "no": "六·4",
+     "url": "/wiki/basics/signal-processing/2021-06-04/",
+     "title": "奇数频点为零的时域条件"
     },
     {
      "year": 2022,
      "no": "九",
      "url": "/wiki/basics/signal-processing/2022-09/"
+    },
+    {
+     "year": 2022,
+     "no": "六·3",
+     "url": "/wiki/basics/signal-processing/2022-06-03/",
+     "title": "32 点 FFT 的倒位序"
     },
     {
      "year": 2023,
@@ -1156,7 +1250,7 @@
   },
   {
    "name": "双线性变换与预畸变",
-   "count": 6,
+   "count": 7,
    "pages": [
     {
      "year": 2014,
@@ -1184,6 +1278,12 @@
      "url": "/wiki/basics/signal-processing/2019-10/"
     },
     {
+     "year": 2020,
+     "no": "六·5",
+     "url": "/wiki/basics/signal-processing/2020-06-05/",
+     "title": "高通滤波器的实现方法"
+    },
+    {
      "year": 2021,
      "no": "十",
      "url": "/wiki/basics/signal-processing/2021-10/"
@@ -1192,12 +1292,18 @@
   },
   {
    "name": "滤波器指标与参数",
-   "count": 2,
+   "count": 3,
    "pages": [
     {
      "year": 2014,
      "no": "八",
      "url": "/wiki/basics/signal-processing/2014-08/"
+    },
+    {
+     "year": 2018,
+     "no": "一·20",
+     "url": "/wiki/basics/signal-processing/2018-01-20/",
+     "title": "从幅度误差换算阻带衰减"
     },
     {
      "year": 2023,
@@ -1242,11 +1348,6 @@
     },
     {
      "year": 2020,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2020-06/"
-    },
-    {
-     "year": 2020,
      "no": "十",
      "url": "/wiki/basics/signal-processing/2020-10/"
     },
@@ -1254,6 +1355,12 @@
      "year": 2022,
      "no": "八",
      "url": "/wiki/basics/signal-processing/2022-08/"
+    },
+    {
+     "year": 2023,
+     "no": "七·2",
+     "url": "/wiki/basics/signal-processing/2023-07-02/",
+     "title": "实反对称 FIR 的端点"
     }
    ]
   },
@@ -1272,19 +1379,16 @@
      "url": "/wiki/basics/signal-processing/2016-06/"
     },
     {
-     "year": 2018,
-     "no": "一",
-     "url": "/wiki/basics/signal-processing/2018-01/"
+     "year": 2019,
+     "no": "六·4",
+     "url": "/wiki/basics/signal-processing/2019-06-04/",
+     "title": "三点频域取样与时域折叠"
     },
     {
      "year": 2019,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2019-06/"
-    },
-    {
-     "year": 2020,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2020-06/"
+     "no": "六·5",
+     "url": "/wiki/basics/signal-processing/2019-06-05/",
+     "title": "Hann 窗的分辨率与 FFT 格距"
     },
     {
      "year": 2020,
@@ -1297,6 +1401,12 @@
      "url": "/wiki/basics/signal-processing/2020-08/"
     },
     {
+     "year": 2020,
+     "no": "六·3",
+     "url": "/wiki/basics/signal-processing/2020-06-03/",
+     "title": "四点 DFT 与循环移位"
+    },
+    {
      "year": 2023,
      "no": "四",
      "url": "/wiki/basics/signal-processing/2023-04/"
@@ -1305,7 +1415,7 @@
   },
   {
    "name": "窗函数法设计 FIR",
-   "count": 5,
+   "count": 7,
    "pages": [
     {
      "year": 2015,
@@ -1319,8 +1429,21 @@
     },
     {
      "year": 2018,
-     "no": "一",
-     "url": "/wiki/basics/signal-processing/2018-01/"
+     "no": "一·19",
+     "url": "/wiki/basics/signal-processing/2018-01-19/",
+     "title": "Hann 与 Blackman 的取舍"
+    },
+    {
+     "year": 2020,
+     "no": "六·4",
+     "url": "/wiki/basics/signal-processing/2020-06-04/",
+     "title": "窗形、窗长与群延迟"
+    },
+    {
+     "year": 2021,
+     "no": "六·5",
+     "url": "/wiki/basics/signal-processing/2021-06-05/",
+     "title": "滑动平均的主瓣与旁瓣"
     },
     {
      "year": 2022,
@@ -1336,7 +1459,7 @@
   },
   {
    "name": "实序列 DFT 的对称性",
-   "count": 7,
+   "count": 8,
    "pages": [
     {
      "year": 2015,
@@ -1347,6 +1470,12 @@
      "year": 2018,
      "no": "八",
      "url": "/wiki/basics/signal-processing/2018-08/"
+    },
+    {
+     "year": 2018,
+     "no": "一·17",
+     "url": "/wiki/basics/signal-processing/2018-01-17/",
+     "title": "实余弦的 DFT 谱线"
     },
     {
      "year": 2019,
@@ -1365,13 +1494,14 @@
     },
     {
      "year": 2023,
-     "no": "七",
-     "url": "/wiki/basics/signal-processing/2023-07/"
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2023-09/"
     },
     {
      "year": 2023,
-     "no": "九",
-     "url": "/wiki/basics/signal-processing/2023-09/"
+     "no": "七·4",
+     "url": "/wiki/basics/signal-processing/2023-07-04/",
+     "title": "实频谱约束与循环移位"
     }
    ]
   },
@@ -1386,8 +1516,9 @@
     },
     {
      "year": 2018,
-     "no": "一",
-     "url": "/wiki/basics/signal-processing/2018-01/"
+     "no": "一·10",
+     "url": "/wiki/basics/signal-processing/2018-01-10/",
+     "title": "时移、串联与稳定性"
     },
     {
      "year": 2019,
@@ -1441,6 +1572,12 @@
    "count": 7,
    "pages": [
     {
+     "year": 2018,
+     "no": "一·15",
+     "url": "/wiki/basics/signal-processing/2018-01-15/",
+     "title": "插值与输出采样周期"
+    },
+    {
      "year": 2019,
      "no": "九",
      "url": "/wiki/basics/signal-processing/2019-09/"
@@ -1452,13 +1589,9 @@
     },
     {
      "year": 2021,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2021-06/"
-    },
-    {
-     "year": 2022,
-     "no": "六",
-     "url": "/wiki/basics/signal-processing/2022-06/"
+     "no": "六·2",
+     "url": "/wiki/basics/signal-processing/2021-06-02/",
+     "title": "升八倍再抽三倍的带宽"
     },
     {
      "year": 2022,
@@ -1476,6 +1609,108 @@
      "url": "/wiki/basics/signal-processing/2023-08/"
     }
    ]
+  },
+  {
+   "name": "自相关、时间翻转与共轭",
+   "pages": [
+    {
+     "year": 2018,
+     "no": "一·3",
+     "url": "/wiki/basics/signal-processing/2018-01-03/",
+     "title": "相关与时间翻转"
+    },
+    {
+     "year": 2019,
+     "no": "六·1",
+     "url": "/wiki/basics/signal-processing/2019-06-01/",
+     "title": "自相关序列的零极点图"
+    },
+    {
+     "year": 2023,
+     "no": "七·1",
+     "url": "/wiki/basics/signal-processing/2023-07-01/",
+     "title": "实序列自相关的 Z 变换"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "name": "拉普拉斯变换与周期延拓",
+   "pages": [
+    {
+     "year": 2018,
+     "no": "一·4",
+     "url": "/wiki/basics/signal-processing/2018-01-04/",
+     "title": "单边周期信号的拉普拉斯变换"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "name": "周期选样与 Z 变换",
+   "pages": [
+    {
+     "year": 2018,
+     "no": "一·5",
+     "url": "/wiki/basics/signal-processing/2018-01-05/",
+     "title": "周期选样的 Z 变换"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "name": "希尔伯特变换",
+   "pages": [
+    {
+     "year": 2018,
+     "no": "一·9",
+     "url": "/wiki/basics/signal-processing/2018-01-09/",
+     "title": "希尔伯特变换的相移方向"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "name": "直流与帕塞瓦尔关系",
+   "pages": [
+    {
+     "year": 2018,
+     "no": "一·12",
+     "url": "/wiki/basics/signal-processing/2018-01-12/",
+     "title": "直流值与帕塞瓦尔关系"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "name": "群延迟与相位失真",
+   "pages": [
+    {
+     "year": 2019,
+     "no": "六·2",
+     "url": "/wiki/basics/signal-processing/2019-06-02/",
+     "title": "实响应的频域对称性"
+    },
+    {
+     "year": 2022,
+     "no": "六·1",
+     "url": "/wiki/basics/signal-processing/2022-06-01/",
+     "title": "全通系统与相位失真"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "name": "离散傅里叶级数与谐波响应",
+   "pages": [
+    {
+     "year": 2021,
+     "no": "六·1",
+     "url": "/wiki/basics/signal-processing/2021-06-01/",
+     "title": "周期信号的谐波响应"
+    }
+   ],
+   "count": 1
   }
  ],
  "diagram_list": [
@@ -1593,43 +1828,43 @@
    "name": "卷积与系统响应",
    "lead": "传感器只受了一次冲击，读数为什么还会拖几拍？",
    "num": 1,
-   "count": 18
+   "count": 23
   },
   {
    "name": "极点、零点与稳定性",
    "lead": "相同的分式，为什么既可能稳定，也可能发散？",
    "num": 2,
-   "count": 34
+   "count": 42
   },
   {
    "name": "采样、调制与频谱搬移",
    "lead": "500 Hz 的振动，经 900 Hz 采样为什么只剩 400 Hz？",
    "num": 3,
-   "count": 19
+   "count": 24
   },
   {
    "name": "从 DTFT 到 DFT",
    "lead": "补零之后峰更漂亮，为什么还分不开两条谱线？",
    "num": 4,
-   "count": 12
+   "count": 16
   },
   {
    "name": "FFT 蝶形与实序列打包",
    "lead": "八点变换怎样复用两次四点计算？",
    "num": 5,
-   "count": 13
+   "count": 15
   },
   {
    "name": "FIR、窗函数与群延迟",
    "lead": "五点平均能滤掉哪些振动，又会把信号拖后多久？",
    "num": 6,
-   "count": 12
+   "count": 17
   },
   {
    "name": "IIR 与双线性变换",
    "lead": "模拟滤波器的截止频率为什么要预畸变？",
    "num": 7,
-   "count": 7
+   "count": 8
   },
   {
    "name": "多采样率与分数延迟",
