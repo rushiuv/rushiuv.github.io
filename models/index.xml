@@ -1,4 +1,1120 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>芯片型号 on 如是有为</title><link>https://sensor.fans/models/</link><description>Recent content in 芯片型号 on 如是有为</description><generator>Hugo</generator><language>zh</language><lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sensor.fans/models/index.xml" rel="self" type="application/rss+xml"/><item><title>AK09973D</title><link>https://sensor.fans/models/ak09973d/</link><pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ak09973d/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>芯片型号 on 如是有为</title><link>https://sensor.fans/models/</link><description>Recent content in 芯片型号 on 如是有为</description><generator>Hugo</generator><language>zh</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://sensor.fans/models/index.xml" rel="self" type="application/rss+xml"/><item><title>DBS50E-S5EK01024</title><link>https://sensor.fans/models/dbs50e-s5ek01024/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/dbs50e-s5ek01024/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>每圈脉冲&lt;/td>
+ &lt;td>1024 PPR&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>7–30 V&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>HTL 推挽，六通道&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>输出频率&lt;/td>
+ &lt;td>≤300 kHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>负载电流&lt;/td>
+ &lt;td>≤30 mA&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>初始化时间&lt;/td>
+ &lt;td>小于 3 ms&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="先检查接收端能承受的电压">先检查接收端能承受的电压&lt;/h2>
+&lt;p>HTL 输出电平与供电有关。接到低压计数板前先按允许输入电压选择接收器，六根信号线的数量不能证明它能直接接 RS422。&lt;/p></description></item><item><title>DPB</title><link>https://sensor.fans/models/dpb/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/dpb/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>每轴 20 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>每轴 ±0.05°&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>产品页标示 ≥20000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>单侧径向宽度 7 mm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>动态气隙&lt;/td>
+ &lt;td>冲击时 0.5–1.6 mm&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="预留轴向窜动余量">预留轴向窜动余量&lt;/h2>
+&lt;p>静态允许范围是 0.5–1.1 mm。把名义气隙调到 1.4 mm，虽然落在冲击范围内，却已超出正常安装范围。轴承游隙、端面跳动和热位移要合并考虑。&lt;/p></description></item><item><title>DPT</title><link>https://sensor.fans/models/dpt/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/dpt/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>每轴 24 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>每轴 ±0.01°，约 ±36″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>感应方式&lt;/td>
+ &lt;td>图案式磁环，多霍尔采样&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>当前产品页标示 ≥20000 rpm，需核版本&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="两个轴分别标定">两个轴分别标定&lt;/h2>
+&lt;p>多个霍尔元件测量磁环的空间磁场分布，再用各自的标定数据解出角度。装在减速关节两侧时，两个角度分别描述输入轴和输出轴，各有独立的零点。&lt;/p></description></item><item><title>EAM35</title><link>https://sensor.fans/models/eam35/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/eam35/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>感应方式&lt;/td>
+ &lt;td>光学透射或反射，分体组装&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>最高 23 位，8,388,608 个位置&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈位数&lt;/td>
+ &lt;td>最高 16 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>最高 6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>NRZ，支持传感器和寄存器模式&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="从分体结构核对安装条件">从分体结构核对安装条件&lt;/h2>
+&lt;p>透射式需要光穿过码盘，反射式在同侧接收返回光。分体安装时，光学间隙和码盘偏心由装配决定。宜科列出两种原理，具体结构应按对应图纸确认。&lt;/p></description></item><item><title>EAM48</title><link>https://sensor.fans/models/eam48/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/eam48/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>N5 有 23 位版，I5 为 25 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈位数&lt;/td>
+ &lt;td>16 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>5 V，无负载电流 ≤200 mA&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>N5 为 RS485，I5 为 RS422&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>N5 的 16/23 版本 ±80″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>重复精度&lt;/td>
+ &lt;td>N5 的 16/23 版本 ±5″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>通信&lt;/td>
+ &lt;td>N5 为 2.5 或 5 MHz，I5 时钟最高 10 MHz&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="读懂订货码里的-1625">读懂订货码里的 16/25&lt;/h2>
+&lt;p>前面的 16 记录整圈，后面的 25 描述圈内位置。I5 版把时钟与数据分成两对差分线，码值更新时间随分辨率变化，手册给出 ≤10 µs。系统延迟还包括读帧与控制器处理。&lt;/p></description></item><item><title>ECN 225</title><link>https://sensor.fans/models/ecn-225/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ecn-225/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>25 位，33,554,432 个位置&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>系统精度&lt;/td>
+ &lt;td>±10″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>EnDat 22 或 EnDat 02&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>时钟&lt;/td>
+ &lt;td>两版分别最高 8 MHz、2 MHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>20 或 50 mm 贯通空心轴&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>电气允许 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="驱动器是否还需要正余弦输入">驱动器是否还需要正余弦输入&lt;/h2>
+&lt;p>两版都能传输绝对位置。EnDat 02 另带约 1 Vpp 的 2048 线增量信号，EnDat 22 没有这一路。如果控制板依赖模拟通道估速，替换时必须保留对应版本。&lt;/p></description></item><item><title>EcoMag BRIH</title><link>https://sensor.fans/models/ecomag-brih/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ecomag-brih/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>每圈脉冲&lt;/td>
+ &lt;td>64–2048 PPR&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>A、B、N 与反相信号&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>参考脉冲&lt;/td>
+ &lt;td>宽度 90°&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>输出频率&lt;/td>
+ &lt;td>≤320 kHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>IP42 最高 12000 rpm，IP65 最高 6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>5 V ±10% 或 10–30 V&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="防护和输出频率共同限制转速">防护和输出频率共同限制转速&lt;/h2>
+&lt;p>若选 2048 PPR，12000 rpm 时每相需要 409.6 kHz，超过 320 kHz。由带宽反推上限是 9375 rpm。IP65 版则先碰到 6000 rpm 的机械上限。&lt;/p></description></item><item><title>FORTiS-S</title><link>https://sensor.fans/models/fortis-s/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/fortis-s/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>测量长度&lt;/td>
+ &lt;td>140–4240 mm，按规格分档&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度等级&lt;/td>
+ &lt;td>标准 ±5 µm，高精度 ±3 µm 至 3040 mm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>最高 4 m/s&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>分辨率&lt;/td>
+ &lt;td>0.5 至 50 nm，离散档位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>细分误差&lt;/td>
+ &lt;td>典型 ±40 nm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>抖动&lt;/td>
+ &lt;td>10 nm RMS&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="长行程先确定精度等级">长行程先确定精度等级&lt;/h2>
+&lt;p>一台需要 3500 mm 有效行程的机床，即便选配最细的位置输出，也超出 ±3 µm 档的长度范围。先选行程和精度，再确定控制器需要的位置步距。&lt;/p></description></item><item><title>HMG10P-B EtherCAT</title><link>https://sensor.fans/models/hmg10p-b-ethercat/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/hmg10p-b-ethercat/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>13 位，8192 个位置&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈位数&lt;/td>
+ &lt;td>16 位，65536 圈&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>EtherCAT&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>10–30 V&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>启动时间&lt;/td>
+ &lt;td>上电初始化 ≤500 ms&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="启动时先确认总线数据有效">启动时先确认总线数据有效&lt;/h2>
+&lt;p>一圈分成 8192 格，每格约 0.04395°。即使把圈数和角度映射成一个连续整数，轴转一圈仍只增加 8192 个单位。&lt;/p></description></item><item><title>JFT-10</title><link>https://sensor.fans/models/jft-10/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/jft-10/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>测量长度&lt;/td>
+ &lt;td>140–4240 mm，按目录分档&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度等级&lt;/td>
+ &lt;td>±3 µm 仅至 3040 mm，另有 ±5 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>分辨率&lt;/td>
+ &lt;td>2.5、5 或 10 nm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>最高 180 m/min&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>增量信号&lt;/td>
+ &lt;td>约 1 Vpp，周期 40.96 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>3.3–14 V，≤240 mA&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>列有 BiSS C、SSI、DRIVE-CLiQ 等&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="三米以上的行程怎么选">三米以上的行程怎么选&lt;/h2>
+&lt;p>若有效行程是 3200 mm，目录中靠上的下一档是 3240 mm。它已超出 ±3 µm 的供货长度。此时要先确认整尺误差预算，再决定位置分辨率。&lt;/p></description></item><item><title>JFT-40</title><link>https://sensor.fans/models/jft-40/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/jft-40/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>测量长度&lt;/td>
+ &lt;td>70–2040 mm，离散规格&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度等级&lt;/td>
+ &lt;td>±3 µm 或 ±5 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>分辨率&lt;/td>
+ &lt;td>2.5、5 或 10 nm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>最高 180 m/min&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>3.3–14 V，≤270 mA&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>防护等级&lt;/td>
+ &lt;td>IP53，通压缩空气时 IP64&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>BiSS C、SSI 等，增量约 1 Vpp&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="安装板影响热误差">安装板影响热误差&lt;/h2>
+&lt;p>目录给出无板约 8 ppm/K、带板约 9 ppm/K。若取两米长度和 10 K 温差，两个系数对应的自由伸长量相差约 20 µm。装机误差还取决于固定点和机床基体。&lt;/p></description></item><item><title>JKN-2C</title><link>https://sensor.fans/models/jkn-2c/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/jkn-2c/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>20–28 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>±5″，25 °C&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>电气 720 rpm，机械 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>BiSS-C、DRIVE-CLiQ 可选&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>20 mm 通孔，IP64&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="比较同尺寸的转台反馈">比较同尺寸的转台反馈&lt;/h2>
+&lt;p>2C 与 2F 在同一页列出，机械孔径相同，标定条件却不同。2C 的精度按 25 °C 给出，2F 的 ±2.5″ 按 20 °C 给出。&lt;/p></description></item><item><title>JKN-2F</title><link>https://sensor.fans/models/jkn-2f/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/jkn-2f/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>20–28 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>±2.5″，20 °C&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>BiSS-C、DRIVE-CLiQ 可选&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>3.6–14 V&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>电气 720 rpm，机械 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>20 mm 通孔&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="从角误差换算台面偏差">从角误差换算台面偏差&lt;/h2>
+&lt;p>在距轴心 100 mm 的位置，2.5″ 对应约 1.21 µm 的切向位移。计算采用半径乘以弧度，适合把编码器角度指标换成工件位置预算。&lt;/p></description></item><item><title>JKN-8A</title><link>https://sensor.fans/models/jkn-8a/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/jkn-8a/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>20–29 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>±2″，25 °C&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>BiSS-C，0.125–10 Mbit/s&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>3.6–14 V&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>电气 360 rpm，机械 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="转台需要在哪个速度下测角">转台需要在哪个速度下测角&lt;/h2>
+&lt;p>29 位每格约 0.00241″。如此细的输出可减小量化台阶，整圈精度仍受光栅、轴系和装配影响。评估转台时应按各角位置的实测偏差验收。&lt;/p></description></item><item><title>LIP 382</title><link>https://sensor.fans/models/lip-382/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/lip-382/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>栅距&lt;/td>
+ &lt;td>0.512 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>信号周期&lt;/td>
+ &lt;td>0.128 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度等级&lt;/td>
+ &lt;td>±0.5 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>细分误差&lt;/td>
+ &lt;td>±0.01 nm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>约 1 Vpp&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>最高 7.6 m/min&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>参考标记&lt;/td>
+ &lt;td>无&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="一个栅距输出四个周期">一个栅距输出四个周期&lt;/h2>
+&lt;p>相位光栅的栅距描述标尺上的图形间距。读头移动一个栅距，接收电路看到四个完整周期。插值器应按 0.128 µm 的电信号周期换算位移。&lt;/p></description></item><item><title>MAR-M50A</title><link>https://sensor.fans/models/mar-m50a/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/mar-m50a/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>最高 24 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>感应方式&lt;/td>
+ &lt;td>反射光学读出&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>系列&lt;/td>
+ &lt;td>M50 系列&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>应用&lt;/td>
+ &lt;td>小型机器人与装配设备的伺服电机&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="薄型结构如何布置光路">薄型结构如何布置光路&lt;/h2>
+&lt;p>反射读出允许发光与接收部分布置在码盘同侧。轴向空间有限时，可以减少为盘片另一侧的光电组件预留的高度。&lt;/p></description></item><item><title>MAR-MX60A</title><link>https://sensor.fans/models/mar-mx60a/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/mar-mx60a/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>最高 27 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>单圈位置数&lt;/td>
+ &lt;td>134217728&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈检测&lt;/td>
+ &lt;td>光学计圈&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>系列&lt;/td>
+ &lt;td>MX60&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="分开核对光学计圈和备用电源">分开核对光学计圈和备用电源&lt;/h2>
+&lt;p>圈内测角和记录完整转数是两个任务。27 位对应约 0.00966″ 的名义步距。这个数字无法说明主电源关闭后还能记录多少圈。&lt;/p></description></item><item><title>MBS</title><link>https://sensor.fans/models/mbs/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/mbs/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>16 或 17 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>重复精度&lt;/td>
+ &lt;td>手册列 0 至 ±1 bit，随位数变化&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>大于 20000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>更新频率&lt;/td>
+ &lt;td>27 kHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>可选 SSI、BiSS-C、RS485 等&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="高速时每转更新多少次">高速时每转更新多少次&lt;/h2>
+&lt;p>以 20000 rpm 匀速运行，每秒约转 333.3 圈。按 27 kHz 计算，每圈约更新 81 次，两个采样时刻之间轴已转过约 4.44°。静态码步不能代替这个动态间隔。&lt;/p></description></item><item><title>MPP</title><link>https://sensor.fans/models/mpp/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/mpp/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>24 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>测量对象&lt;/td>
+ &lt;td>单轴绝对角&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>感应方式&lt;/td>
+ &lt;td>分离式磁环，多磁敏元件&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度&lt;/td>
+ &lt;td>产品页列 ±0.01° 至角秒级，按规格确认&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="重新配对后检查角度误差">重新配对后检查角度误差&lt;/h2>
+&lt;p>图案磁环在不同角度产生可区分的磁场组合。定子上的多个磁敏元件同时取样，算法再结合出厂标定数据求角度。图案承担位置编码，实际测量的是磁场。&lt;/p></description></item><item><title>MPT</title><link>https://sensor.fans/models/mpt/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/mpt/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>24 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>规定装配条件下 ±0.01°&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>4.5–5.5 V，约 100 mA&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>更新频率&lt;/td>
+ &lt;td>50 kHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>主电 8000 rpm，备电 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>备电&lt;/td>
+ &lt;td>24BM 为 2.7–3.6 V&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="断电以后转动轴会怎样">断电以后转动轴会怎样&lt;/h2>
+&lt;p>24M 再上电时圈数重新计起。24BM 依靠备电继续记录转动。设备停机后若负载会拖动轴，需要按断电期间的最高速度选型。&lt;/p></description></item><item><title>MS1</title><link>https://sensor.fans/models/ms1/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ms1/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>产品形态&lt;/td>
+ &lt;td>带内置反馈的伺服电机&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>A3 为 23 位，A6 为 26 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>定位精度&lt;/td>
+ &lt;td>样册分别列 ±15″ 与 ±2″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>配套驱动&lt;/td>
+ &lt;td>样册列 IS810、SV660、SV670、SV680&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="选电机时保留反馈后缀">选电机时保留反馈后缀&lt;/h2>
+&lt;p>A3 的码步约 0.1545″，A6 的码步约 0.0193″。两者的位数差换算成八倍码格，定位精度则应按各自给出的角秒指标比较。&lt;/p></description></item><item><title>RD 法兰系列</title><link>https://sensor.fans/models/rd-flange/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rd-flange/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>示例型号&lt;/td>
+ &lt;td>RDB5-140(9)-11(7.5)-1024-T-1L-1M&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>每圈脉冲&lt;/td>
+ &lt;td>1024 PPR&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>A、B 差分方波，线驱动&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>5 V ±0.25 V&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>相位差&lt;/td>
+ &lt;td>90° ±15°&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>工作温度&lt;/td>
+ &lt;td>−20 至 100 °C&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="先选法兰再算计数频率">先选法兰，再算计数频率&lt;/h2>
+&lt;p>尺寸串 140(9) 对应定子外径和厚度，11(7.5) 对应转子孔径和厚度，单位均为 mm。相同的 IEC 100/112 机座，B5 和 B14a 所需外径分别为 250 与 160 mm。&lt;/p></description></item><item><title>RDC-100</title><link>https://sensor.fans/models/rdc-100/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rdc-100/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>栅距&lt;/td>
+ &lt;td>20、40 或 80 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>分辨率&lt;/td>
+ &lt;td>滤波后最细 10 nm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>差分 TTL A、B、Z&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>供电&lt;/td>
+ &lt;td>5 V ±10%&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>10 MHz 下 50 nm 档 2 m/s，5 µm 档 24 m/s&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>工作温度&lt;/td>
+ &lt;td>10 至 40 °C&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="速度表要沿同一行读">速度表要沿同一行读&lt;/h2>
+&lt;p>自动增益调节稳定信号幅度，ADC 采样后进行细分与滤波。细分越密，相同速度下需要处理的边沿越多。10 nm 档以 0.4 m/s 运动，每秒对应四千万个位置步进。&lt;/p></description></item><item><title>RDE58S10</title><link>https://sensor.fans/models/rde58s10/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rde58s10/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>外径 58 mm，实轴 10 mm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>单圈版 10–18 位，多圈版圈内 13 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈位数&lt;/td>
+ &lt;td>多圈版 12 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>单圈版 5000 rpm，多圈版 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>防护等级&lt;/td>
+ &lt;td>目录多圈版 IP65&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="圈数位不参与圈内细分">圈数位不参与圈内细分&lt;/h2>
+&lt;p>多圈版把位置拆成 8192 个圈内位置和 4096 个整圈状态。轴每转一圈，圈内字段循环一次。控制器需要在越过零位时同步处理两段数据。&lt;/p></description></item><item><title>RDE58T20</title><link>https://sensor.fans/models/rde58t20/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rde58t20/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>10–18 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>±15′&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>2000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>防护等级&lt;/td>
+ &lt;td>IP64&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>RS485、RS422、并行或 SSI&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="角分和角秒相差六十倍">角分和角秒相差六十倍&lt;/h2>
+&lt;p>目录精度写作 ±15′，换成角秒为 ±900″。18 位的码步约 4.94″。采样间隔足够细，仍需用精度指标判断能否满足整圈定位。&lt;/p></description></item><item><title>REC100B45</title><link>https://sensor.fans/models/rec100b45/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rec100b45/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>通孔 30–45 mm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>每圈脉冲&lt;/td>
+ &lt;td>可选 7200 PPR&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>输出频率&lt;/td>
+ &lt;td>最高 300 kHz&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>分册机械上限 4000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="最高线数和最高转速的交点">最高线数和最高转速的交点&lt;/h2>
+&lt;p>每圈输出 7200 个周期，转到 4000 rpm 就需要 480 kHz。按单相 300 kHz 上限倒算，最高只有 2500 rpm。若电机必须运行在 4000 rpm，单相每圈最多允许 4500 个周期。&lt;/p></description></item><item><title>RON 225</title><link>https://sensor.fans/models/ron-225/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ron-225/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>物理刻线&lt;/td>
+ &lt;td>9000 线&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>每圈输出&lt;/td>
+ &lt;td>18000 周期&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>TTL&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>系统精度&lt;/td>
+ &lt;td>±5″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>周期内误差&lt;/td>
+ &lt;td>限值 1.4″&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="控制器每圈应该填多少">控制器每圈应该填多少&lt;/h2>
+&lt;p>若参数栏要求 A 相周期数，填 18000。若计数器在 A、B 上升沿和下降沿都计数，每圈得到 72000 次计数。两种设置相差四倍。&lt;/p></description></item><item><title>RX2</title><link>https://sensor.fans/models/rx2/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/rx2/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>栅距&lt;/td>
+ &lt;td>20 µm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>测量长度&lt;/td>
+ &lt;td>最长 40 m&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>精度等级&lt;/td>
+ &lt;td>±5 µm/m&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>速度&lt;/td>
+ &lt;td>最高 5 m/s&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>TTL 或 1 Vpp 正余弦&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>分辨率&lt;/td>
+ &lt;td>TTL 可选 5、1、0.5、0.1、0.05、0.02 µm&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="为什么有位置脉冲却不能回零">为什么有位置脉冲却不能回零&lt;/h2>
+&lt;p>周期栅线提供位移增量，光学零位还依赖尺上的参考图案。读头能连续输出 A/B 信号，只证明周期测量链在工作。更换钢带后应单独验证参考标记。&lt;/p></description></item><item><title>SAM-F</title><link>https://sensor.fans/models/sam-f/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/sam-f/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>10–20 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>表列 11–20 位档 ±0.05°&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>40 mm 档 12000 rpm，66 和 96 mm 档 6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>可选 RS485，二进制或格雷码&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>工作温度&lt;/td>
+ &lt;td>−40 至 65 °C&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="孔径决定磁盘与读头的配对">孔径决定磁盘与读头的配对&lt;/h2>
+&lt;p>40K7、40K15 对应 7 和 15 mm 孔。66 mm 档对应 33 或 41.2 mm，96 mm 档对应 62 或 70 mm。装配时需要同时确定读头板外径、磁盘孔径和固定孔分布。&lt;/p></description></item><item><title>SAR58K24</title><link>https://sensor.fans/models/sar58k24/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/sar58k24/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>10–24 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>24 位档 ±40″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>最高 3000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>高 9 mm，轴径 10–24 mm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>同步 SSI、BiSS-C，异步可选 RS485 等&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>工作温度&lt;/td>
+ &lt;td>−40 至 65 °C&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="24-位帧能否每秒发送-2000-次">24 位帧能否每秒发送 2000 次&lt;/h2>
+&lt;p>反射读头接收码盘返回的光。24 位档的码步约 0.077″，而整圈精度限值为 ±40″。两者分别决定输出能分几格和实际角度允许偏多少。&lt;/p></description></item><item><title>SFM60</title><link>https://sensor.fans/models/sfm60/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/sfm60/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>多圈范围&lt;/td>
+ &lt;td>4096 圈&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对位置&lt;/td>
+ &lt;td>总计 134217728 步&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>HIPERFACE&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>可靠产生绝对位置至 6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>周期内非线性&lt;/td>
+ &lt;td>±7″&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="从总步数拆出单圈数据">从总步数拆出单圈数据&lt;/h2>
+&lt;p>将总步数除以 4096 圈，每圈为 32768 步，即圈内 15 位加圈数 12 位。圈数范围增加了可追踪的行程，单圈字段仍按 15 位处理。&lt;/p></description></item><item><title>SFS60</title><link>https://sensor.fans/models/sfs60/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/sfs60/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>绝对位置&lt;/td>
+ &lt;td>单圈 32768 步&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>每圈输出&lt;/td>
+ &lt;td>1024 个正余弦周期&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>HIPERFACE&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>可靠产生绝对位置至 6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>积分非线性&lt;/td>
+ &lt;td>典型 ±45″，定子联轴器无机械应力&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="上电读位置与运行时插值">上电读位置与运行时插值&lt;/h2>
+&lt;p>上电时串行通道给出绝对位置。运行中，驱动器可以对正余弦通道继续细分。例如每周期做 12 位插值，每圈即有 1024 × 4096 个计数，等效 22 位。&lt;/p></description></item><item><title>SROA42</title><link>https://sensor.fans/models/sroa42/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/sroa42/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>参数&lt;/th>
+ &lt;th>数值与适用条件&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>单圈分辨率&lt;/td>
+ &lt;td>最高 23 位，兼容 17 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>多圈位数&lt;/td>
+ &lt;td>16 位&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>绝对精度&lt;/td>
+ &lt;td>规格书标注 ＜±50″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>重复精度&lt;/td>
+ &lt;td>规格书标注 ＜±3″&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>转速&lt;/td>
+ &lt;td>≤6000 rpm&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>接口&lt;/td>
+ &lt;td>RS485，2.5 Mbps&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>安装&lt;/td>
+ &lt;td>直径 9 mm 锥轴，锥度 1∶10&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="重复回到同一点能说明什么">重复回到同一点能说明什么&lt;/h2>
+&lt;p>在固定目标角反复接近，读数分散很小，仍可能整体偏离参考角。重复定位看这一组读数的散布，绝对定位还要对照基准检查整圈。&lt;/p></description></item><item><title>AK09973D</title><link>https://sensor.fans/models/ak09973d/</link><pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/ak09973d/</guid><description>&lt;h2 id="核心参数">核心参数&lt;/h2>
 &lt;p>依据原厂数据手册 &lt;a href="https://media.digikey.com/pdf/Data%20Sheets/AKM%20Semiconductor%20Inc.%20PDFs/AK09973D_Sep2020.pdf">200900045-E-00（2020/9，43页）&lt;/a>。典型值、最值与适用条件分别保留；未在手册给出的项标明「数据手册未给出」。公开 PDF 与原厂产品页登记下载件同为该文档编号（43页／约932KB）。&lt;/p>
 &lt;table>
  &lt;thead>
