@@ -8,6 +8,7 @@
 {{ $pages := .RegularPages.ByWeight }}
 {{ range $i,$group := site.Data.basics }}<section class="basics-group" id="{{ .title }}"><header><span class="basics-number">0{{ add $i 1 }}</span><div><h2>{{ .title }}</h2><p>{{ .description }}</p></div></header><div class="basics-grid">{{ range where $pages "Params.basic_group" .title }}<a class="basics-card" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><p>{{ .Description }}</p><span>阅读词条 <b aria-hidden="true">↗</b></span></a>{{ end }}</div></section>{{ end }}
 <section class="signal-bank-entry" aria-labelledby="signal-bank-entry-title"><div><p class="basics-kicker">专栏 / SIGNAL PROCESSING</p><h2 id="signal-bank-entry-title">信号处理教程与 819 例题</h2><p>八讲交互实验，从卷积、采样到 FFT 和滤波器设计。用上海交大十年试卷的 83 道大题练习，每题附原册页码与分步推导。</p></div><a href="{{ "wiki/basics/signal-processing/" | relURL }}">进入教程 <span aria-hidden="true">→</span></a></section>
+<section class="signal-bank-entry" aria-labelledby="rv4-title"><div><p class="basics-kicker">专栏 / DIGITAL DESIGN</p><h2 id="rv4-title">Verilog 与 SystemVerilog · 四级流水 MCU</h2><p>从 PC 加 4 开始，读懂 12 条 RISC-V 指令。29 节短课，附可综合源码、自检测试台和逐拍仿真图。</p></div><a href="/wiki/basics/verilog-mcu/">进入教程 →</a></section>
 <div class="basics-footlinks"><a href="{{ "topics/" | relURL }}">带着问题读技术专题 →</a><a href="{{ "wiki/" | relURL }}">带着参数查具体型号 →</a></div>
 </div>
 </div>
