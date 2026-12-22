@@ -1,0 +1,1641 @@
+{
+ "stats": {
+  "questions": 83,
+  "years": 10,
+  "topics": 18,
+  "diagrams": 18
+ },
+ "years": [
+  {
+   "year": 2014,
+   "count": 8,
+   "pages": [
+    {
+     "no": "一",
+     "title": "两条反馈支路怎样合成一个系统",
+     "topics": "极点位置与时域波形 / 响应分解的两套口径",
+     "url": "/wiki/basics/signal-processing/2014-01/",
+     "source_pages": "原册第 3 页"
+    },
+    {
+     "no": "二",
+     "title": "左边输入为何得到因果系统",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2014-02/",
+     "source_pages": "原册第 3 页"
+    },
+    {
+     "no": "三",
+     "title": "从延时反馈拆出初值响应",
+     "topics": "响应分解的两套口径 / 由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2014-03/",
+     "source_pages": "原册第 3、4 页"
+    },
+    {
+     "no": "四",
+     "title": "平顶采样的孔径效应",
+     "topics": "采样与频谱周期延拓 / 调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2014-04/",
+     "source_pages": "原册第 4 页"
+    },
+    {
+     "no": "五",
+     "title": "非最小相位信道能否完全补偿",
+     "topics": "全通、镜像零点与最小相位 / ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2014-05/",
+     "source_pages": "原册第 4 页"
+    },
+    {
+     "no": "六",
+     "title": "只取基带与只取直流各需多快采样",
+     "topics": "C/D—离散系统—D/C 等效链 / 采样与频谱周期延拓",
+     "url": "/wiki/basics/signal-processing/2014-06/",
+     "source_pages": "原册第 4、5 页"
+    },
+    {
+     "no": "七",
+     "title": "四点卷积与实序列 FFT 打包",
+     "topics": "线性卷积与循环卷积 / 基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2014-07/",
+     "source_pages": "原册第 5 页"
+    },
+    {
+     "no": "八",
+     "title": "同一截止点为什么无解",
+     "topics": "双线性变换与预畸变 / 滤波器指标与参数",
+     "url": "/wiki/basics/signal-processing/2014-08/",
+     "source_pages": "原册第 6 页"
+    }
+   ],
+   "first_page": 3,
+   "last_page": 6
+  },
+  {
+   "year": 2015,
+   "count": 8,
+   "pages": [
+    {
+     "no": "一",
+     "title": "输入撞上极点，为什么多出一个 n",
+     "topics": "响应分解的两套口径 / ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2015-01/",
+     "source_pages": "原册第 7 页"
+    },
+    {
+     "no": "二",
+     "title": "同一个有理式的三种冲激响应",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2015-02/",
+     "source_pages": "原册第 7 页"
+    },
+    {
+     "no": "三",
+     "title": "从可积性找右半平面零点",
+     "topics": "极点位置与时域波形 / 由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2015-03/",
+     "source_pages": "原册第 7 页"
+    },
+    {
+     "no": "四",
+     "title": "三角频响截掉一半后如何重建",
+     "topics": "采样与频谱周期延拓",
+     "url": "/wiki/basics/signal-processing/2015-04/",
+     "source_pages": "原册第 7、8 页"
+    },
+    {
+     "no": "五",
+     "title": "低通幅度为何产生反对称序列",
+     "topics": "四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2015-05/",
+     "source_pages": "原册第 8 页"
+    },
+    {
+     "no": "六",
+     "title": "每周期五个样本，七条谱线怎样折叠",
+     "topics": "采样与频谱周期延拓 / DTFT 与 DFT 的采样关系",
+     "url": "/wiki/basics/signal-processing/2015-06/",
+     "source_pages": "原册第 8 页"
+    },
+    {
+     "no": "七",
+     "title": "Kaiser 高通的阶数为何要取偶数",
+     "topics": "窗函数法设计 FIR / 四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2015-07/",
+     "source_pages": "原册第 9 页"
+    },
+    {
+     "no": "八",
+     "title": "复数打包怎样还原两路实序列",
+     "topics": "基 2 FFT 蝶形 / 实序列 DFT 的对称性",
+     "url": "/wiki/basics/signal-processing/2015-08/",
+     "source_pages": "原册第 9 页"
+    }
+   ],
+   "first_page": 7,
+   "last_page": 9
+  },
+  {
+   "year": 2016,
+   "count": 8,
+   "pages": [
+    {
+     "no": "一",
+     "title": "并联负载怎样改变二阶低通峰值",
+     "topics": "由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2016-01/",
+     "source_pages": "原册第 10 页"
+    },
+    {
+     "no": "二",
+     "title": "先限带再乘载波，哪些谱线能通过",
+     "topics": "调制与频谱搬移 / 采样与频谱周期延拓",
+     "url": "/wiki/basics/signal-processing/2016-02/",
+     "source_pages": "原册第 10 页"
+    },
+    {
+     "no": "三",
+     "title": "含直通项的二阶全通网络",
+     "topics": "全通、镜像零点与最小相位 / 极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2016-03/",
+     "source_pages": "原册第 10 页"
+    },
+    {
+     "no": "四",
+     "title": "二重零点与共振激励",
+     "topics": "ROC、因果性与稳定性 / 响应分解的两套口径",
+     "url": "/wiki/basics/signal-processing/2016-04/",
+     "source_pages": "原册第 11 页"
+    },
+    {
+     "no": "五",
+     "title": "Ⅳ 类 FIR 除去一个负一零点",
+     "topics": "四类广义线性相位 FIR / 由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2016-05/",
+     "source_pages": "原册第 11 页"
+    },
+    {
+     "no": "六",
+     "title": "八个频率样本重建怎样的 FIR",
+     "topics": "DTFT 与 DFT 的采样关系 / 线性卷积与循环卷积",
+     "url": "/wiki/basics/signal-processing/2016-06/",
+     "source_pages": "原册第 11 页"
+    },
+    {
+     "no": "七",
+     "title": "把模拟谐振峰移到 π/2",
+     "topics": "双线性变换与预畸变 / 由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2016-07/",
+     "source_pages": "原册第 11 页"
+    },
+    {
+     "no": "八",
+     "title": "逆变换蝶形与双 DSP 加速比",
+     "topics": "基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2016-08/",
+     "source_pages": "原册第 12 页"
+    }
+   ],
+   "first_page": 10,
+   "last_page": 12
+  },
+  {
+   "year": 2017,
+   "count": 8,
+   "pages": [
+    {
+     "no": "一",
+     "title": "两次混频后为何留下一个 V 形谱",
+     "topics": "调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2017-01/",
+     "source_pages": "原册第 13 页"
+    },
+    {
+     "no": "二",
+     "title": "全通逆系统为什么有两个输入",
+     "topics": "全通、镜像零点与最小相位 / 极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2017-02/",
+     "source_pages": "原册第 13 页"
+    },
+    {
+     "no": "三",
+     "title": "半波整流经过带限微分器",
+     "topics": "LTI 系统的两种描述 / 极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2017-03/",
+     "source_pages": "原册第 13、14 页"
+    },
+    {
+     "no": "四",
+     "title": "八拍回声的两种逆滤波器",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2017-04/",
+     "source_pages": "原册第 14 页"
+    },
+    {
+     "no": "五",
+     "title": "怎样同时判断因果、稳定和无限长",
+     "topics": "ROC、因果性与稳定性 / 四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2017-05/",
+     "source_pages": "原册第 14 页"
+    },
+    {
+     "no": "六",
+     "title": "500 Hz 采样后为什么变成 400 Hz",
+     "topics": "采样与频谱周期延拓 / C/D—离散系统—D/C 等效链",
+     "url": "/wiki/basics/signal-processing/2017-06/",
+     "source_pages": "原册第 14 页"
+    },
+    {
+     "no": "七",
+     "title": "偶数频点、时域折叠与倒位序",
+     "topics": "线性卷积与循环卷积 / 基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2017-07/",
+     "source_pages": "原册第 14、15 页"
+    },
+    {
+     "no": "八",
+     "title": "同一高通指标的两条设计路线",
+     "topics": "窗函数法设计 FIR / 双线性变换与预畸变",
+     "url": "/wiki/basics/signal-processing/2017-08/",
+     "source_pages": "原册第 15 页"
+    }
+   ],
+   "first_page": 13,
+   "last_page": 15
+  },
+  {
+   "year": 2018,
+   "count": 8,
+   "pages": [
+    {
+     "no": "一",
+     "title": "二十个判断与短算题逐项拆解",
+     "topics": "LTI 系统的两种描述 / DTFT 与 DFT 的采样关系 / 窗函数法设计 FIR",
+     "url": "/wiki/basics/signal-processing/2018-01/",
+     "source_pages": "原册第 16、17、18 页"
+    },
+    {
+     "no": "二",
+     "title": "两个 sinc 相乘得到梯形谱",
+     "topics": "线性卷积与循环卷积",
+     "url": "/wiki/basics/signal-processing/2018-02/",
+     "source_pages": "原册第 19 页"
+    },
+    {
+     "no": "三",
+     "title": "采样副本相减后只剩哪些谱线",
+     "topics": "采样与频谱周期延拓 / 调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2018-03/",
+     "source_pages": "原册第 19 页"
+    },
+    {
+     "no": "四",
+     "title": "从直流增益与初值还原微分方程",
+     "topics": "极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2018-04/",
+     "source_pages": "原册第 19 页"
+    },
+    {
+     "no": "五",
+     "title": "输出抽头带来的一拍延时",
+     "topics": "响应分解的两套口径 / ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2018-05/",
+     "source_pages": "原册第 20 页"
+    },
+    {
+     "no": "六",
+     "title": "由一个虚零点确定六抽头滤波器",
+     "topics": "四类广义线性相位 FIR / 由零极点图读频率响应",
+     "url": "/wiki/basics/signal-processing/2018-06/",
+     "source_pages": "原册第 20 页"
+    },
+    {
+     "no": "七",
+     "title": "模拟陷波与数字陷波如何对齐",
+     "topics": "C/D—离散系统—D/C 等效链 / 双线性变换与预畸变",
+     "url": "/wiki/basics/signal-processing/2018-07/",
+     "source_pages": "原册第 20 页"
+    },
+    {
+     "no": "八",
+     "title": "十六点倒位序中前一个样本是谁",
+     "topics": "基 2 FFT 蝶形 / 实序列 DFT 的对称性",
+     "url": "/wiki/basics/signal-processing/2018-08/",
+     "source_pages": "原册第 21 页"
+    }
+   ],
+   "first_page": 16,
+   "last_page": 21
+  },
+  {
+   "year": 2019,
+   "count": 10,
+   "pages": [
+    {
+     "no": "一",
+     "title": "缩放相关核如何移动通带",
+     "topics": "调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2019-01/",
+     "source_pages": "原册第 22 页"
+    },
+    {
+     "no": "二",
+     "title": "指数包络中多出的 n 如何产生",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2019-02/",
+     "source_pages": "原册第 22 页"
+    },
+    {
+     "no": "三",
+     "title": "用交替稳态锁定未知系数",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2019-03/",
+     "source_pages": "原册第 22 页"
+    },
+    {
+     "no": "四",
+     "title": "反馈积分器和被冲激抽取的指数",
+     "topics": "极点位置与时域波形 / LTI 系统的两种描述",
+     "url": "/wiki/basics/signal-processing/2019-04/",
+     "source_pages": "原册第 22 页"
+    },
+    {
+     "no": "五",
+     "title": "从幅相图读出低通微分器",
+     "topics": "LTI 系统的两种描述 / 调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2019-05/",
+     "source_pages": "原册第 22、23 页"
+    },
+    {
+     "no": "六",
+     "title": "自相关、全通补偿与 FFT 记录长度",
+     "topics": "全通、镜像零点与最小相位 / DTFT 与 DFT 的采样关系",
+     "url": "/wiki/basics/signal-processing/2019-06/",
+     "source_pages": "原册第 23、24 页"
+    },
+    {
+     "no": "七",
+     "title": "用倒数配对补成最低阶 FIR",
+     "topics": "四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2019-07/",
+     "source_pages": "原册第 24 页"
+    },
+    {
+     "no": "八",
+     "title": "五个频点能否确定八点序列",
+     "topics": "实序列 DFT 的对称性",
+     "url": "/wiki/basics/signal-processing/2019-08/",
+     "source_pages": "原册第 24 页"
+    },
+    {
+     "no": "九",
+     "title": "哪些蝶形级会出现 W₃₂⁶",
+     "topics": "基 2 FFT 蝶形 / 抽取、内插与有理倍变采样率",
+     "url": "/wiki/basics/signal-processing/2019-09/",
+     "source_pages": "原册第 24、25 页"
+    },
+    {
+     "no": "十",
+     "title": "冲激响应不变法的截止误差",
+     "topics": "C/D—离散系统—D/C 等效链 / 双线性变换与预畸变",
+     "url": "/wiki/basics/signal-processing/2019-10/",
+     "source_pages": "原册第 25 页"
+    }
+   ],
+   "first_page": 22,
+   "last_page": 25
+  },
+  {
+   "year": 2020,
+   "count": 10,
+   "pages": [
+    {
+     "no": "一",
+     "title": "五个变换短题中的边界条件",
+     "topics": "LTI 系统的两种描述 / ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2020-01/",
+     "source_pages": "原册第 26 页"
+    },
+    {
+     "no": "二",
+     "title": "衰减振荡经过半波限幅",
+     "topics": "极点位置与时域波形 / LTI 系统的两种描述",
+     "url": "/wiki/basics/signal-processing/2020-02/",
+     "source_pages": "原册第 26 页"
+    },
+    {
+     "no": "三",
+     "title": "终值怎样决定单位圆极点的留数",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2020-03/",
+     "source_pages": "原册第 26 页"
+    },
+    {
+     "no": "四",
+     "title": "一拍差分再积分为什么变成阶梯",
+     "topics": "C/D—离散系统—D/C 等效链",
+     "url": "/wiki/basics/signal-processing/2020-04/",
+     "source_pages": "原册第 27 页"
+    },
+    {
+     "no": "五",
+     "title": "正交解调为何不怕固定相位偏差",
+     "topics": "调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2020-05/",
+     "source_pages": "原册第 27 页"
+    },
+    {
+     "no": "六",
+     "title": "数字频率折回、循环移位与高通选择",
+     "topics": "DTFT 与 DFT 的采样关系 / 四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2020-06/",
+     "source_pages": "原册第 27、28 页"
+    },
+    {
+     "no": "七",
+     "title": "把窄带谱放大五倍再做 DFT",
+     "topics": "抽取、内插与有理倍变采样率 / DTFT 与 DFT 的采样关系",
+     "url": "/wiki/basics/signal-processing/2020-07/",
+     "source_pages": "原册第 28 页"
+    },
+    {
+     "no": "八",
+     "title": "共轭偶分量与频谱实部",
+     "topics": "实序列 DFT 的对称性 / DTFT 与 DFT 的采样关系",
+     "url": "/wiki/basics/signal-processing/2020-08/",
+     "source_pages": "原册第 28 页"
+    },
+    {
+     "no": "九",
+     "title": "两类蝶形与同址运算",
+     "topics": "基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2020-09/",
+     "source_pages": "原册第 28 页"
+    },
+    {
+     "no": "十",
+     "title": "三抽头 FIR 的同幅异相实现",
+     "topics": "全通、镜像零点与最小相位 / 四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2020-10/",
+     "source_pages": "原册第 29 页"
+    }
+   ],
+   "first_page": 26,
+   "last_page": 29
+  },
+  {
+   "year": 2021,
+   "count": 7,
+   "pages": [
+    {
+     "no": "一",
+     "title": "从斜坡卷积反推信号",
+     "topics": "LTI 系统的两种描述 / ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2021-01/",
+     "source_pages": "原册第 30 页"
+    },
+    {
+     "no": "二",
+     "title": "并联相减怎样滤掉周期信号的直流",
+     "topics": "LTI 系统的两种描述 / 调制与频谱搬移",
+     "url": "/wiki/basics/signal-processing/2021-02/",
+     "source_pages": "原册第 30 页"
+    },
+    {
+     "no": "三",
+     "title": "从一对移位阶跃识别积分窗口",
+     "topics": "LTI 系统的两种描述",
+     "url": "/wiki/basics/signal-processing/2021-03/",
+     "source_pages": "原册第 30 页"
+    },
+    {
+     "no": "四",
+     "title": "共用一条延时的前馈与反馈",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2021-04/",
+     "source_pages": "原册第 30、31 页"
+    },
+    {
+     "no": "五",
+     "title": "采样镜像怎样通过微分与希尔伯特级联",
+     "topics": "采样与频谱周期延拓 / LTI 系统的两种描述",
+     "url": "/wiki/basics/signal-processing/2021-05/",
+     "source_pages": "原册第 31 页"
+    },
+    {
+     "no": "六",
+     "title": "五个选择题串起变采样与抽取",
+     "topics": "抽取、内插与有理倍变采样率 / 基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2021-06/",
+     "source_pages": "原册第 31、32 页"
+    },
+    {
+     "no": "十",
+     "title": "把一阶模拟高通的半功率点放到 π/3",
+     "topics": "双线性变换与预畸变",
+     "url": "/wiki/basics/signal-processing/2021-10/",
+     "source_pages": "原册第 32 页"
+    }
+   ],
+   "first_page": 30,
+   "last_page": 32
+  },
+  {
+   "year": 2022,
+   "count": 6,
+   "pages": [
+    {
+     "no": "四",
+     "title": "RC 周期充放电与原式的连续性检查",
+     "topics": "响应分解的两套口径 / 极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2022-04/",
+     "source_pages": "原册第 33 页"
+    },
+    {
+     "no": "五",
+     "title": "绝对可和条件选出双边序列",
+     "topics": "ROC、因果性与稳定性",
+     "url": "/wiki/basics/signal-processing/2022-05/",
+     "source_pages": "原册第 34 页"
+    },
+    {
+     "no": "六",
+     "title": "相位失真、混叠与重叠保留法",
+     "topics": "线性卷积与循环卷积 / 抽取、内插与有理倍变采样率",
+     "url": "/wiki/basics/signal-processing/2022-06/",
+     "source_pages": "原册第 34 页"
+    },
+    {
+     "no": "七",
+     "title": "相同的 X(2ω) 为什么产生不同序列",
+     "topics": "抽取、内插与有理倍变采样率",
+     "url": "/wiki/basics/signal-processing/2022-07/",
+     "source_pages": "原册第 34 页"
+    },
+    {
+     "no": "八",
+     "title": "10 kHz 采样的 Kaiser 高通延迟多少",
+     "topics": "窗函数法设计 FIR / 四类广义线性相位 FIR",
+     "url": "/wiki/basics/signal-processing/2022-08/",
+     "source_pages": "原册第 34、35 页"
+    },
+    {
+     "no": "九",
+     "title": "一次正变换同时求 DFT 和 IDFT",
+     "topics": "实序列 DFT 的对称性 / 基 2 FFT 蝶形",
+     "url": "/wiki/basics/signal-processing/2022-09/",
+     "source_pages": "原册第 35 页"
+    }
+   ],
+   "first_page": 33,
+   "last_page": 35
+  },
+  {
+   "year": 2023,
+   "count": 10,
+   "pages": [
+    {
+     "no": "一",
+     "title": "冲激导数、时间平移和延迟起点",
+     "topics": "LTI 系统的两种描述 / 极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2023-01/",
+     "source_pages": "原册第 36 页"
+    },
+    {
+     "no": "二",
+     "title": "稳定系统何时没有输出终值",
+     "topics": "极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2023-02/",
+     "source_pages": "原册第 36 页"
+    },
+    {
+     "no": "三",
+     "title": "交替指数段的极点列",
+     "topics": "极点位置与时域波形",
+     "url": "/wiki/basics/signal-processing/2023-03/",
+     "source_pages": "原册第 36 页"
+    },
+    {
+     "no": "四",
+     "title": "用两路抽取的相位找回十二个频点",
+     "topics": "抽取、内插与有理倍变采样率 / DTFT 与 DFT 的采样关系",
+     "url": "/wiki/basics/signal-processing/2023-04/",
+     "source_pages": "原册第 36、37 页"
+    },
+    {
+     "no": "五",
+     "title": "两级混频怎样把梯形谱切成基带",
+     "topics": "调制与频谱搬移 / 采样与频谱周期延拓",
+     "url": "/wiki/basics/signal-processing/2023-05/",
+     "source_pages": "原册第 37 页"
+    },
+    {
+     "no": "六",
+     "title": "初值怎样参与差分方程反推",
+     "topics": "响应分解的两套口径",
+     "url": "/wiki/basics/signal-processing/2023-06/",
+     "source_pages": "原册第 38 页"
+    },
+    {
+     "no": "七",
+     "title": "自相关、车轮倒转和六点移位",
+     "topics": "实序列 DFT 的对称性 / 采样与频谱周期延拓",
+     "url": "/wiki/basics/signal-processing/2023-07/",
+     "source_pages": "原册第 38 页"
+    },
+    {
+     "no": "八",
+     "title": "怎样补上 0.4 个采样周期",
+     "topics": "抽取、内插与有理倍变采样率 / C/D—离散系统—D/C 等效链",
+     "url": "/wiki/basics/signal-processing/2023-08/",
+     "source_pages": "原册第 38、39 页"
+    },
+    {
+     "no": "九",
+     "title": "奇实偶虚的 FFT 打包",
+     "topics": "基 2 FFT 蝶形 / 实序列 DFT 的对称性",
+     "url": "/wiki/basics/signal-processing/2023-09/",
+     "source_pages": "原册第 39 页"
+    },
+    {
+     "no": "十",
+     "title": "滑动求和与 Kaiser 低通的设计自由度",
+     "topics": "窗函数法设计 FIR / 滤波器指标与参数",
+     "url": "/wiki/basics/signal-processing/2023-10/",
+     "source_pages": "原册第 39 页"
+    }
+   ],
+   "first_page": 36,
+   "last_page": 39
+  }
+ ],
+ "topics": [
+  {
+   "name": "极点位置与时域波形",
+   "count": 12,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2014-01/"
+    },
+    {
+     "year": 2015,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2015-03/"
+    },
+    {
+     "year": 2016,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2016-03/"
+    },
+    {
+     "year": 2017,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2017-02/"
+    },
+    {
+     "year": 2017,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2017-03/"
+    },
+    {
+     "year": 2018,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2018-04/"
+    },
+    {
+     "year": 2019,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2019-04/"
+    },
+    {
+     "year": 2020,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2020-02/"
+    },
+    {
+     "year": 2022,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2022-04/"
+    },
+    {
+     "year": 2023,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2023-01/"
+    },
+    {
+     "year": 2023,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2023-02/"
+    },
+    {
+     "year": 2023,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2023-03/"
+    }
+   ]
+  },
+  {
+   "name": "响应分解的两套口径",
+   "count": 7,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2014-01/"
+    },
+    {
+     "year": 2014,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2014-03/"
+    },
+    {
+     "year": 2015,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2015-01/"
+    },
+    {
+     "year": 2016,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2016-04/"
+    },
+    {
+     "year": 2018,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2018-05/"
+    },
+    {
+     "year": 2022,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2022-04/"
+    },
+    {
+     "year": 2023,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2023-06/"
+    }
+   ]
+  },
+  {
+   "name": "ROC、因果性与稳定性",
+   "count": 15,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2014-02/"
+    },
+    {
+     "year": 2014,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2014-05/"
+    },
+    {
+     "year": 2015,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2015-01/"
+    },
+    {
+     "year": 2015,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2015-02/"
+    },
+    {
+     "year": 2016,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2016-04/"
+    },
+    {
+     "year": 2017,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2017-04/"
+    },
+    {
+     "year": 2017,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2017-05/"
+    },
+    {
+     "year": 2018,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2018-05/"
+    },
+    {
+     "year": 2019,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2019-02/"
+    },
+    {
+     "year": 2019,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2019-03/"
+    },
+    {
+     "year": 2020,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2020-01/"
+    },
+    {
+     "year": 2020,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2020-03/"
+    },
+    {
+     "year": 2021,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2021-01/"
+    },
+    {
+     "year": 2021,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2021-04/"
+    },
+    {
+     "year": 2022,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2022-05/"
+    }
+   ]
+  },
+  {
+   "name": "由零极点图读频率响应",
+   "count": 6,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2014-03/"
+    },
+    {
+     "year": 2015,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2015-03/"
+    },
+    {
+     "year": 2016,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2016-01/"
+    },
+    {
+     "year": 2016,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2016-05/"
+    },
+    {
+     "year": 2016,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2016-07/"
+    },
+    {
+     "year": 2018,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2018-06/"
+    }
+   ]
+  },
+  {
+   "name": "采样与频谱周期延拓",
+   "count": 10,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2014-04/"
+    },
+    {
+     "year": 2014,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2014-06/"
+    },
+    {
+     "year": 2015,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2015-04/"
+    },
+    {
+     "year": 2015,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2015-06/"
+    },
+    {
+     "year": 2016,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2016-02/"
+    },
+    {
+     "year": 2017,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2017-06/"
+    },
+    {
+     "year": 2018,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2018-03/"
+    },
+    {
+     "year": 2021,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2021-05/"
+    },
+    {
+     "year": 2023,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2023-05/"
+    },
+    {
+     "year": 2023,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2023-07/"
+    }
+   ]
+  },
+  {
+   "name": "调制与频谱搬移",
+   "count": 9,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2014-04/"
+    },
+    {
+     "year": 2016,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2016-02/"
+    },
+    {
+     "year": 2017,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2017-01/"
+    },
+    {
+     "year": 2018,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2018-03/"
+    },
+    {
+     "year": 2019,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2019-01/"
+    },
+    {
+     "year": 2019,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2019-05/"
+    },
+    {
+     "year": 2020,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2020-05/"
+    },
+    {
+     "year": 2021,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2021-02/"
+    },
+    {
+     "year": 2023,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2023-05/"
+    }
+   ]
+  },
+  {
+   "name": "全通、镜像零点与最小相位",
+   "count": 5,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2014-05/"
+    },
+    {
+     "year": 2016,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2016-03/"
+    },
+    {
+     "year": 2017,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2017-02/"
+    },
+    {
+     "year": 2019,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2019-06/"
+    },
+    {
+     "year": 2020,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2020-10/"
+    }
+   ]
+  },
+  {
+   "name": "C/D—离散系统—D/C 等效链",
+   "count": 6,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2014-06/"
+    },
+    {
+     "year": 2017,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2017-06/"
+    },
+    {
+     "year": 2018,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2018-07/"
+    },
+    {
+     "year": 2019,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2019-10/"
+    },
+    {
+     "year": 2020,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2020-04/"
+    },
+    {
+     "year": 2023,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2023-08/"
+    }
+   ]
+  },
+  {
+   "name": "线性卷积与循环卷积",
+   "count": 5,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2014-07/"
+    },
+    {
+     "year": 2016,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2016-06/"
+    },
+    {
+     "year": 2017,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2017-07/"
+    },
+    {
+     "year": 2018,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2018-02/"
+    },
+    {
+     "year": 2022,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2022-06/"
+    }
+   ]
+  },
+  {
+   "name": "基 2 FFT 蝶形",
+   "count": 10,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2014-07/"
+    },
+    {
+     "year": 2015,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2015-08/"
+    },
+    {
+     "year": 2016,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2016-08/"
+    },
+    {
+     "year": 2017,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2017-07/"
+    },
+    {
+     "year": 2018,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2018-08/"
+    },
+    {
+     "year": 2019,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2019-09/"
+    },
+    {
+     "year": 2020,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2020-09/"
+    },
+    {
+     "year": 2021,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2021-06/"
+    },
+    {
+     "year": 2022,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2022-09/"
+    },
+    {
+     "year": 2023,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2023-09/"
+    }
+   ]
+  },
+  {
+   "name": "双线性变换与预畸变",
+   "count": 6,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2014-08/"
+    },
+    {
+     "year": 2016,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2016-07/"
+    },
+    {
+     "year": 2017,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2017-08/"
+    },
+    {
+     "year": 2018,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2018-07/"
+    },
+    {
+     "year": 2019,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2019-10/"
+    },
+    {
+     "year": 2021,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2021-10/"
+    }
+   ]
+  },
+  {
+   "name": "滤波器指标与参数",
+   "count": 2,
+   "pages": [
+    {
+     "year": 2014,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2014-08/"
+    },
+    {
+     "year": 2023,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2023-10/"
+    }
+   ]
+  },
+  {
+   "name": "四类广义线性相位 FIR",
+   "count": 9,
+   "pages": [
+    {
+     "year": 2015,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2015-05/"
+    },
+    {
+     "year": 2015,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2015-07/"
+    },
+    {
+     "year": 2016,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2016-05/"
+    },
+    {
+     "year": 2017,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2017-05/"
+    },
+    {
+     "year": 2018,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2018-06/"
+    },
+    {
+     "year": 2019,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2019-07/"
+    },
+    {
+     "year": 2020,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2020-06/"
+    },
+    {
+     "year": 2020,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2020-10/"
+    },
+    {
+     "year": 2022,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2022-08/"
+    }
+   ]
+  },
+  {
+   "name": "DTFT 与 DFT 的采样关系",
+   "count": 8,
+   "pages": [
+    {
+     "year": 2015,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2015-06/"
+    },
+    {
+     "year": 2016,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2016-06/"
+    },
+    {
+     "year": 2018,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2018-01/"
+    },
+    {
+     "year": 2019,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2019-06/"
+    },
+    {
+     "year": 2020,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2020-06/"
+    },
+    {
+     "year": 2020,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2020-07/"
+    },
+    {
+     "year": 2020,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2020-08/"
+    },
+    {
+     "year": 2023,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2023-04/"
+    }
+   ]
+  },
+  {
+   "name": "窗函数法设计 FIR",
+   "count": 5,
+   "pages": [
+    {
+     "year": 2015,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2015-07/"
+    },
+    {
+     "year": 2017,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2017-08/"
+    },
+    {
+     "year": 2018,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2018-01/"
+    },
+    {
+     "year": 2022,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2022-08/"
+    },
+    {
+     "year": 2023,
+     "no": "十",
+     "url": "/wiki/basics/signal-processing/2023-10/"
+    }
+   ]
+  },
+  {
+   "name": "实序列 DFT 的对称性",
+   "count": 7,
+   "pages": [
+    {
+     "year": 2015,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2015-08/"
+    },
+    {
+     "year": 2018,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2018-08/"
+    },
+    {
+     "year": 2019,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2019-08/"
+    },
+    {
+     "year": 2020,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2020-08/"
+    },
+    {
+     "year": 2022,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2022-09/"
+    },
+    {
+     "year": 2023,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2023-07/"
+    },
+    {
+     "year": 2023,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2023-09/"
+    }
+   ]
+  },
+  {
+   "name": "LTI 系统的两种描述",
+   "count": 11,
+   "pages": [
+    {
+     "year": 2017,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2017-03/"
+    },
+    {
+     "year": 2018,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2018-01/"
+    },
+    {
+     "year": 2019,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2019-04/"
+    },
+    {
+     "year": 2019,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2019-05/"
+    },
+    {
+     "year": 2020,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2020-01/"
+    },
+    {
+     "year": 2020,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2020-02/"
+    },
+    {
+     "year": 2021,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2021-01/"
+    },
+    {
+     "year": 2021,
+     "no": "二",
+     "url": "/wiki/basics/signal-processing/2021-02/"
+    },
+    {
+     "year": 2021,
+     "no": "三",
+     "url": "/wiki/basics/signal-processing/2021-03/"
+    },
+    {
+     "year": 2021,
+     "no": "五",
+     "url": "/wiki/basics/signal-processing/2021-05/"
+    },
+    {
+     "year": 2023,
+     "no": "一",
+     "url": "/wiki/basics/signal-processing/2023-01/"
+    }
+   ]
+  },
+  {
+   "name": "抽取、内插与有理倍变采样率",
+   "count": 7,
+   "pages": [
+    {
+     "year": 2019,
+     "no": "九",
+     "url": "/wiki/basics/signal-processing/2019-09/"
+    },
+    {
+     "year": 2020,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2020-07/"
+    },
+    {
+     "year": 2021,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2021-06/"
+    },
+    {
+     "year": 2022,
+     "no": "六",
+     "url": "/wiki/basics/signal-processing/2022-06/"
+    },
+    {
+     "year": 2022,
+     "no": "七",
+     "url": "/wiki/basics/signal-processing/2022-07/"
+    },
+    {
+     "year": 2023,
+     "no": "四",
+     "url": "/wiki/basics/signal-processing/2023-04/"
+    },
+    {
+     "year": 2023,
+     "no": "八",
+     "url": "/wiki/basics/signal-processing/2023-08/"
+    }
+   ]
+  }
+ ],
+ "diagram_list": [
+  {
+   "id": "lti-chain",
+   "title": "LTI 系统的两种描述",
+   "caption": "时域用卷积、频域用乘积；系统的一切性质都写在 h 或 H 里。",
+   "height": 250
+  },
+  {
+   "id": "roc-zplane",
+   "title": "ROC、因果性与稳定性",
+   "caption": "因果看 ROC 是否向外延伸，稳定看单位圆是否落在 ROC 内。",
+   "height": 250
+  },
+  {
+   "id": "pole-zero",
+   "title": "由零极点图读频率响应",
+   "caption": "幅频是距离之比，相频是角度之差；峰、谷、稳定性都可在图上看出。",
+   "height": 250
+  },
+  {
+   "id": "s-plane",
+   "title": "极点位置与时域波形",
+   "caption": "左半平面衰减、虚轴等幅、右半平面发散；劳斯判据只是它的代数版本。",
+   "height": 250
+  },
+  {
+   "id": "sampling-spectra",
+   "title": "采样与频谱周期延拓",
+   "caption": "采样在时域乘冲激串，在频域做周期复制；不重叠才可由理想低通恢复。",
+   "height": 250
+  },
+  {
+   "id": "cd-dc-chain",
+   "title": "C/D—离散系统—D/C 等效链",
+   "caption": "无混叠时整个链路等效为一个连续时间 LTI 系统，频率轴按 ω=ΩT 缩放。",
+   "height": 250
+  },
+  {
+   "id": "bilinear-map",
+   "title": "双线性变换与预畸变",
+   "caption": "模拟频率与数字频率是 tan 关系，指标必须先预畸变再设计原型。",
+   "height": 250
+  },
+  {
+   "id": "fir-window",
+   "title": "窗函数法设计 FIR",
+   "caption": "时域截断带来频域卷积；主瓣定过渡带、旁瓣定阻带衰减。",
+   "height": 260
+  },
+  {
+   "id": "fir-types",
+   "title": "四类广义线性相位 FIR",
+   "caption": "对称/反对称与长度奇偶决定强制零点，也决定能否做高通或低通。",
+   "height": 260
+  },
+  {
+   "id": "fft-butterfly",
+   "title": "基 2 FFT 蝶形",
+   "caption": "一次分解把 N 点 DFT 化为两个 N/2 点 DFT 加旋转因子蝶形，复杂度 N log N。",
+   "height": 260
+  },
+  {
+   "id": "circular-conv",
+   "title": "线性卷积与循环卷积",
+   "caption": "L 点循环卷积把线性卷积按 L 折叠相加；补零到 N+M−1 才能避免混叠。",
+   "height": 260
+  },
+  {
+   "id": "allpass-mirror",
+   "title": "全通、镜像零点与最小相位",
+   "caption": "全通因子把单位圆外零点镜像到圆内而不改幅度，是幅度补偿与最小相位化的关键。",
+   "height": 250
+  },
+  {
+   "id": "modulation",
+   "title": "调制与频谱搬移",
+   "caption": "时域乘载频等于频域左右搬移；同步/非同步解调的差别在相位依赖。",
+   "height": 260
+  },
+  {
+   "id": "filter-spec",
+   "title": "滤波器指标与参数",
+   "caption": "通带波纹、阻带衰减与过渡带宽分别控制窗形状、窗长与设计阶数。",
+   "height": 240
+  },
+  {
+   "id": "response-decomp",
+   "title": "响应分解的两套口径",
+   "caption": "零输入/零状态按起因分，自由/强迫按模态分；两者不是同一组概念。",
+   "height": 260
+  },
+  {
+   "id": "multirate",
+   "title": "抽取、内插与有理倍变采样率",
+   "caption": "抽取前限带抗混叠、内插后低通抗镜像；两级级联可合并为一个滤波器。",
+   "height": 250
+  },
+  {
+   "id": "dft-sampling",
+   "title": "DTFT 与 DFT 的采样关系",
+   "caption": "DFT 是 DTFT 在一个周期内的 N 点采样，频域采样对应时域周期延拓。",
+   "height": 250
+  },
+  {
+   "id": "dft-symmetry",
+   "title": "实序列 DFT 的对称性",
+   "caption": "共轭对称让两个实序列可以打包进一次复 FFT，是实序列加速算法的依据。",
+   "height": 260
+  }
+ ],
+ "lessons": [
+  {
+   "name": "卷积与系统响应",
+   "lead": "传感器只受了一次冲击，读数为什么还会拖几拍？",
+   "num": 1,
+   "count": 18
+  },
+  {
+   "name": "极点、零点与稳定性",
+   "lead": "相同的分式，为什么既可能稳定，也可能发散？",
+   "num": 2,
+   "count": 34
+  },
+  {
+   "name": "采样、调制与频谱搬移",
+   "lead": "500 Hz 的振动，经 900 Hz 采样为什么只剩 400 Hz？",
+   "num": 3,
+   "count": 19
+  },
+  {
+   "name": "从 DTFT 到 DFT",
+   "lead": "补零之后峰更漂亮，为什么还分不开两条谱线？",
+   "num": 4,
+   "count": 12
+  },
+  {
+   "name": "FFT 蝶形与实序列打包",
+   "lead": "八点变换怎样复用两次四点计算？",
+   "num": 5,
+   "count": 13
+  },
+  {
+   "name": "FIR、窗函数与群延迟",
+   "lead": "五点平均能滤掉哪些振动，又会把信号拖后多久？",
+   "num": 6,
+   "count": 12
+  },
+  {
+   "name": "IIR 与双线性变换",
+   "lead": "模拟滤波器的截止频率为什么要预畸变？",
+   "num": 7,
+   "count": 7
+  },
+  {
+   "name": "多采样率与分数延迟",
+   "lead": "系统已经晚了 5.6 拍，怎样把它对齐到第六拍？",
+   "num": 8,
+   "count": 7
+  }
+ ]
+}

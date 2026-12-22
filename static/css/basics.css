@@ -8,3 +8,10 @@
 @media(max-width:620px){.basic-sidebar nav{display:none}}
 
 .basic-toc-title{margin:0;font-size:12px;font-weight:600;color:#68778b}.basic-toc #TableOfContents ul{margin-top:8px;margin-bottom:0}
+
+/* 基础知识首页：信号处理题库专栏入口 */
+.signal-bank-entry{display:flex;justify-content:space-between;align-items:center;gap:28px;margin:36px 0 8px;padding:26px 30px;background:#edf3ff;border:1px solid #d9e4fa;border-radius:20px}
+.signal-bank-entry h2{font-size:23px;margin:0 0 8px}
+.signal-bank-entry p:not(.basics-kicker){font-size:14px;line-height:1.9;color:var(--ink-2);margin:0;max-width:620px}
+.signal-bank-entry>a{white-space:nowrap;font-weight:700;font-size:14px;padding:12px 18px;background:#fff;border:1px solid #c9d9f7;border-radius:12px}
+@media(max-width:620px){.signal-bank-entry{display:block;padding:20px}.signal-bank-entry>a{display:inline-block;margin-top:16px}}

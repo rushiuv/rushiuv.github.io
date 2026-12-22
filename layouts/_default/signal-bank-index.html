@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $d := site.Data.signal_bank_index }}
+<div class="signal-bank-home">
+<header class="signal-bank-hero"><div><p class="basics-kicker">WIKI / 基础知识 · 专栏</p><h1>信号处理教程<span>上海交大 819 例题</span></h1><p class="signal-bank-lead">{{ .Content | plainify }}</p><div class="basics-hero-links"><a href="lesson-1/">从第一讲开始 →</a><a href="#by-year">按年份做题</a><a href="#by-topic">按知识点检索 ↗</a><a href="{{ "wiki/basics/signal-processing/analysis/" | relURL }}">跨年解题路线 ↗</a></div></div><div class="signal-bank-stats"><div><b>{{ $d.stats.questions }}</b><span>道大题</span></div><div><b>{{ $d.stats.years }}</b><span>个年份</span></div><div><b>{{ $d.stats.topics }}</b><span>类考点</span></div><div><b>8</b><span>讲交互教程</span></div></div></header>
+
+<section class="signal-bank-section"><header><p class="basics-kicker">COURSE / 八讲</p><h2>从波形到滤波器</h2></header>
+<div class="lessons">{{ range $d.lessons }}<a href="lesson-{{ .num }}/"><small>第 {{ .num }} 讲 · {{ .count }} 道例题</small><strong>{{ .name }}</strong><span>{{ .lead }}</span></a>{{ end }}</div></section>
+<section class="signal-bank-note"><h2>例题来源</h2><p>上海交通大学 819《信号系统与信号处理》2014—2023 试卷重排本，39 页。题面可点开放大，本站独立推导。2021 年第六题后原标第十题，2022 年前三题缺题干，保留现有编号。</p></section>
+<section id="by-year" class="signal-bank-section"><header><p class="basics-kicker">BY YEAR / 按年份</p><h2>十年试卷，逐题入册</h2><p>点题号进入单题页：先看题干与出处，再补相关知识与图示，最后是逐问解析。</p></header>
+{{ range $d.years }}<article class="signal-year"><h3>{{ .year }} 年 <span>{{ .count }} 题 · 原册第 {{ .first_page }}—{{ .last_page }} 页</span></h3><div class="signal-year-list">{{ range .pages }}<a href="{{ .url }}"><span class="signal-qno">第{{ .no }}大题</span><span class="signal-qtitle">{{ .title }}</span><span class="signal-qtopics">{{ .topics }}</span><span class="signal-qgo" aria-hidden="true">→</span></a>{{ end }}</div></article>{{ end }}
+</section>
+
+<section id="by-topic" class="signal-bank-section"><header><p class="basics-kicker">BY TOPIC / 按知识点</p><h2>按考点回查</h2><p>一道大题常覆盖多个考点；下表把每道题归到它涉及的所有考点下，便于集中攻克同一类问题。</p></header><div class="signal-topic-grid">{{ range $d.topics }}<article class="signal-topic"><h3>{{ .name }} <span>{{ .count }}</span></h3><div>{{ range .pages }}<a href="{{ .url }}">{{ .year }}·{{ .no }}</a>{{ end }}</div></article>{{ end }}</div></section>
+
+<section class="signal-bank-section"><header><p class="basics-kicker">DIAGRAMS / 图示库</p><h2>先看图，再推导</h2><p>专栏共用一套示意图，覆盖零极点与 ROC、采样频谱、FFT 蝶形、窗函数与双线性映射等；题页按考点自动带上相关图。</p></header><div class="signal-diagram-grid">{{ range $d.diagram_list }}<figure><img src="/images/signal819/diagrams/{{ .id }}.svg" alt="{{ .title }}：{{ .caption }}" width="680" height="{{ .height }}" loading="lazy"><figcaption>{{ .title }}</figcaption></figure>{{ end }}</div></section>
+
+<div class="basics-footlinks"><a href="{{ "wiki/basics/signal-processing/analysis/" | relURL }}">跨年解题路线 →</a><a href="{{ "wiki/basics/" | relURL }}">← 返回基础知识</a></div>
+</div>
+{{ end }}
