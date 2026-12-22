@@ -90,3 +90,5 @@
 .lessons small{font-weight:700;color:#2057a6}
 .lessons a:hover,.lessons a:focus-visible{border-color:#6490d7;background:#f3f7ff}
 @media(max-width:650px){.signal-lab{padding:12px}.signal-bank-home .signal-bank-hero{grid-template-columns:minmax(0,1fr)}.signal-article .signal-figure{padding:4px}.signal-lab canvas{margin:8px auto}.signal-article .paper{padding:0}.signal-article .content p{font-size:16px}}
+.signal-article .content math[display="block"]{display:block math;text-align:center;margin:1.1em auto;padding:.55em .15em;box-sizing:border-box;overflow-x:auto;max-width:100%}
+.signal-article .content h3{scroll-margin-top:90px}
