@@ -92,3 +92,27 @@
 @media(max-width:650px){.signal-lab{padding:12px}.signal-bank-home .signal-bank-hero{grid-template-columns:minmax(0,1fr)}.signal-article .signal-figure{padding:4px}.signal-lab canvas{margin:8px auto}.signal-article .paper{padding:0}.signal-article .content p{font-size:16px}}
 .signal-article .content math[display="block"]{display:block math;text-align:center;margin:1.1em auto;padding:.55em .15em;box-sizing:border-box;overflow-x:auto;max-width:100%}
 .signal-article .content h3{scroll-margin-top:90px}
+
+.signal-article .sp-answer{margin:1.4rem 0;border:1px solid var(--line);border-radius:12px;padding:0 1rem}
+.signal-article .sp-answer summary{cursor:pointer;font-weight:700;color:var(--blue);padding:1rem 0}
+.signal-article .sp-answer[open] summary{border-bottom:1px solid var(--line)}
+.signal-article .sp-answer[open]{padding-bottom:.6rem}
+.signal-topic[id]{scroll-margin-top:88px}
+.signal-topic a[title]{white-space:normal;line-height:1.7}
+@media(max-width:600px){.signal-article .sp-answer[open]{padding:0 .35rem .5rem;border-inline:0;border-radius:0}.signal-article .sp-answer math[display=block]{font-size:.95em}}
+
+.signal-article .sp-choice{border:0;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:9px;min-width:0}
+.signal-article .sp-choice legend{font-size:14px;color:var(--muted);padding:0 0 .55rem}
+.signal-article .sp-choice label{position:relative;cursor:pointer;display:block}
+.signal-article .sp-choice input+span{display:flex;gap:.7rem;align-items:center;padding:10px 14px;min-height:44px;line-height:1.65;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.signal-article .sp-choice input{position:absolute;opacity:0}
+.signal-article .sp-choice input:checked+span{background:#174d91;border-color:#174d91;color:white}
+.signal-article .sp-choice input:focus-visible+span{outline:3px solid #d58021;outline-offset:2px}
+
+.signal-article .sp-choice p{margin:0}
+.signal-article .sp-choice b{font:700 14px var(--mono)}
+.signal-article .sp-choice input+span>span{min-width:0;overflow-x:auto}
+.signal-article .sp-original summary{color:var(--blue);cursor:pointer;font-size:14px}
+.signal-article .sp-choice input:checked+span *{color:white}
+.signal-article .sp-choice input+span:hover{border-color:#174d91}
+.signal-article .sp-choice input+span math{font-size:1.03em}
