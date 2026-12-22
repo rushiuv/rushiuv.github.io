@@ -41,3 +41,15 @@
 .rv-bit b:nth-child(even){background:#fff1db}
 .rv select{max-width:100%;font:15px monospace;background:white;color:#21485a;padding:8px;border:1px solid #c2d1d6;border-radius:6px}
 @media(max-width:540px){.rv{padding:0 14px;margin-top:22px}.rv-paper{font-size:16px}.rv .flow{gap:5px;font-size:13px}.rv .flow b{padding:4px 7px}.rv-pager a{padding:10px;font-size:14px}.rv-lab{padding:10px}.rv-grid div{font-size:12px}.rv .rv-code{font-size:13px;white-space:pre;overflow-x:auto;overflow-wrap:normal}.rv-grid small{font-size:11px}}
+.rv .rv-paper h2{margin:1.55em 0 .45em;font-size:1.2em;line-height:1.45;color:#164c55}
+.rv .rv-paper p{line-height:1.95;margin:.8em 0}
+.rv .rv-code{background:#102534;border:1px solid #243e50;tab-size:4}
+.rv .rv-code .sv-kw{color:#ff97c1;font-weight:bold}
+.rv .rv-code .sv-type{color:#69e0d7}
+.rv .rv-code .sv-num,.rv .rv-code .sv-const{color:#ffd082}
+.rv .rv-code .sv-id{color:#e6f1fc}
+.rv .rv-code .sv-op{color:#c5aaff}
+.rv .rv-code .sv-string{color:#b8e88c}
+.rv .rv-code .sv-mod,.rv .rv-code .sv-sys{color:#74ceff}
+.rv .rv-code .sv-comment{color:#a1b6c4;font-style:italic}
+.rv .rv-code .sv-inst{color:#b8e88c}
