@@ -3,8 +3,8 @@ title: "金钢科技"
 wiki: true
 wiki_type: "company"
 wiki_rank: 640
-lastmod: "2026-11-05"
-description: "金钢科技是北京昌平的机器人关节磁编码器厂，2017 年成立，DPT 系列双编码器给两个轴各 24 位绝对值、±0.01° 精度，径向单边 7.5 mm。"
+lastmod: "2026-12-22"
+description: "金钢科技是北京昌平的机器人关节磁编码器厂，2017 年成立，DPT 系列双编码器给两个轴各 24 位绝对值、±0.01° 精度，DPB 双轴各 20 位。"
 official_url: "https://kingkong.tech/"
 wiki_category: "位置测量与编码器"
 search_aliases:
@@ -28,19 +28,19 @@ related_models: []
 
 ## 产品：DPT 与 DPB 两条主线
 
-官网编码器栏目下列 DPT（双编）、DPB（双编）、MPT（单编）、TPB（力矩三编码）、MPP（大关节单编）五个系列。两个双编系列的差别不在位数，而在气隙容忍度与抗磁能力。[DPT](https://kingkong.tech/encoder/DPT) · [DPB](https://kingkong.tech/encoder/DPB)
+官网编码器栏目下列 DPT（双编）、DPB（双编）、MPT（单编）、TPB（力矩三编码）、MPP（大关节单编）五个系列。两者的位数、精度和安装气隙条件均有区别。[DPT](https://kingkong.tech/encoder/DPT) · [DPB](https://kingkong.tech/encoder/DPB)
 
 | 项目 | DPT 系列 | DPB 系列 |
 | --- | --- | --- |
 | 分辨率 | 双 24 位绝对值 | 双 20 位绝对值 |
 | 精度 | 双 ±0.01° | 双 ±0.05° |
-| 径向单边宽度 | 7.5 mm | 7 mm |
+| 径向单边宽度 | 产品页标宽度 7.5 mm，另列间隙 7 mm | 7 mm |
 | 安装气隙 | — | 正常 0.8 ± 0.3 mm，抗冲击动态 0.5–1.6 mm |
-| 最高转速 | ≥20,000 rpm | ≥20,000 rpm |
+| 转速 | 产品页 ≥20,000 rpm，v0.5 手册 8000 rpm | ≥20,000 rpm |
 | 抗磁 | — | 可达 1000 Gs |
 | 尺寸档位 | 内径 10–30 mm 共五档 | 内径 10–30 mm 共五档 |
 
-表中空白项在产品页没有数值，要看数据手册（DPT v0.6、DPB v0.5）。DPT 全系列最薄 5 mm。型号命名读法是"内径-中间径-外径"，DPT-10-15-25 即内径 10 mm、外径 25 mm。安装方式分螺纹正装、螺纹正反装、粘胶正装、粘胶正反装四种，每一档都放了 STEP 模型与 2D 图纸。
+[DPT 产品页](https://kingkong.tech/encoder/DPT)和[旧版 v0.5 手册](https://kingkong.tech/files/DPT%E7%A3%81%E5%8F%8C%E7%BC%96%E7%A0%81%E5%99%A8%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8Cv0.5.pdf)的转速不同。选型时请按具体图号核对适用版本。DPT 全系列最薄 5 mm。型号命名读法是"内径-中间径-外径"，DPT-10-15-25 即内径 10 mm、外径 25 mm。安装方式分螺纹正装、螺纹正反装、粘胶正装、粘胶正反装四种，每一档都放了 STEP 模型与 2D 图纸。
 
 ## 产能与市场地位
 

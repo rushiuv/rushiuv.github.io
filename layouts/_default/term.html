@@ -7,13 +7,17 @@
 <div class="wiki-layout{{ if .Params.model_card }} model-card{{ end }}{{ if eq .Params.wiki_type "company" }} company-profile{{ end }}">
   <article class="wiki-article">
     <header class="wiki-head">
-      <p class="kicker">如是有为 · {{ if eq .Params.wiki_type "model" }}型号与产品{{ else }}公司与机构{{ end }}</p>
+      <p class="kicker">{{ if eq .Params.wiki_type "model" }}<a href="/wiki/">型号资料</a>
+        {{ range .Params.related_companies }}{{ $brand := . }}
+          {{ with where site.Pages "Params.wiki_type" "company" }}{{ range where . "LinkTitle" $brand }} · <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}
+        {{ end }}
+      {{ else }}<a href="/companies/">企业 Wiki</a> · {{ .Params.wiki_category | default "公司与机构" }}{{ end }}</p>
       <h1 class="page-title">{{ .Title }}</h1>
       <p class="wiki-description">{{ .Description }}</p>
       <p class="muted wiki-meta">{{ if eq .Params.wiki_type "company" }}词条更新{{ else }}资料核对{{ end }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006.01.02" }}</time>{{ if gt (len .Pages) 0 }} · <a href="#related-posts">{{ len .Pages }} 篇相关文章</a>{{ end }}</p>
       {{ if eq $pager.PageNumber 1 }}
       <div class="wiki-actions">
-        {{ with .Params.official_url }}<a class="btn ghost" href="{{ . }}" target="_blank" rel="noopener">官方{{ if eq $.Params.wiki_type "model" }}产品页{{ else }}网站{{ end }} ↗</a>{{ end }}
+        {{ with .Params.official_url }}<a class="btn ghost" href="{{ . }}" target="_blank" rel="noopener">{{ if eq $.Params.wiki_type "model" }}厂商资料{{ else }}官方网站{{ end }} ↗</a>{{ end }}
         {{ with .Params.datasheet_url }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.datasheet_label }} ↓</a>{{ end }}
       </div>
       {{ end }}
