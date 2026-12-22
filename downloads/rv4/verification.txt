@@ -1,0 +1,20 @@
+RV4 / Icarus Verilog 14.0 devel / Yosys 0.68+80
+PASS first PC+4, wrap, ADDI, negative B offset
+PASS demo RAM[0]=15 GPIO=18 writes=1
+op 1 commits 375
+op 2 commits 396
+op 3 commits 363
+op 4 commits 384
+op 5 commits 405
+op 6 commits 397
+op 7 commits 393
+op 8 commits 474
+op 9 commits 520
+op 10 commits 3
+op 11 commits 7
+op 12 commits 4
+BEQ taken/fall 2/1 BNE taken/fall 4/3 load_checks 445
+PASS cases=82 commits=3721 stalls(A/B)=22/95 forward(A/B)=181/170 redirect=10 fall=4 x0=288
+PASS netlist output  18
+Synthesis: core + mcu, generic logic, check -assert passed. No physical timing signoff.
+Negative tests detected: B forwarding disabled, stall disabled, B immediate corrupted, branch flush corrupted.
