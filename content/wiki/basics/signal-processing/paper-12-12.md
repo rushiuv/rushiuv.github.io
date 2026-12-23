@@ -1,6 +1,6 @@
 {
   "title": "从抽样函数读取截止频率",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二2 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第二题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ T\le 1/4\ \mathrm s.
 临界值四分之一秒。最高频率是 2 Hz，不能把角频率直接当成赫兹。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二2 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-11/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-13/)

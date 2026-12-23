@@ -1,6 +1,6 @@
 {
   "title": "直接通路是否妨碍系统稳定",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四5(3) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第四题第5小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 系统稳定。对输入上界 \(M\)，直接项最多 \(3M\)，衰减项不超过 \(3M\int_0^\infty e^{-t}dt=3M\)，合计有界。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四5(3) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-30/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-32/)

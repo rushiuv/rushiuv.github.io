@@ -1,6 +1,6 @@
 {
   "title": "并联递归支路的等效传递函数",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 13(1) · 条件重述",
+  "description": "南昌大学 2021 年 · 第13题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H=\frac2{1-q}-\frac1{1-q/4}=\frac{1+q/2}{1-5q/4+q^2/4}
 两路的首拍直通增益相减得一，与 \(q=0\) 时的传函一致。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 13(1) · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-12/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-14/)

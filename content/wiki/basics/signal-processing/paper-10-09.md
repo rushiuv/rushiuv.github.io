@@ -1,6 +1,6 @@
 {
   "title": "右半平面零点与低通特性",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一9 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 选 A，低通。直流增益的模为三分之一，随着频率增加单调减小。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一9 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-08/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-10/)

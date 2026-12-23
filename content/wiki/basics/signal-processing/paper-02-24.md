@@ -1,6 +1,6 @@
 {
   "title": "第二次混频为何在中心拼出完整三角形",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(3) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第六题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ F_3(\omega)=\frac{F_2(\omega-6\omega_m)+F_2(\omega+6\omega_m)}2
 除中心三角形外，还要从 \((-12,0.5)\) 连到 \((-11,0)\)，从 \((11,0)\) 连到 \((12,0.5)\)。孤立端点按左右极限作图，不影响反变换。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(3) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-23/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-25/)

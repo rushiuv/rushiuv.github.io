@@ -1,6 +1,6 @@
 {
   "title": "根据收敛域分别判断因果与稳定",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三4(2) · 条件重述",
+  "description": "国防科技大学 2021 年 · 第三题第4小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 \(\Re s>3\) 时因果、不稳定。\(\Re s<-1\) 时非因果、不稳定。没有同时满足两项的区域。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三4(2) · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-29/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-31/)

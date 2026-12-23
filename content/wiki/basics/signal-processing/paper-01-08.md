@@ -1,6 +1,6 @@
 {
   "title": "左边序列的负号与收敛圆",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 8 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第8题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ X(z)=-\sum_{m=1}^{\infty}(-2z)^m=\frac{z}{z+1/2}
 选 C，\(|z|<1/2\)。在原点附近展开首项为 \(2z\)，对应 \(x[-1]=2\)。同一分式若取外部，会给出另一串样点。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 8 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-07/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-09/)

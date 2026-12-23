@@ -1,6 +1,6 @@
 {
   "title": "两个实极点怎样组合成单位样值响应",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 七1(b) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第七题第1小题(b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ h[n]=\left[\tfrac{15}7(-0.5)^n-\tfrac87(0.2)^n\right]u[n]
 检查 \(h[0]=1\)，再代入下一拍得 \(h[1]=-1.3\)，符合单位脉冲激励下的原递推。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 七1(b) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-26/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-28/)

@@ -1,6 +1,6 @@
 {
   "title": "从一阶有理式还原递推",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(4) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第十题(4)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]+\tfrac13y[n-1]=x[n]-\tfrac14x[n-1]
 直接计算时把上一拍输出项移到右边，系数为负三分之一。输入冲激的第二个响应值应为 \(-7/12\)。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(4) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-27/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-29/)

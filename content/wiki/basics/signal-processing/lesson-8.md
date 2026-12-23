@@ -78,18 +78,23 @@ p[n]=\frac{1+(-1)^n}{2}
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/8.svg" alt="隔点置零和抽二为什么不同，原始拍号与隔点置零后的值" width="560" height="246"><figcaption>若要保留原来的秒数坐标，抽二后的时间步长也要翻倍。把三个输出仍按原来的时钟播放，会让记录看上去快了一倍。</figcaption></figure>
 
-## 自编练习
+## 两路差 5.6 拍时该移动哪一路
 
-- [抽取后最短周期缩小多少](/wiki/basics/signal-processing/practice-26/)
+两只传感器都按 2400 Hz 记录同一次敲击。若第二路比第一路晚 5.6 拍，先把早到的第一路延迟，才可以在实时系统中比较同一事件。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+\Delta t=5.6/2400\approx2.333\ \mathrm{ms}
+\]
+
+把每拍细分为五格，5.6 拍等于 28 格。插值滤波器自身也有延迟，必须从实测总延迟中扣除或在另一路补齐。最后重新输入同一个脉冲，比较主峰位置，再用不同频率的正弦核对相位差。若残差随频率弯曲，单一时间平移无法补偿。
 
 ## 配套例题
 
-- [2019 · 九　哪些蝶形级会出现 W₃₂⁶](/wiki/basics/signal-processing/2019-09/)
-- [2020 · 七　把窄带谱放大五倍再做 DFT](/wiki/basics/signal-processing/2020-07/)
-- [2022 · 七　相同的 X(2ω) 为什么产生不同序列](/wiki/basics/signal-processing/2022-07/)
-- [2023 · 四　用两路抽取的相位找回十二个频点](/wiki/basics/signal-processing/2023-04/)
-- [2023 · 八　怎样补上 0.4 个采样周期](/wiki/basics/signal-processing/2023-08/)
-- [2018 · 一·15　插值与输出采样周期](/wiki/basics/signal-processing/2018-01-15/)
-- [2021 · 六·2　升八倍再抽三倍的带宽](/wiki/basics/signal-processing/2021-06-02/)
+- [插值与输出采样周期](/wiki/basics/signal-processing/2018-01-15/)　上海交大 2018 · 一·15
+- [抽取后最短周期缩小多少](/wiki/basics/signal-processing/practice-26/)　自编
+- [升八倍再抽三倍的带宽](/wiki/basics/signal-processing/2021-06-02/)　上海交大 2021 · 六·2
+- [相同的 X(2ω) 为什么产生不同序列](/wiki/basics/signal-processing/2022-07/)　上海交大 2022 · 七
+- [用两路抽取的相位找回十二个频点](/wiki/basics/signal-processing/2023-04/)　上海交大 2023 · 四
+- [怎样补上 0.4 个采样周期](/wiki/basics/signal-processing/2023-08/)　上海交大 2023 · 八
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

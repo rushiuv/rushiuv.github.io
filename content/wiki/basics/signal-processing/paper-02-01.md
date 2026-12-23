@@ -1,6 +1,6 @@
 {
   "title": "恒压串联电阻时的二极管温漂",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 14 页 · 原题 一1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ U_D=5-IR
 
 ## 结论与核对
 
-选 C，低于 0.7 V。电源恒压不等于管端恒压。电阻值和器件参数未给，不能把恒流温漂直接当成精确值。
+选 C，低于 0.7 V。电源恒压不等于管端恒压。电阻值和器件参数未给，不能把恒流温漂直接当成精确值。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 14 页 · 原题 一1 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-02/)

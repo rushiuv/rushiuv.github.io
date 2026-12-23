@@ -1,6 +1,6 @@
 {
   "title": "负反馈增益的稳定区间",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 9 · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第9题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 解得 \(-2.5<\beta<1.5\)。两个端点对应正负一处的极点，振荡或常值尾项都不会衰减。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 9 · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-10/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-12/)

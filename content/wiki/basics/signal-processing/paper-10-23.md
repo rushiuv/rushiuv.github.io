@@ -1,6 +1,6 @@
 {
   "title": "用门函数截取斜线",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 三1(1) · 条件重述",
+  "description": "国防科技大学 2021 年 · 第三题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x(t)=-\tfrac t2[u(t+6)-u(t)]+2\delta(t-3)
 检验总面积，三角形贡献九，冲激贡献二，合计十一。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 三1(1) · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-22/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-24/)

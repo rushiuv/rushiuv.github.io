@@ -1,6 +1,6 @@
 {
   "title": "冲激抽取中的面积系数",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一1 · 条件重述",
+  "description": "东北大学 2020 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ I=\tfrac12[(3/2)^2-3(3/2)+2]=-\tfrac18.
 结果为负，因为抽取点在多项式两根之间。若算成负四分之一，漏掉了面积缩放。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-02/)

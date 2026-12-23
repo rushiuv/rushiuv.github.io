@@ -1,6 +1,6 @@
 {
   "title": "绝对值频谱的广义反变换",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一6 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 离开原点就是 \(1/t^2\)，在原点须按有限部分分布理解，不能直接当成可积函数。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一6 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-06/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-08/)

@@ -1,6 +1,6 @@
 {
   "title": "加权后翻转再延迟",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二4 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第二题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ Y=jX'(-\omega)e^{-j\omega}.
  这里是先求导再代负频率，若直接对 \(X(-\omega)\) 求导要额外处理链式负号。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二4 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-13/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-15/)

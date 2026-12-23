@@ -1,6 +1,6 @@
 {
   "title": "希尔伯特核的频率响应",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 四1 · 条件重述",
+  "description": "海南大学 2021 年 · 第四题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(j\omega)=-j\operatorname{sgn}\omega
 正频率滞后 90°，负频率超前 90°，直流按零处理。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 四1 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-13/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-15/)

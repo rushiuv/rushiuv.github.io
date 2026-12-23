@@ -1,6 +1,6 @@
 {
   "title": "乙类推挽为何省静态功耗",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 一5 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 
 ## 结论与核对
 
-选 C，效率高。交越点恰好是乙类容易失真的位置。是否需要耦合电容还取决于供电和输出结构。
+选 C，效率高。交越点恰好是乙类容易失真的位置。是否需要耦合电容还取决于供电和输出结构。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 一5 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-04/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-06/)

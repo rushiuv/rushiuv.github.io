@@ -1,6 +1,6 @@
 {
   "title": "消除单次反射需要多长的逆滤波器",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 20(3) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第20题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ H_{\rm inv}(z)=\frac1{1+0.9z^{-1}},\quad |z|>0.9
 因果且稳定。频率接近 \(\pi\) 时原通道只有 0.1 倍，逆系统会放大该频段噪声十倍，精确反演并不保证低噪声。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 20(3) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-34/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)

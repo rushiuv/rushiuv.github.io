@@ -1,6 +1,6 @@
 {
   "title": "二阶系统的零输入初值匹配",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 17(1) · 条件重述",
+  "description": "南昌大学 2021 年 · 第17题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}=4e^{-2t}-3e^{-3t},\quad t\ge0
 在零时刻取值为一、斜率为一。尽管两项都衰减，负系数使合成波形初始短暂上升。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 17(1) · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-20/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-22/)

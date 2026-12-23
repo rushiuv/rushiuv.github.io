@@ -1,6 +1,6 @@
 {
   "title": "稳定条件如何选定双边响应",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一7 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=2e^{-3t}u(t)-e^{2t}u(-t)
 两端都趋零且绝对可积。若把两项都写成右边信号，第二项将指数增长，违反稳定条件。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一7 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-06/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-08/)

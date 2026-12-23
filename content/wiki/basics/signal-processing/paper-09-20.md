@@ -1,6 +1,6 @@
 {
   "title": "周期矩形脉冲的直流电压",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二8 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ C_0=10\times20/200=1\ \mathrm V.
 脉冲位置不影响面积。有效值需要先平方再平均，不能与直流分量混用。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二8 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-19/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-21/)

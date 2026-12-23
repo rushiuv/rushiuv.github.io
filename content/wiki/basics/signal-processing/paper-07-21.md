@@ -1,6 +1,6 @@
 {
   "title": "临界稳定的非衰减项",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七3 · 条件重述",
+  "description": "福州大学 2021 年 · 第七题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=(1-e^{-t})u(t)
 一个模态衰减，另一个保持为一。临界稳定描述自然模态，不能据此断言有界输入有界输出。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七3 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-20/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-22/)

@@ -1,6 +1,6 @@
 {
   "title": "上边带调制为何要补两倍增益",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三6(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第6小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ X(j(\omega-1000))+X(j(\omega+1000)).
 输出峰值一，带宽每侧 100 rad/s。只乘单位余弦会使幅度减半，只取正侧会失去实信号的共轭对称。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三6(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-33/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-35/)

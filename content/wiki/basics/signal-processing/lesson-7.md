@@ -102,19 +102,23 @@ v[n]=x[n]+0.5v[n-1]
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/7.svg" alt="同一个 IIR 怎样少用一组历史寄存器，拍号 n与单位脉冲响应" width="560" height="246"><figcaption>零初值和精确运算下两者等效。固定字长时，内部状态的最大值、舍入位置和饱和行为可能不同。节省寄存器后仍要检查中间数值。</figcaption></figure>
 
-## 自编练习
+## 把零点准确放到干扰频率
 
-- [差分方程里哪一项会改变极点](/wiki/basics/signal-processing/practice-27/)
+500 Hz 对应数字角频率 5π/12。在这对正负频率处放置单位圆上的零点，在相同方向、半径 0.95 处放置一对极点。记 c 为该角度的余弦。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+H(z)=K\frac{1-2cz^{-1}+z^{-2}}{1-1.9cz^{-1}+0.95^2z^{-2}}
+\]
+
+取 K 为分母在直流处的值除以分子在直流处的值，就能保持直流增益为一。理想稳态下 500 Hz 正好归零，转速漂移时则会漏过。极点越贴近单位圆，陷波越窄，暂态也会拖得更久。两路测量若通过不同滤波器，还得比较延迟。
 
 ## 配套例题
 
-- [2014 · 八　同一截止点为什么无解](/wiki/basics/signal-processing/2014-08/)
-- [2016 · 七　把模拟谐振峰移到 π/2](/wiki/basics/signal-processing/2016-07/)
-- [2017 · 八　同一高通指标的两条设计路线](/wiki/basics/signal-processing/2017-08/)
-- [2018 · 七　模拟陷波与数字陷波如何对齐](/wiki/basics/signal-processing/2018-07/)
-- [2019 · 十　冲激响应不变法的截止误差](/wiki/basics/signal-processing/2019-10/)
-- [2021 · 十　把一阶模拟高通的半功率点放到 π/3](/wiki/basics/signal-processing/2021-10/)
-- [2023 · 十　滑动求和与 Kaiser 低通的设计自由度](/wiki/basics/signal-processing/2023-10/)
-- [2020 · 六·5　高通滤波器的实现方法](/wiki/basics/signal-processing/2020-06-05/)
+- [差分方程里哪一项会改变极点](/wiki/basics/signal-processing/practice-27/)　自编
+- [同一截止点为什么无解](/wiki/basics/signal-processing/2014-08/)　上海交大 2014 · 八
+- [把一阶模拟高通的半功率点放到 π/3](/wiki/basics/signal-processing/2021-10/)　上海交大 2021 · 十
+- [把模拟谐振峰移到 π/2](/wiki/basics/signal-processing/2016-07/)　上海交大 2016 · 七
+- [模拟陷波与数字陷波如何对齐](/wiki/basics/signal-processing/2018-07/)　上海交大 2018 · 七
+- [同一高通指标的两条设计路线](/wiki/basics/signal-processing/2017-08/)　上海交大 2017 · 八
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

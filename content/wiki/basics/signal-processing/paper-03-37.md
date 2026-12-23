@@ -1,6 +1,6 @@
 {
   "title": "状态排列与反馈符号",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(3) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第四题第1小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ y[k]=x[k]-4q_2[k]-6q_1[k].
  依 \(q_1,q_2\) 排列时状态矩阵第二行是负六、负五，迹为负五，符合系统分母。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(3) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-36/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-38/)

@@ -1,6 +1,6 @@
 {
   "title": "一阶系统的冲激响应",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 16(2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第16题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ h(t)=e^{-at}u(t)
 积分面积为 \(1/a\)，与频响在零频率的值相符。时间常数 \(1/a\) 表示衰减至初值约 37% 的时间。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 16(2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-16/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-18/)

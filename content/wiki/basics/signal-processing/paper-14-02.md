@@ -1,6 +1,6 @@
 {
   "title": "复指数为什么是线性时不变系统的特征函数",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 65 页 · 原题 一2 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ y(t)=H(j\omega)e^{j\omega t}
 单个频率不被搬移，系统只改变幅度和相位。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 65 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-01/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-03/)

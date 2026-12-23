@@ -1,6 +1,6 @@
 {
   "title": "希尔伯特变换器的正负频率相移",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第19题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H_1(j\omega)=-j\operatorname{sgn}\omega
 正频率乘负虚数单位，负频率乘正虚数单位，直流按对称主值为零。幅度在非零频率不变，相位方向相反。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-28/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-30/)

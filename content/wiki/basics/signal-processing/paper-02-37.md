@@ -1,6 +1,6 @@
 {
   "title": "从复相量恢复瞬时电磁场",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 十3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第十题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -31,10 +31,8 @@
 \mathbf H=\frac{10}\eta(2\sin\theta,\cos\theta,0)\ \mathrm{A/m}
 \]
 
-点乘恒为零。峰值相量转瞬时值无需额外乘根号二。
+点乘恒为零。峰值相量转瞬时值无需额外乘根号二。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 十3 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-36/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-38/)

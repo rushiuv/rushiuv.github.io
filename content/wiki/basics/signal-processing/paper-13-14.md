@@ -1,6 +1,6 @@
 {
   "title": "带通系统何时能保留波形",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 六(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第六题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 对任意输入不能保证。若输入全部落在这两块平坦通带内，则 \(y=x/2\)，只衰减、不变形。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 六(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-13/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-15/)

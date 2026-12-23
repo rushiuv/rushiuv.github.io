@@ -1,6 +1,6 @@
 {
   "title": "矩形幅度与线性相位共同决定波形",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 16(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第16题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ f(t)=\frac1{2\pi}\int_{-2}^{2}e^{j\omega v}d\omega=\frac{\sin(2v)}{\pi v}
 这是中心在半秒处的抽样函数，中心极限为 \(2/\pi\)。带宽决定主瓣有多宽，相位的斜率决定峰落在哪里。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 16(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-20/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-22/)

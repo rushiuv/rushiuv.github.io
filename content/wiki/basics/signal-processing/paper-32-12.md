@@ -1,6 +1,6 @@
 {
   "title": "两只延迟器的状态矩阵",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 10(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第10题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ q[n+1]=\begin{bmatrix}0&1\\-0.16&-1\end{bmatrix}q[n]+\begin{bmatrix}0\\1\end{bma
 求状态矩阵的特征多项式恢复 \(z^2+z+0.16\)。调换状态顺序时输入列和输出行也必须随之调换。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 10(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-11/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-13/)

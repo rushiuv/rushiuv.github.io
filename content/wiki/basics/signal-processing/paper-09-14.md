@@ -1,6 +1,6 @@
 {
   "title": "两个错开的矩形卷积",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 二3 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ s(t)=\max(1-|t|,0).
 非零区间为 \((-1,1)\)。在边界仅单点接触，积分仍为零。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-13/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-15/)

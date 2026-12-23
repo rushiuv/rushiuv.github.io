@@ -1,6 +1,6 @@
 {
   "title": "单边变换为何多出衰减",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(s)=\int_1^\infty e^{-(s+3)t}dt=\frac{e^{-(s+3)}}{s+3}
 收敛要求 \(\Re s>-3\)。代入零频得到面积 \(e^{-3}/3\)，正好是完整指数面积的 \(e^{-3}\) 倍。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-02/)

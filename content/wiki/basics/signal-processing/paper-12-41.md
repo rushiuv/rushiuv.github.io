@@ -1,6 +1,6 @@
 {
   "title": "截止到第一对零点的频谱",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第5小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -26,7 +26,5 @@
 仅保留 \([-\pi,\pi]\) 的偶对称主瓣。不能用三角形直接代替这条曲线，三角形属于时域。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-40/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-42/)

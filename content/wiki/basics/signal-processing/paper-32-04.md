@@ -1,6 +1,6 @@
 {
   "title": "固定网格能否跟随任意时移",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 3(2) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第3题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ S[1](t-T/2)\ne S[1(\cdot-T/2)](t)
 系统时变。整数倍周期移动时两者相同，但时不变性要求对所有允许的连续时移都成立。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 3(2) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-03/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-05/)

@@ -1,6 +1,6 @@
 {
   "title": "从外侧收敛域读出因果序列",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 17 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第17题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(z)=1+0.5z^{-1}+0.25z^{-2}+\cdots
 \(x[n]=0.5^nu[n]\)。把前三项代回 \(x[n]-0.5x[n-1]\)，只在原点留下单位样值。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 17 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-17/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-19/)

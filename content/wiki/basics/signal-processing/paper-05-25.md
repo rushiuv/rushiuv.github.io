@@ -1,6 +1,6 @@
 {
   "title": "带限微分器输出只剩哪个谐波",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八3 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第八题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 化简为 \(y(t)=-9\pi\sin(3\pi t)\)。负号来自两个虚数单位相乘。原冲激列是偶函数，微分后得到奇函数。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八3 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-24/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-26/)

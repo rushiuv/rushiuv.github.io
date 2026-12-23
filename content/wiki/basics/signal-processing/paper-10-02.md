@@ -1,6 +1,6 @@
 {
   "title": "冲激响应卷积的适用范围",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一2 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zs}(t)=\int_{-\infty}^\infty x(\tau)h(t-\tau)d\tau
 选 B，零状态响应。初始储能引起的零输入响应还要另加，卷积中也可能含启动暂态。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-01/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-03/)

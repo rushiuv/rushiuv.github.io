@@ -1,6 +1,6 @@
 {
   "title": "两个居中矩形串联的输出谱",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第5小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ F_2=4(\sin\omega/\omega)^2.
 零频值四等于两矩形面积乘积。时域卷积为高二、底宽四的三角形，面积也为四。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-39/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-41/)

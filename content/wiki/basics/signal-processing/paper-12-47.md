@@ -1,6 +1,6 @@
 {
   "title": "等阶离散传递函数的直接项",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四6(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第6小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=-\tfrac12\delta[n]+(2\cdot3^n-2^n/2)u[n].
  零拍为一，下一拍五。若遗漏常数项，零拍会成一点五。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四6(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-46/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-48/)

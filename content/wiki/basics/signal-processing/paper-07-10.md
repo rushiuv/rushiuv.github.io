@@ -1,6 +1,6 @@
 {
   "title": "右边指数与阶跃卷积",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 三1 · 条件重述",
+  "description": "福州大学 2021 年 · 第三题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=u(t)\int_0^te^{-\alpha\tau}d\tau=\frac{1-e^{-\alpha t}}{\alpha}u(t)
 初值零，终值 \(1/\alpha\)。对结果求导应还原原指数，这也是检验卷积的方法。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 三1 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-09/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-11/)

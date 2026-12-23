@@ -1,6 +1,6 @@
 {
   "title": "两个理想低通核卷积",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一3 · 条件重述",
+  "description": "海南大学 2021 年 · 第一题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=\frac{\sin(\pi t)}{\pi t}
 相当于把已经带限的信号再通过更宽的理想低通，频谱不变。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一3 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-02/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-04/)

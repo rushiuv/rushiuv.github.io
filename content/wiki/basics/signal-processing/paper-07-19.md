@@ -1,6 +1,6 @@
 {
   "title": "负反馈闭环表达式",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七1 · 条件重述",
+  "description": "福州大学 2021 年 · 第七题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(s)=\frac1{s^2+s+K-6}
 令 \(K=0\) 应还原前向通路。负反馈在分母中对应加号。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七1 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-18/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-20/)

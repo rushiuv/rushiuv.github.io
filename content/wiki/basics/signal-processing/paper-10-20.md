@@ -1,6 +1,6 @@
 {
   "title": "Z 平面旋转半周",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二5 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第二题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x_1[n]=(-1)^nx[n]
 在单位圆上等价于频谱平移 \(\pi\)，收敛环半径保持不变。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二5 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-19/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-21/)

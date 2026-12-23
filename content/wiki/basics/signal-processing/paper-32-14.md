@@ -1,6 +1,6 @@
 {
   "title": "余弦相乘为何只看相邻谐波",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 11 · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第11题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ F_{1,n}=\tfrac12(F_{n-1}+F_{n+1})
 令原信号为同频余弦，零次项便是两个二分之一再取平均，得到二分之一，与平方余弦的周期平均相符。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 11 · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-13/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-15/)

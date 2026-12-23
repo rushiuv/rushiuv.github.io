@@ -1,6 +1,6 @@
 {
   "title": "从线性和时不变性推出卷积",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 23 页 · 原题 四3(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第四题第3小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=\int_{-\infty}^{\infty}x(\tau)h(t-\tau)d\tau.
 这就是 \(x*h\)。若系统因果，晚于 \(t\) 的输入不参与当前输出。非零初态产生的自由响应还应单独加入。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 23 页 · 原题 四3(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-41/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)

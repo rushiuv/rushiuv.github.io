@@ -1,6 +1,6 @@
 {
   "title": "第二个脉冲怎样终止自然尾项",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 52 页 · 原题 六4 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第六题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ Y(z)=\frac{1-q^4}{1-q}=1+q+q^2+q^3
 \(y[n]=\sum_{k=0}^3a^k\delta[n-k]\)。按未抵消系统极点判断，无持续自然尾项。两次激励之间仍有短时的齐次递推过程。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 52 页 · 原题 六4 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-41/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)

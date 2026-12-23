@@ -1,6 +1,6 @@
 {
   "title": "两只不同宽度矩形的卷积梯形",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 三 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第三题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -26,7 +26,5 @@
 依次连接 \((-6,0),(-4,2),(2,2),(4,0)\)。三段函数依次为 \(t+6,2,4-t\)，其余为零。面积为 16，与两矩形面积之积一致。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 三 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-12/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-14/)

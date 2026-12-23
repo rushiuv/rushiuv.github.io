@@ -1,6 +1,6 @@
 {
   "title": "高通滤波后保留哪条谱线",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三5(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第5小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[k]=2\cos(0.7\pi k).
  双边稳态输入无需乘阶跃，否则会额外引入启动频谱。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三5(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-30/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-32/)

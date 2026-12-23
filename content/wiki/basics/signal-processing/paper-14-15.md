@@ -1,6 +1,6 @@
 {
   "title": "卷积在第五秒的重叠区",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二5 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第二题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 也可用梯形两端高度 3 和 1、宽度 2 验算。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二5 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-14/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-16/)

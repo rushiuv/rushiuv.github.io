@@ -1,6 +1,6 @@
 {
   "title": "离散非周期序列的频域",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 一9 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第一题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 A，连续且周期。有限点 DFT 才是在这一连续频率轴上再抽取网格。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 一9 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-08/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-10/)

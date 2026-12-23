@@ -1,6 +1,6 @@
 {
   "title": "运放平衡电阻怎样选取",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第三题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@ R_1=(1/4+1/6+1/24)^{-1}\,\mathrm{k\Omega}
 
 ## 结论与核对
 
-依次为 \(24/11\)、\(4.8\)、\(100\) kΩ。严格理想运放没有偏置电流，阻值并非唯一，这里给的是实际设计中的常规匹配值。
+依次为 \(24/11\)、\(4.8\)、\(100\) kΩ。严格理想运放没有偏置电流，阻值并非唯一，这里给的是实际设计中的常规匹配值。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三1 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-08/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-10/)

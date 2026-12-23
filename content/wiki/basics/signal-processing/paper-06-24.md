@@ -1,6 +1,6 @@
 {
   "title": "读出前馈和反馈抽头",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四3(1) · 条件重述",
+  "description": "东北大学 2020 年 · 第四题第3小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]-\tfrac34y[n-1]+\tfrac18y[n-2]=x[n]+\tfrac13x[n-1].
 静止时施加脉冲，零拍为一，下一拍应为 \(3/4+1/3=13/12\)，可用来检查符号。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四3(1) · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-23/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-25/)

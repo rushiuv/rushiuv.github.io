@@ -1,6 +1,6 @@
 {
   "title": "衰减序列的因果性与稳定性",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 五1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 因果且 BIBO 稳定。若输入绝对值不超过一，输出绝对值不超过五，说明无限长尾部也能有有限总影响。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-20/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-22/)

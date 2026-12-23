@@ -1,6 +1,6 @@
 {
   "title": "升余弦脉冲能量",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 三2 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第三题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ E=\frac{2\pi}{\omega}\cdot\frac38=\frac{3\pi}{4\omega}
 角频率翻倍时，峰值不变而脉冲宽度减半，能量也应减半。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 三2 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-16/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-18/)

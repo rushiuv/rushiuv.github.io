@@ -1,6 +1,6 @@
 {
   "title": "固定时钟采样是否线性",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 11 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第11题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ p(ax_1+bx_2)=apx_1+bpx_2
 填线性。按连续时间输入输出比较，它是时变系统，只有整周期平移能和采样交换。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 11 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-10/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-12/)

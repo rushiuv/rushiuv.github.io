@@ -1,6 +1,6 @@
 {
   "title": "冲激和门函数的累积图",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ I=2u(t+2)+r(t)-r(t-2).
  负二以前为零，负二至零保持二，零至二升至四，之后保持四。负时间初值不能擅自减去二。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-29/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-31/)

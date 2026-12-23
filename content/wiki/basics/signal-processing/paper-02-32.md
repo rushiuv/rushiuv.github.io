@@ -1,6 +1,6 @@
 {
   "title": "极化与自由电荷如何区分",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 八2 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第八题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -29,10 +29,8 @@
 \mathbf D=\epsilon_0\mathbf E+\mathbf P=\epsilon_0(1+\chi_e)\mathbf E
 \]
 
-电位移已计入极化贡献，不能再把同一部分束缚电荷作为自由电荷重复计算。
+电位移已计入极化贡献，不能再把同一部分束缚电荷作为自由电荷重复计算。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 八2 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-31/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-33/)

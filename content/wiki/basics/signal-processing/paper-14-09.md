@@ -1,6 +1,6 @@
 {
   "title": "时间反转为何线性却非因果",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 一9 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第一题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 B，线性非因果。输出幅度仍受同一个上界约束，所以也满足有界输入有界输出稳定。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 一9 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-08/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-10/)

@@ -1,6 +1,6 @@
 {
   "title": "平方和卷积的带宽为何不同",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 5 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第5题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ B=(200,100,200)\ \mathrm{Hz}
 按通常满带宽上界取两倍，选 A，依次为 400、200、400 Hz。实际频谱若有空洞，乘积的带宽还可能更小。边界单频采样应留余量。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 5 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-04/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-06/)

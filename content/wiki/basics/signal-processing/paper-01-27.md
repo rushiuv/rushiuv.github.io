@@ -1,6 +1,6 @@
 {
   "title": "偶频谱对应的原点斜率",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(a2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第22题(a2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ x'(0)=\frac1{2\pi}\int_{-1}^{1}j\omega X(\omega)d\omega
 斜率为零。实偶频谱产生光滑偶函数，这也能从时域对称性独立验证。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(a2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-26/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-28/)

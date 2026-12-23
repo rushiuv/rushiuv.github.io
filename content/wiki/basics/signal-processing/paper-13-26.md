@@ -1,6 +1,6 @@
 {
   "title": "反馈权重稳定范围",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第十题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 边界会出现不衰减的交替或恒定尾项。零增益时为直通，也在稳定范围内。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-25/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-27/)

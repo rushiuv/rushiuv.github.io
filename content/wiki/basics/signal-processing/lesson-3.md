@@ -78,41 +78,23 @@ I=\cos\varphi,\qquad Q=\sin\varphi
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/3.svg" alt="同频解调为什么会怕相位差，相位差（度）与同相支路 I" width="560" height="246"><figcaption>两路参考必须正交，增益也要一致。把 Q 路增益调成 0.9，合成结果便随相位在 0.9 与 1 之间变化。</figcaption></figure>
 
-## 自编练习
+## 为什么改采样率比改 FFT 点数有用
 
-- [先带限再采样能保住哪一段](/wiki/basics/signal-processing/practice-03/)
-- [延时与衰减从哪一刻开始](/wiki/basics/signal-processing/practice-04/)
-- [两个有周期的波形相加后还有周期吗](/wiki/basics/signal-processing/practice-09/)
-- [正弦时钟与输入相乘，时移误差多大](/wiki/basics/signal-processing/practice-13/)
-- [调制后上下边带怎样分配幅度](/wiki/basics/signal-processing/practice-15/)
-- [把时域导数移到频域后，零频发生什么](/wiki/basics/signal-processing/practice-20/)
-- [矩形谱的高度怎样决定中心样值](/wiki/basics/signal-processing/practice-25/)
+记录仪按每秒 900 点采样时，500 Hz 与 400 Hz 的零相位余弦在每个采样时刻取值相同。单凭这一组数，任何频谱算法都无法区分两者。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+\cos(2\pi\,500n/900)=\cos(2\pi\,400n/900)
+\]
+
+把采样率提高到 2400 Hz，保持转速不变，并用模拟低通限制 1200 Hz 以上的分量。现在两条候选频率都在第一奈奎斯特区，可以通过观测出现在哪个频点来辨认。下一讲就用这组新数据。
 
 ## 配套例题
 
-- [2014 · 四　平顶采样的孔径效应](/wiki/basics/signal-processing/2014-04/)
-- [2014 · 六　只取基带与只取直流各需多快采样](/wiki/basics/signal-processing/2014-06/)
-- [2015 · 四　三角频响截掉一半后如何重建](/wiki/basics/signal-processing/2015-04/)
-- [2015 · 六　每周期五个样本，七条谱线怎样折叠](/wiki/basics/signal-processing/2015-06/)
-- [2016 · 二　先限带再乘载波，哪些谱线能通过](/wiki/basics/signal-processing/2016-02/)
-- [2017 · 一　两次混频后为何留下一个 V 形谱](/wiki/basics/signal-processing/2017-01/)
-- [2017 · 六　500 Hz 采样后为什么变成 400 Hz](/wiki/basics/signal-processing/2017-06/)
-- [2018 · 三　采样副本相减后只剩哪些谱线](/wiki/basics/signal-processing/2018-03/)
-- [2018 · 七　模拟陷波与数字陷波如何对齐](/wiki/basics/signal-processing/2018-07/)
-- [2019 · 一　缩放相关核如何移动通带](/wiki/basics/signal-processing/2019-01/)
-- [2019 · 五　从幅相图读出低通微分器](/wiki/basics/signal-processing/2019-05/)
-- [2019 · 十　冲激响应不变法的截止误差](/wiki/basics/signal-processing/2019-10/)
-- [2020 · 四　一拍差分再积分为什么变成阶梯](/wiki/basics/signal-processing/2020-04/)
-- [2020 · 五　正交解调为何不怕固定相位偏差](/wiki/basics/signal-processing/2020-05/)
-- [2021 · 二　并联相减怎样滤掉周期信号的直流](/wiki/basics/signal-processing/2021-02/)
-- [2021 · 五　采样镜像怎样通过微分与希尔伯特级联](/wiki/basics/signal-processing/2021-05/)
-- [2023 · 五　两级混频怎样把梯形谱切成基带](/wiki/basics/signal-processing/2023-05/)
-- [2023 · 八　怎样补上 0.4 个采样周期](/wiki/basics/signal-processing/2023-08/)
-- [2018 · 一·6　余弦调制与双边指数谱](/wiki/basics/signal-processing/2018-01-06/)
-- [2018 · 一·14　抗混叠与重建的测量点](/wiki/basics/signal-processing/2018-01-14/)
-- [2020 · 六·1　数字频率的主值区间](/wiki/basics/signal-processing/2020-06-01/)
-- [2020 · 六·2　模拟与数字角频率换算](/wiki/basics/signal-processing/2020-06-02/)
-- [2022 · 六·2　卷积、平方与混叠](/wiki/basics/signal-processing/2022-06-02/)
-- [2023 · 七·3　车轮倒转与时间采样](/wiki/basics/signal-processing/2023-07-03/)
+- [先带限再采样能保住哪一段](/wiki/basics/signal-processing/practice-03/)　自编
+- [平顶采样的孔径效应](/wiki/basics/signal-processing/2014-04/)　上海交大 2014 · 四
+- [正弦时钟与输入相乘，时移误差多大](/wiki/basics/signal-processing/practice-13/)　自编
+- [调制后上下边带怎样分配幅度](/wiki/basics/signal-processing/practice-15/)　自编
+- [只取基带与只取直流各需多快采样](/wiki/basics/signal-processing/2014-06/)　上海交大 2014 · 六
+- [500 Hz 采样后为什么变成 400 Hz](/wiki/basics/signal-processing/2017-06/)　上海交大 2017 · 六
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

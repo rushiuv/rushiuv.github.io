@@ -1,6 +1,6 @@
 {
   "title": "积分上限与输入延时相互抵消",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 二(1) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第二题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=e^{1-t}u(t)
 输入取单位冲激后，积分在 \(\tau=1\) 才有贡献，条件是 \(t+1\ge1\)，复核开关在零时刻。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 二(1) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-02/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-04/)

@@ -1,6 +1,6 @@
 {
   "title": "周期冲激列的每条谐波为何等高",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八1 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第八题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x(t)=\frac32\sum_{k=-\infty}^{\infty}e^{j3\pi kt}
 等式按广义函数理解。直流系数正好是单位时间内的平均冲激面积。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八1 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-22/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-24/)

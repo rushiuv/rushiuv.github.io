@@ -1,6 +1,6 @@
 {
   "title": "用两组全响应消去初始状态",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 三4 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第三题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zs}[k]=(1/2)^ku[k]
 这个推理依赖初值按同一状态坐标线性缩放。单独用任一全响应除以输入会混入初始状态。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 三4 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-16/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-18/)

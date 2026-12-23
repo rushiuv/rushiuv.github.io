@@ -1,6 +1,6 @@
 {
   "title": "一阶低通怎样改写余弦相位",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 30 页 · 原题 一2 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ y(t)=\cos(t-25^\circ)/\sqrt2
 若输入从零时刻才接通，还需计入暂态，本题未乘阶跃。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 30 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-01/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-03/)

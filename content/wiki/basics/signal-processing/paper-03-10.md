@@ -1,6 +1,6 @@
 {
   "title": "频谱积分为何只留下零拍",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二2(3) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第2小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 答案 \(6\pi\)。原点位置会改变结果，不能用四项之和代替零拍。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二2(3) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-09/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-11/)

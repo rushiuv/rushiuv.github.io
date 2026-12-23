@@ -1,6 +1,6 @@
 {
   "title": "零初态能消除哪一部分响应",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 三3 · 条件重述",
+  "description": "广州大学 2021 年 · 第三题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 A。初态为零不能排除输入启动激发的自然模态。零状态响应若恒零，也不能只凭此否定非零初态的作用。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 三3 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-22/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-24/)

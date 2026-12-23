@@ -1,6 +1,6 @@
 {
   "title": "二倍速播放的音调",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二6(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第6小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 音调升高一个八度，例如 440 Hz 变成 880 Hz。这里没有采用保音调变速算法。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二6(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-14/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-16/)

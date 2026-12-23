@@ -1,6 +1,6 @@
 {
   "title": "先模拟滤波再采样，数字滤波会翻转哪条谱线",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第五题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -42,7 +42,5 @@ y[n]=3+6\cos(\pi n/5)-4\cos(3\pi n/5)
 中间频带的负号表示相位翻转。25 rad/s 那项正好落在数字频率 \(\pi\)，最后被滤除。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五3 · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-20/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-22/)

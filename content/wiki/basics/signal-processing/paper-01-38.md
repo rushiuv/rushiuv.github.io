@@ -1,6 +1,6 @@
 {
   "title": "三种响应中有没有稳定的一种",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 26(2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第26题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 三个区域都不稳定。单位圆恰好是边界也不够，必须整圈属于收敛域。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 26(2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-37/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-39/)

@@ -1,6 +1,6 @@
 {
   "title": "镜像零极点能否低通",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 二1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第二题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 判断为假。高频与低频的增益相同，属于带常数增益的全通结构。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 二1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-10/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-12/)

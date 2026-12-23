@@ -1,6 +1,6 @@
 {
   "title": "矩形脉冲经过指数核",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 二(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第二题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=g(t+2)-g(t-1)
 负二秒之前为零，一秒时达到 \(e(1-e^{-3})\)。关闭后只余这部分储存量按 \(e^{-(t-1)}\) 衰减。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 二(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-03/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-05/)

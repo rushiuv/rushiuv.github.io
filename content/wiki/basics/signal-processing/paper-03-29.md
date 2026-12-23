@@ -1,6 +1,6 @@
 {
   "title": "由冲激响应还原微分方程",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三4(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第4小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y''+4y'+3y=x'+7x.
 分子一次所以右边不能漏掉 \(x'\)。常值输入的稳态增益 \(7/3\) 与冲激响应积分一致。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三4(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-28/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-30/)

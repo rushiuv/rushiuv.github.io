@@ -1,6 +1,6 @@
 {
   "title": "初速度激发的衰减振荡",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四1(2a) · 条件重述",
+  "description": "东北大学 2020 年 · 第四题第1小题(2a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}=-e^{-t}\sin2t,\quad t\ge0.
  初始位移为零不表示储能为零，还要看初速度。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四1(2a) · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-20/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-22/)

@@ -1,6 +1,6 @@
 {
   "title": "信号放慢三倍能把采样间隔放大多少",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 31 页 · 原题 一9 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第一题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ T_{\max}=3\pi/\omega_M
 这是理论边界，有端点谱线时需留裕量，避免正负频率在边界重合。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 31 页 · 原题 一9 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-08/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-10/)

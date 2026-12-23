@@ -1,6 +1,6 @@
 {
   "title": "电阻电压中的直接输入项",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四7(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第7小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ u_{R1}=-i_L,\qquad u_{R2}=u_c+u_{s2}.
  第二路对右电源存在直接通路，不能只写状态项。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四7(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-50/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)

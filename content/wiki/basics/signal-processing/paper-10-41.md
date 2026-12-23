@@ -1,6 +1,6 @@
 {
   "title": "一阶递推偏爱低频还是高频",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 52 页 · 原题 六3 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第六题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 正系数低通，负系数高通，零系数全频直通。靠近正负一只会增强选择性，分类无需等到接近边界。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 52 页 · 原题 六3 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-40/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-42/)

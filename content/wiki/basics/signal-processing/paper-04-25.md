@@ -1,6 +1,6 @@
 {
   "title": "九成能量带宽",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 七 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第七题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ W=\alpha\tan(0.45\pi)\approx6.314\alpha
 这是单侧边界。取 \(W=\alpha\) 时只包含一半能量，可见谱尾不能忽略。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 七 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-24/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-26/)

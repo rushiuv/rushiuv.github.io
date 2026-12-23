@@ -1,6 +1,6 @@
 {
   "title": "两极点内侧的左边响应",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 26(1b) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第26题(1b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=2\delta[n]+(9\cdot2^{-n}-8)u[-n-1]
 第零拍只剩 2。将分式同乘 \(z^2\) 后代入零也得到 2，验证左边展开的常数项。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 26(1b) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-35/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-37/)

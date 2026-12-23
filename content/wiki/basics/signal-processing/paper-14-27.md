@@ -1,6 +1,6 @@
 {
   "title": "电荷重分配后的电阻电压",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四4(2a) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第四题第4小题(2a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ u_R(t)=\frac{U_0}3e^{-t/3},\quad t>0
 初始值来自电荷守恒，不能假定两只理想电容各自保持原电压。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四4(2a) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-26/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-28/)

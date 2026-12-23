@@ -1,6 +1,6 @@
 {
   "title": "三阶系统的零状态响应",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(1) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第九题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zs}=\tfrac16e^{-t}(1-e^{-t})^3u(t)
 展开即四个衰减指数。零点附近首项为 \(t^3/6\)，与输出及前两阶导数初值全零相符。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(1) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-20/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-22/)

@@ -1,6 +1,6 @@
 {
   "title": "正负冲激反号的时域结果",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 二2 · 条件重述",
+  "description": "东北大学 2020 年 · 第二题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)=\frac{e^{-j\omega_0t}-e^{j\omega_0t}}{2\pi}=-\frac j\pi\sin(\omega_0t).
 选 C。频谱为实奇函数，时域应为纯虚奇函数，余弦项不可能保留。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 二2 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-06/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-08/)

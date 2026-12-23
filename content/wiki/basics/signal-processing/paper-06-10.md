@@ -1,6 +1,6 @@
 {
   "title": "左序列为何带负号",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 二5 · 条件重述",
+  "description": "东北大学 2020 年 · 第二题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(z)=\frac{1/4}{1-az^{-1}}-\frac{2/3}{1-bz^{-1}}.
 须有 \(|a|<|z|<|b|\)。若只知实数大小，不能保证交集存在，例如 \(a=-3,b=2\)。负侧要求 \(b\ne0\)。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 二5 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-09/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-11/)

@@ -1,6 +1,6 @@
 {
   "title": "低通截止频率的两个边界",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五3 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第五题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 
 ## 结论与核对
 
-用理想低通，实际宜把截止点放在开区间内。参考解的上界 \(2.6\omega_0\) 未计入相邻镜像，取二倍基准频率已会漏入干扰。
+用理想低通，实际宜把截止点放在开区间内。若用上界 \(2.6\omega_0\) 未计入相邻镜像，取二倍基准频率已会漏入干扰。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五3 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-36/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-38/)

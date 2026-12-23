@@ -1,6 +1,6 @@
 {
   "title": "积分器输出为何必须说明初值",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第三题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@ U_{o4}(t)=U_{o4}(0)-\frac{1}{RC}\int_0^t U_{o3}(v)\,dv
 
 ## 结论与核对
 
-时间用秒，输出用伏，得到 \(U_{o4}(t)=U_{o4}(0)-2t\)。若从零初值开始才是 \(-2t\)，单独给出恒定输入不能决定初始电压。
+时间用秒，输出用伏，得到 \(U_{o4}(t)=U_{o4}(0)-2t\)。若从零初值开始才是 \(-2t\)，单独给出恒定输入不能决定初始电压。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三3 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-12/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-14/)

@@ -1,6 +1,6 @@
 {
   "title": "半周期矩形为何只剩奇次正弦",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 三1 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第三题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)\sim\tfrac12+\sum_{m=0}^\infty\frac{2\sin[(2m+1)\pi t]}{(2m+1)\pi}
 在跳变处级数收敛到左右极限平均数 \(1/2\)。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 三1 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-11/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-13/)

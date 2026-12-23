@@ -1,6 +1,6 @@
 {
   "title": "负斜率冲激的抽取",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一1 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 D，\((2-3)/2=-0.5\)。负号来自多项式本身，冲激翻转不改变面积符号。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-02/)

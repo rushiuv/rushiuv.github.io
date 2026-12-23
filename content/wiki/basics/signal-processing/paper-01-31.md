@@ -1,6 +1,6 @@
 {
   "title": "抑制载波调制的时域与频域",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 12 页 · 原题 24(1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第24题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -33,10 +33,8 @@ S(\omega)=\tfrac{\pi K}2\sum_{\nu\in\{\omega_+,\omega_-\}}[\delta(\omega-\nu)+\d
 
 ## 结论与核对
 
-正负各两根，中心没有独立载波。参考解的谱线权重少了本约定下的 \(\pi\)。将四个面积相加再除以 \(2\pi\)，应恢复 \(s(0)=K\)。
+正负各两根，中心没有独立载波。谱线权重不能漏掉 \(\pi\)。将四个面积相加再除以 \(2\pi\)，应恢复 \(s(0)=K\)。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 12 页 · 原题 24(1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-30/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-32/)

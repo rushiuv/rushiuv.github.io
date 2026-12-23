@@ -1,6 +1,6 @@
 {
   "title": "同相支路的两座半圆谱",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(2a) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第19题(2a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ X_1(\omega)=\tfrac12[F(\omega-4)+F(\omega+4)]
 两份支集为 \([-6,-2]\) 和 \([2,6]\)，峰高都为 1。负频率一侧同样朝上，符合实偶时域乘积。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(2a) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-29/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-31/)

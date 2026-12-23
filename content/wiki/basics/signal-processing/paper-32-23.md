@@ -1,6 +1,6 @@
 {
   "title": "三个抽样函数相乘的带宽",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 17(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第17题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ B=30+25+25=80\ \mathrm{Hz}
 最高频率按谱支集上界取 80 Hz。只有频域相乘时才取交集，这里发生在时域的乘法会让频率相加。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 17(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-22/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-24/)

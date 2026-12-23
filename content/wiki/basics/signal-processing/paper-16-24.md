@@ -1,6 +1,6 @@
 {
   "title": "输出方程如何读取支路正负号",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 75 页 · 原题 18(2) · 条件重述",
+  "description": "南昌大学 2021 年 · 第18题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]=x_1[n]-2x_2[n]
 因此输出行向量 \(C=[1,-2,0]\)，直通项 \(D=0\)。第三状态仍会通过递推影响未来输出。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 75 页 · 原题 18(2) · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-23/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)

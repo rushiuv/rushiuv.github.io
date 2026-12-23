@@ -1,6 +1,6 @@
 {
   "title": "一次反射如何写成双抽头系统",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 20(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第20题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(z)=1+\alpha z^{-1}
 送入单位样值，只会在第零拍和第一拍分别读到 1 和 \(\alpha\)。没有反馈，后面不会连续出现反射。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 20(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-32/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-34/)

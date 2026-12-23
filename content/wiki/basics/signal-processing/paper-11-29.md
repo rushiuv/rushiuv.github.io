@@ -1,6 +1,6 @@
 {
   "title": "怎样区分衰减暂态与直流稳态",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 七3 · 条件重述",
+  "description": "海南大学 2021 年 · 第七题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 暂态是全部 \((1-3t)e^{-t}\)，稳态为 0 V。零交叉发生于三分之一秒，不能把这个瞬间当成已经达到稳态。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 七3 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-28/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-30/)

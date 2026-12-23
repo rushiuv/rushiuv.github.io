@@ -1,6 +1,6 @@
 {
   "title": "接地半球的静电边值条件",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 九1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第九题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -21,10 +21,8 @@
 
 ## 结论与核对
 
-靠近点电荷时，扣除 \(Q/(4\pi\epsilon_0|\mathbf r-h\hat z|)\) 后的剩余电位应当有限。此条件保留真实源，防止把全零解误当成答案。
+靠近点电荷时，扣除 \(Q/(4\pi\epsilon_0|\mathbf r-h\hat z|)\) 后的剩余电位应当有限。此条件保留真实源，防止把全零解误当成答案。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 九1 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-32/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-34/)

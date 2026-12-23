@@ -1,6 +1,6 @@
 {
   "title": "希尔伯特变换的符号",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二2 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第二题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=2\sin\omega_0t-3\cos\omega_0t
 两路振幅均保持，合成幅度仍是 \(\sqrt{13}\)。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二2 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-16/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-18/)

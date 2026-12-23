@@ -1,6 +1,6 @@
 {
   "title": "从极零图搭出直接型结构",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 14 · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第14题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -36,7 +36,5 @@ v[n]=x[n]-v[n-1]-0.75v[n-2]
 输出为 \(2v[n-1]+2v[n-2]\)。冲激输入的首拍为零，第二拍为 2，既验证延迟又验证增益。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 14 · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-17/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-19/)

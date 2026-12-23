@@ -1,6 +1,6 @@
 {
   "title": "一阶微分方程的频响",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 16(1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第16题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(j\omega)=\frac1{a+j\omega}
 直流增益为 \(1/a\)，与恒定输入达到平衡后导数为零一致。频率越高，模越小，属于低通。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 16(1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-15/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-17/)

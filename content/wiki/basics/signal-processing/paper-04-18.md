@@ -1,6 +1,6 @@
 {
   "title": "冲激采样后的箭头权重",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 三3 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第三题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=\tfrac12\delta(t-\pi/(2\omega))
 在正半轴相应位置画向上箭头并标二分之一，标的是积分权重。乘法取样与卷积平移的图形不同。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 三3 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-17/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-19/)

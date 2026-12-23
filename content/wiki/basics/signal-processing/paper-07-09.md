@@ -1,6 +1,6 @@
 {
   "title": "负比例伸展梯形",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 二3 · 条件重述",
+  "description": "福州大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 依次连线并在两侧补零。底宽翻倍、平台高度不变，不能将自变量的二分之一误作横轴缩短。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-08/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-10/)

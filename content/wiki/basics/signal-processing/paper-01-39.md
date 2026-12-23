@@ -1,6 +1,6 @@
 {
   "title": "三阶方程如何写成状态方程",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 27(1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第27题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -37,10 +37,8 @@ A=\begin{bmatrix}0&1&0\\0&0&1\\-8&-14&-7\end{bmatrix},\quad B=\begin{bmatrix}0\\
 
 ## 结论与核对
 
-参考解末页把输入列写成第一行是 3，与前页标量式冲突。取零状态、单位输入，初始变化率应为第三分量 3，第一分量仍为零。
+把 3 放在输入列第一行会与标量方程冲突。取零状态、单位输入，初始变化率应为第三分量 3，第一分量仍为零。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 27(1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-38/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-40/)

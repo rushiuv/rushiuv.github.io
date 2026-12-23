@@ -1,6 +1,6 @@
 {
   "title": "已知右初值怎样求零输入响应",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四2(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第2小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}=4e^{-t}-3e^{-2t},\quad t\ge0.
  不能把已经受冲激影响的右导数三直接当作自由响应的初斜率。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四2(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-31/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-33/)

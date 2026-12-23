@@ -1,6 +1,6 @@
 {
   "title": "逆向恢复门函数与冲激",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x(t)=u(t)-u(t-2)+2\delta(t+2).
  在负二处标面积二的箭头，零至二画高一矩形。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-28/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-30/)

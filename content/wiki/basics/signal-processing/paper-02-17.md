@@ -1,6 +1,6 @@
 {
   "title": "三极点反馈环路的起振边界",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 四3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第四题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ p^3+111p^2+1110p+1000(1-103F_n)=0
 
 ## 结论与核对
 
-临界值 \(F_n=-122.21/103\approx-1.187\)，对应频率 \(10^8\sqrt{1110}\) Hz。更负时振荡增长，能否维持有限振幅还取决于非线性。若反馈网络限制幅值不超过 1，则达不到此界。
+临界值 \(F_n=-122.21/103\approx-1.187\)，对应频率 \(10^8\sqrt{1110}\) Hz。更负时振荡增长，能否维持有限振幅还取决于非线性。若反馈网络限制幅值不超过 1，则达不到此界。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 四3 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-16/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-18/)

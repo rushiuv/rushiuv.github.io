@@ -1,6 +1,6 @@
 {
   "title": "两项离散余弦的周期与功率",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 一2 · 条件重述",
+  "description": "华南理工大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ N=40,\qquad P=\tfrac12+\tfrac12=1
 是功率信号。每四十拍两余弦正交，平方和贡献四十，重复无穷次后能量发散。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 61 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-01/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-03/)

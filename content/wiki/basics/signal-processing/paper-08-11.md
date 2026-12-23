@@ -1,6 +1,6 @@
 {
   "title": "两个提前冲激如何叠加分段折线",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 二 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第二题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -26,7 +26,5 @@
 在 \([-2,-1)\) 为 \(t+3\)，在 \((-1,0]\) 为 \(t+4\)，在 \((0,1]\) 为 \(2-2t\)，其余为零。按原式单点约定 \(y(-1)=4\)，左右极限分别为 2 与 3，画图应单独标点。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 二 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-10/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-12/)

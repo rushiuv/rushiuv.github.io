@@ -1,6 +1,6 @@
 {
   "title": "常量输入下的反馈误差信号",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 八3 · 条件重述",
+  "description": "海南大学 2021 年 · 第八题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 恒定稳态下 \(y_2=1.2\)。若改成静止时接通 \(2u(t)\)，则初始误差为 2，1.2 仅是最终值。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 八3 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-31/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)

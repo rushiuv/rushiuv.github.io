@@ -1,6 +1,6 @@
 {
   "title": "衰减正弦的频谱",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 5 · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第5题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ F=\frac4{20-\omega^2+4j\omega}
 零频率取值为 0.2，对应衰减振荡的净面积。实部偶、虚部奇，符合实时域信号的共轭对称性。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 5 · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-05/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-07/)

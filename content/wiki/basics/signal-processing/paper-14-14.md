@@ -1,6 +1,6 @@
 {
   "title": "余弦的能量与平均功率",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二4 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第二题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -21,10 +21,8 @@
 
 ## 结论与核对
 
-功率信号，\(E=\infty,P=1/2\)。汇编作答把平均功率写成零，混淆了信号均值与平方均值。
+功率信号，\(E=\infty,P=1/2\)。把平均功率写成零，混淆了信号均值与平方均值。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二4 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-13/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-15/)

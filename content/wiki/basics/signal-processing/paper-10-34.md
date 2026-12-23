@@ -1,6 +1,6 @@
 {
   "title": "输入与系统极点重合",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 四4 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第四题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=u(t)\int_0^te^{-t}d\tau=te^{-t}u(t)
 输出先升后降，在一秒处取峰值 \(1/e\)。重极点使指数前多一个时间因子。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 四4 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-33/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-35/)

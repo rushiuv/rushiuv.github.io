@@ -1,6 +1,6 @@
 {
   "title": "没有给收敛域也能判断因果吗",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 18(1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第18题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 能判断，系统非因果。用一个延迟去乘该分式会改变系统，不能在判断前随手补上。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 18(1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-18/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-20/)

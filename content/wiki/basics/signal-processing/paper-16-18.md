@@ -1,6 +1,6 @@
 {
   "title": "总传函恒定是否保证子系统稳定",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 15(2) · 条件重述",
+  "description": "南昌大学 2021 年 · 第15题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ k<3
 \(k=0\) 时极零相消为常数也在范围内。总传函的代数消去不能保证内部每个支路均稳定。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 15(2) · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-17/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-19/)

@@ -1,6 +1,6 @@
 {
   "title": "偶函数排除了哪一类谐波",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三9 · 条件重述",
+  "description": "广州大学 2021 年 · 第三题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ b_k=\frac2T\int_{-T/2}^{T/2}f(t)\sin(k\omega_0t)dt=0.
 选 A，不含正弦分量。余弦可以同时含奇次和偶次，谐波序号与函数奇偶性不同。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三9 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-28/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-30/)

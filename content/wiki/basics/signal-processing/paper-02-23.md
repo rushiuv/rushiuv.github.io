@@ -1,6 +1,6 @@
 {
   "title": "带通如何切去外侧半谱",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(2) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第六题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ F_2(\omega)=(|v|-5)\mathbf1_{\{5\le |v|\le6\}}
 负侧从 \((-6,1)\) 下降到 \((-5,0)\)，正侧从 \((5,0)\) 上升到 \((6,1)\)，外边沿竖直截断。通带虽从 4 开始，4 至 5 没有输入。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(2) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-22/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-24/)

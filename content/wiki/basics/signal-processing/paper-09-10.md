@@ -1,6 +1,6 @@
 {
   "title": "原点单极点能决定整个响应吗",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一10 · 条件重述",
+  "description": "广州大学 2021 年 · 第一题第10小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ h=(1+e^{-t})u(t).
 
 ## 结论与核对
 
-汇编按仅有原点单极点且无直接项判对。按题面仅说存在该极点，应判错。
+按仅有原点单极点且无直接项判对。按题面仅说存在该极点，应判错。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一10 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-09/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-11/)

@@ -1,6 +1,6 @@
 {
   "title": "根式函数被缩放冲激抽样",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 31 页 · 原题 一7 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第一题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 直接代入而忽略冲激压缩会误算成 2。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 31 页 · 原题 一7 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-06/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-08/)

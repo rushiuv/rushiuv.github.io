@@ -1,6 +1,6 @@
 {
   "title": "怎样识别最小相位系统",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三4(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第三题第4小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 若另要求逆也因果且 BIBO 稳定，还须检查相对阶次，严格真分式求逆会出现理想微分项。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三4(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-26/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-28/)

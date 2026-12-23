@@ -1,6 +1,6 @@
 {
   "title": "不同整数移位的 sinc 为什么正交",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 九 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第九题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ I=\frac1{4\pi\omega_0}\int_{-\pi}^{\pi}e^{j(m-n)v}\,dv
 当两序号不同，复指数走完非零整数圈而抵消。两者相同则积分核恒为 1，故 \(I=\delta[m-n]/(2\omega_0)\)。非整数间距一般不正交。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 九 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-25/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)

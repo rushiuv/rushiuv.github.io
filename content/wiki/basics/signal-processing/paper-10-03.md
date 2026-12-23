@@ -1,6 +1,6 @@
 {
   "title": "矩形脉冲列的谱线间隔",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一3 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 选 D，增大周期使间隔减小。区分谐波位置与包络零点。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一3 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-02/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-04/)

@@ -1,6 +1,6 @@
 {
   "title": "能量与平均功率的两种极限",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二1 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第二题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 两空依次为无穷大、零。第一空按功率信号的标准约定要求功率严格为正。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二1 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-15/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-17/)

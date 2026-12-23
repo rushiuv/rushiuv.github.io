@@ -1,6 +1,6 @@
 {
   "title": "低通只剩平均值",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 四(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第四题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=a_0=(1+3)/3=4/3
 输出为常数。若从傅里叶变换读直流冲激，先将其面积除以 \(2\pi\)。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 四(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-08/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-10/)

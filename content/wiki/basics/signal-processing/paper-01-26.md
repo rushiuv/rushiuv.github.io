@@ -1,6 +1,6 @@
 {
   "title": "阶梯频谱的能量",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(a1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第22题(a1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ E=\frac{\pi/4+\pi}{2\pi}=\frac58
 结果在 1/2 与 1 之间。若直接把两级高度相加，算到的是频谱面积，无法代表能量。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(a1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-25/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-27/)

@@ -1,6 +1,6 @@
 {
   "title": "冲激压缩后为何多出一个系数",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@
 代入得到 \(2(12+4+1)=34\)。若只得到 17，漏掉了换元时的微分因子。上限改成小于 2 的数，结果就会变成零。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-18/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-20/)

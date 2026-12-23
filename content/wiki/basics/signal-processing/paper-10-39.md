@@ -1,6 +1,6 @@
 {
   "title": "一阶递推的信号流图",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 六1 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第六题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ H(z)=\frac1{1-az^{-1}}
 把输入送入加法器，输出接一拍延时，乘 \(a\) 后回到加法器正端。\(a=0\) 时为直通。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 六1 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-38/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-40/)

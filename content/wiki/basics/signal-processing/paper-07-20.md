@@ -1,6 +1,6 @@
 {
   "title": "反馈增益的稳定区间",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七2 · 条件重述",
+  "description": "福州大学 2021 年 · 第七题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ K>6
 等号时有原点极点，冲激响应不绝对可积。小于六时积为负，必有一个增长模态。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 七2 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-19/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-21/)

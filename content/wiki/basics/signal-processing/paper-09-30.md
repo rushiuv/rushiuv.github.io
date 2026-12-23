@@ -1,6 +1,6 @@
 {
   "title": "自由响应形式与隐藏模态",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三10 · 条件重述",
+  "description": "广州大学 2021 年 · 第三题第10小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -21,10 +21,8 @@
 
 ## 结论与核对
 
-汇编选 D，指系统本身的特征根。若默认最小实现且无消去，特征根与极点一致，A 也成立，题意需注明前提。
+选 D，指系统本身的特征根。若默认最小实现且无消去，特征根与极点一致，A 也成立，题意需注明前提。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三10 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-29/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-31/)

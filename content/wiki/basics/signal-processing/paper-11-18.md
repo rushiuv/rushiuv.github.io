@@ -1,6 +1,6 @@
 {
   "title": "负实极点的直接型反馈结构",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 五1 · 条件重述",
+  "description": "海南大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ w[n]=x[n]-5w[n-1]/6-w[n-2]/6
 输出从第一级延时读出 \(y[n]=w[n-1]\)。两个反馈系数均取负，第二级只参与反馈。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-17/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-19/)

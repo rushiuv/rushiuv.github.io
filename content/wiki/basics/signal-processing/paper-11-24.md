@@ -1,6 +1,6 @@
 {
   "title": "同相支路低通后剩下什么",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六2(b) · 条件重述",
+  "description": "海南大学 2021 年 · 第六题第2小题(b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ G_I(\omega)=[F(\omega+\omega_0)+F(\omega-\omega_0)]/2
 带外为零。若正频带实值线性地由 0.5 升至 1，负频带为镜像，两项平均后得到高 0.75 的矩形。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六2(b) · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-23/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-25/)

@@ -1,6 +1,6 @@
 {
   "title": "反折压缩同时作用于冲激",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三1(2) · 条件重述",
+  "description": "国防科技大学 2021 年 · 第三题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x(3-3t)=\tfrac32(t-1)[u(t-1)-u(t-3)]+\tfrac23\delta(t)
 原点画权重三分之二的向上箭头，一到三秒画从零升到三的线段，随后跌回零。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三1(2) · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-23/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-25/)

@@ -1,6 +1,6 @@
 {
   "title": "为什么同相减去虚数倍正交支路",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六3 · 条件重述",
+  "description": "海南大学 2021 年 · 第六题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ G(\omega)=F(\omega+\omega_0),\quad|\omega|\le\omega_m
 带外为零。幅度图从 \((-\omega_m,0.5)\) 连到 \((\omega_m,1)\)，复信号的幅度无需左右对称。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六3 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-24/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-26/)

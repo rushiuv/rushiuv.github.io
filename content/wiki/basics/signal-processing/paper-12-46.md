@@ -1,6 +1,6 @@
 {
   "title": "把递推式改写成分式",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四6(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第6小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H=\frac{z^2-3}{z^2-5z+6}.
  最高次系数之比为一，对应输入直达。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四6(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-45/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-47/)

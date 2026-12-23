@@ -1,6 +1,6 @@
 {
   "title": "同相级为何多出单位增益",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三2(b) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第三题第2小题(b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@ U_{o2}=(1+24/6)U_{i3}
 
 ## 结论与核对
 
-结果为 −5 V。若只取电阻比 4，漏掉的是输入端本身对应的那一份电压。
+结果为 −5 V。若只取电阻比 4，漏掉的是输入端本身对应的那一份电压。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 三2(b) · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-10/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-12/)

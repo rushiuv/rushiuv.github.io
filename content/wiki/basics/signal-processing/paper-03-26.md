@@ -1,6 +1,6 @@
 {
   "title": "分段直线求导后的特殊点",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三3(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第3小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x'=-u(t+1)+u(t-1)+\delta(t+1)+\delta(t-3)+\delta'(t-2).
  普通矩形面积负二，与两处跳变抵消。二处为冲激偶，不能画成普通冲激。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三3(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-25/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-27/)

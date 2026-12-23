@@ -1,6 +1,6 @@
 {
   "title": "阶跃响应求导不能漏跳变",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 二2 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@ h=\delta(t)-3e^{-3t}u(t).
 
 ## 结论与核对
 
-将其积分恰好复原原响应。汇编把拉氏域的常数一还原成阶跃，应为冲激。
+将其积分恰好复原原响应。若把拉氏域的常数一还原成阶跃，应为冲激。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 二2 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-12/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-14/)

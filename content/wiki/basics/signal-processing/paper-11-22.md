@@ -1,6 +1,6 @@
 {
   "title": "余弦混频的和谱",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六1(b) · 条件重述",
+  "description": "海南大学 2021 年 · 第六题第1小题(b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ F_I(\omega)=\frac{F(\omega-\omega_0)+F(\omega+\omega_0)}2
 若两侧原谱都实且非负，中央为高度 0.75 的矩形。一般只给幅度时，中央必须保留复谱相加表达式。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六1(b) · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-21/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-23/)

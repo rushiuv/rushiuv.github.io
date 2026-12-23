@@ -1,6 +1,6 @@
 {
   "title": "平行实轴还是平行虚轴",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一4 · 条件重述",
+  "description": "东北大学 2020 年 · 第一题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@
 
 ## 结论与核对
 
-按题面为不含原点的射线。汇编的同心圆对应平行虚轴的直线。常见拉氏收敛域的边界恰是后者，这两种条件要区分。
+按题面为不含原点的射线。同心圆对应平行虚轴的直线。常见拉氏收敛域的边界恰是后者，这两种条件要区分。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一4 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-03/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-05/)

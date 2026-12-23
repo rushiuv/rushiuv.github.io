@@ -1,6 +1,6 @@
 {
   "title": "深负反馈下如何换算源电压增益",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 二3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 A_{vfs}\simeq\frac{80}{81}\frac{1}{7.3/8.3}\approx1.123
 \]
 
-忽略基极电流则约为 1.137。两次反相使结果同相，不能遗漏与集电极电阻并联的负载。
+忽略基极电流则约为 1.137。两次反相使结果同相，不能遗漏与集电极电阻并联的负载。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 二3 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-07/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-09/)

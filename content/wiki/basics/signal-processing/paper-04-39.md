@@ -1,6 +1,6 @@
 {
   "title": "两个特征值求状态转移矩阵",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 29 页 · 原题 十三4 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第十三题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 零时刻退化为单位阵，导数在零时刻还原 \(A\)，两项检查能发现符号或对角元错误。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 29 页 · 原题 十三4 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-38/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-40/)

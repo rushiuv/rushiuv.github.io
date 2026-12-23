@@ -1,6 +1,6 @@
 {
   "title": "两个阶跃卷积为何形成斜坡",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 四1(1) · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ s(t)=tu(t).
 求导应回到阶跃，符合 \(\delta*u=u\)。直接相乘才会仍是阶跃。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 四1(1) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-30/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-32/)

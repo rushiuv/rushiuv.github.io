@@ -1,6 +1,6 @@
 {
   "title": "积分器在零频率的例外",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二3 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 常规填空为 \(1/(j\omega)\)。若严格求因果阶跃核的分布变换，需写 \(\pi\delta(\omega)+\operatorname{pv}(1/(j\omega))\)。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-12/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-14/)

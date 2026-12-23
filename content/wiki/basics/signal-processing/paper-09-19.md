@@ -1,6 +1,6 @@
 {
   "title": "无失真延迟的相频斜率",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二7(2) · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第7小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 展开相位为过原点的直线。若显示主值相位，周期性的折返不代表实际延时跳变。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二7(2) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-18/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-20/)

@@ -1,6 +1,6 @@
 {
   "title": "有限项展开一定有吉布斯现象吗",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一2 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ S_1(t)=(e^{jt}+e^{-jt})/2=x(t).
 
 ## 结论与核对
 
-按题面应判错。汇编判对依赖隐含的跳变条件，连续时间并不蕴含跳变。
+按题面应判错。判对依赖隐含的跳变条件，连续时间并不蕴含跳变。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-01/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-03/)

@@ -1,6 +1,6 @@
 {
   "title": "阶跃卷积与抽样的区别",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一13 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第13小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x*u=\int_{-\infty}^t x(\tau)d\tau
 选 B。两路相反时移相互抵消后得到 \(x*x\)，通常不会还原为 \(x\)。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一13 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-12/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-14/)

@@ -1,6 +1,6 @@
 {
   "title": "不同谐波的时间平均自相关",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 38 页 · 原题 五1 · 条件重述",
+  "description": "福州大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ R(\tau)=8\cos(700\pi\tau)+32\cos(2100\pi\tau)
 每项系数均为幅度平方的一半。相关函数为偶函数，零延时值四十等于平均功率。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 38 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-13/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-15/)

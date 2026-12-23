@@ -1,6 +1,6 @@
 {
   "title": "从两条反馈支路消去中间量",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第四题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[k]+5y[k-1]+6y[k-2]=x[k]+x[k-1].
 反馈在原求和点为负，移到方程左侧成为正。输出抽头形成右侧延迟项。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-34/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-36/)

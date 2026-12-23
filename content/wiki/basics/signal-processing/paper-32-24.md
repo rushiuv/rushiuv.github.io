@@ -1,6 +1,6 @@
 {
   "title": "从采样谱副本找最大周期",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 17(2) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第17题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 \(T_{\max}=1/160\) 秒，即 6.25 ms。此处两端为零，理想条件允许相接。实际滤波器需要过渡带，应再缩短周期。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 17(2) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-23/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-25/)

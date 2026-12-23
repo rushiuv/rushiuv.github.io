@@ -1,6 +1,6 @@
 {
   "title": "复本振怎样挑出一个边带",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五2 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第五题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ d(t)=Te^{j\omega_0t},\qquad d(nT)=Tj^n
 也可把 \(T\) 放在低通增益里，此时本振样值依次为 \(1,j,-1,-j\)。乘积样值还要再乘 \(x(nT)\)，勿与本振样值混淆。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五2 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-35/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-37/)

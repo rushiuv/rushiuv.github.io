@@ -1,6 +1,6 @@
 {
   "title": "低通后的频谱与原波形比例",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(4) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第六题(4)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ Y(\omega)=F(\omega)/4
 反变换给出 \(y(t)=f(t)/4\)。每个非零基带频率只经历一条保留下来的路径，两次混频各减半，没有第二条等幅路径相加。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(4) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-24/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-26/)

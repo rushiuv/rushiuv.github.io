@@ -90,28 +90,23 @@ X[0]=\sum_{n=0}^{7}x[n]=800
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/5.svg" alt="蝶形相加时为什么要留一位，蝶形级数与直流路径数值" width="560" height="246"><figcaption>如果加法先在窄寄存器里溢出，再右移已经太迟。实际复数蝶形还要核算旋转乘法的中间位宽和舍入误差，不能照搬常数输入的位宽结论。</figcaption></figure>
 
-## 自编练习
+## 24 点也能用蝶形吗
 
-- [两个旋转分量如何组成实余弦](/wiki/basics/signal-processing/practice-06/)
-- [交替符号怎样搬动 FFT 的两半](/wiki/basics/signal-processing/practice-08/)
-- [时域交替变号，为什么可用交换半谱实现](/wiki/basics/signal-processing/practice-22/)
+把 24 个实测样本按偶数拍和奇数拍分成两组，各做一次 12 点变换。要找 500 Hz 的第 5 格，只需取出两组的第 5 格，并补上奇数拍晚一个采样周期造成的相位。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+X[5]=E[5]+e^{-j5\pi/12}O[5]
+\]
+
+同一对数改用减号就得到第 17 格。继续分解会遇到 3 点子问题，因此 24 点可用混合基，不能一直对半拆。识别出 500 Hz 后，若它干扰缓慢变化的测量，怎样把它压下去？
 
 ## 配套例题
 
-- [2014 · 七　四点卷积与实序列 FFT 打包](/wiki/basics/signal-processing/2014-07/)
-- [2015 · 八　复数打包怎样还原两路实序列](/wiki/basics/signal-processing/2015-08/)
-- [2016 · 八　逆变换蝶形与双 DSP 加速比](/wiki/basics/signal-processing/2016-08/)
-- [2017 · 七　偶数频点、时域折叠与倒位序](/wiki/basics/signal-processing/2017-07/)
-- [2018 · 八　十六点倒位序中前一个样本是谁](/wiki/basics/signal-processing/2018-08/)
-- [2019 · 八　五个频点能否确定八点序列](/wiki/basics/signal-processing/2019-08/)
-- [2019 · 九　哪些蝶形级会出现 W₃₂⁶](/wiki/basics/signal-processing/2019-09/)
-- [2020 · 八　共轭偶分量与频谱实部](/wiki/basics/signal-processing/2020-08/)
-- [2020 · 九　两类蝶形与同址运算](/wiki/basics/signal-processing/2020-09/)
-- [2022 · 九　一次正变换同时求 DFT 和 IDFT](/wiki/basics/signal-processing/2022-09/)
-- [2023 · 九　奇实偶虚的 FFT 打包](/wiki/basics/signal-processing/2023-09/)
-- [2018 · 一·18　偶数频点与半段配对](/wiki/basics/signal-processing/2018-01-18/)
-- [2021 · 六·3　由全长变换恢复偶数拍](/wiki/basics/signal-processing/2021-06-03/)
-- [2021 · 六·4　奇数频点为零的时域条件](/wiki/basics/signal-processing/2021-06-04/)
-- [2022 · 六·3　32 点 FFT 的倒位序](/wiki/basics/signal-processing/2022-06-03/)
+- [两个旋转分量如何组成实余弦](/wiki/basics/signal-processing/practice-06/)　自编
+- [由全长变换恢复偶数拍](/wiki/basics/signal-processing/2021-06-03/)　上海交大 2021 · 六·3
+- [十六点倒位序中前一个样本是谁](/wiki/basics/signal-processing/2018-08/)　上海交大 2018 · 八
+- [时域交替变号，为什么可用交换半谱实现](/wiki/basics/signal-processing/practice-22/)　自编
+- [哪些蝶形级会出现 W₃₂⁶](/wiki/basics/signal-processing/2019-09/)　上海交大 2019 · 九
+- [复数打包怎样还原两路实序列](/wiki/basics/signal-processing/2015-08/)　上海交大 2015 · 八
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

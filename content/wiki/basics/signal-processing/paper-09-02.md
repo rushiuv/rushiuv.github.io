@@ -1,6 +1,6 @@
 {
   "title": "采样后频谱一定连续吗",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一2 · 条件重述",
+  "description": "广州大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X_s=\frac1T\sum_m X(j(\omega-m\omega_s)).
 按普通连续谱前提判对。若输入是单频余弦，原谱为一对冲激，满足采样率条件仍得到周期线谱，故不能脱离前提。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-01/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-03/)

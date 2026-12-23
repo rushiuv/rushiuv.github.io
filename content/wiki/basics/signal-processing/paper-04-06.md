@@ -1,6 +1,6 @@
 {
   "title": "信号面积应读哪一个谱值",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一6 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 读的是中间谷底。谱的面积除以 \(2\pi\) 给出的是 \(x(0)\)，两者含义不同。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一6 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-05/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-07/)

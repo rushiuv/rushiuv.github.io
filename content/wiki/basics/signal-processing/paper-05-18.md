@@ -1,6 +1,6 @@
 {
   "title": "阶跃驱动下的全响应与导数跳变",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五3 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第五题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ Y(s)=\frac8{s+2}-\frac6{s+3}
 \(t\ge0\) 时 \(y(t)=8e^{-2t}-6e^{-3t}\)。起点仍为 2，右导数变为 2，比左导数多 1，恰好来自冲激面积。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五3 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-17/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-19/)

@@ -1,6 +1,6 @@
 {
   "title": "纯虚频谱也有正能量",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(b1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第22题(b1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ E=\frac1{2\pi}\int_{-1}^1\pi\,d\omega=1
 结果为 1。若算出负值，通常是直接用了 \(X^2\)。谱面积为零只说明原点的信号值为零。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 11 页 · 原题 22(b1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-27/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-29/)

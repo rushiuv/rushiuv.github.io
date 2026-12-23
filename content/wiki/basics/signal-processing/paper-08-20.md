@@ -1,6 +1,6 @@
 {
   "title": "两个负反馈支路共用输出的等效系统",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四2 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第四题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 因果反变换得到 \(h[k]=(2/3)^ku[k]/3\)。分子分母中 \(1-q\) 相消，总输入输出响应衰减，不能凭此断言所有内部状态都稳定。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四2 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-19/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)

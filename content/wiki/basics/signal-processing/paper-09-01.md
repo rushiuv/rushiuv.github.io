@@ -1,6 +1,6 @@
 {
   "title": "直流偏置与偶对称",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一1 · 条件重述",
+  "description": "广州大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ g(-t)=f(-t)+C=f(t)+C.
 正确。若改成平移时间，偶对称轴通常随之移动，结论就不同。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-02/)

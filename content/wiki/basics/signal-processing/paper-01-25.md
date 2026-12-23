@@ -1,6 +1,6 @@
 {
   "title": "双路径的输出上界",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 21(3) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第21题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 稳定。用常值输入 \(M\) 就能达到上界。即便系数之和大于 1，也只是放大有界信号，不能据此判不稳定。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 21(3) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-24/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-26/)

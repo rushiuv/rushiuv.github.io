@@ -1,6 +1,6 @@
 {
   "title": "负时间指数什么时候有傅里叶变换",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 20 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第20题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ X(e^{j\omega})=-\sum_{m=1}^\infty(e^{j\omega}/a)^m
 \(0<|a|\le1\) 时项不趋零，不存在普通 DTFT。若 \(a=0\)，负整数幂本身无定义，应单独排除。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 20 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-21/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-23/)

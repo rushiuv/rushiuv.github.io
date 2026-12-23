@@ -1,6 +1,6 @@
 {
   "title": "从负时间的两个样值推零输入响应",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 三3(a) · 条件重述",
+  "description": "广东工业大学 2021 年 · 第三题第3小题(a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ y_{zi}[k]=(-1)^k/2-2^k
 增长项由初值激发，外部输入为零并不意味着输出为零。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 三3(a) · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-14/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-16/)

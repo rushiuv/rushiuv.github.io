@@ -1,6 +1,6 @@
 {
   "title": "三抽头平均器如何消掉三拍周期",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第十题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ a_0+a_1+a_2=1
 三个权重均为 \(1/3\)。一段完整周期的三个样点平均后交流项抵消，常数原样保留。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-29/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-31/)

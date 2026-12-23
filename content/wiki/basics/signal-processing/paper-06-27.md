@@ -1,6 +1,6 @@
 {
   "title": "两种衰减速度叠成脉冲响应",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四3(4) · 条件重述",
+  "description": "东北大学 2020 年 · 第四题第3小题(4)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=[\tfrac{10}3(1/2)^n-\tfrac73(1/4)^n]u[n].
  前两拍为一和 \(13/12\)，后期较慢的二分之一模态占主导。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四3(4) · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-26/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)

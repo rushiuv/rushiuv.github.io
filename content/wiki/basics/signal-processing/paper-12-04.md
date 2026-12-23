@@ -1,6 +1,6 @@
 {
   "title": "虚轴与收敛域的位置",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一4 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第一题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 按广义傅里叶变换选 D。仅按普通绝对收敛积分，阶跃也不满足条件，必须说明所用约定。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一4 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-03/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-05/)

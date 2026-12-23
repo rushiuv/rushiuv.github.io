@@ -1,6 +1,6 @@
 {
   "title": "第一次混频产生两个三角谱",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(1) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第六题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ F_1(\omega)=\tfrac12[F(\omega-c)+F(\omega+c)]
 横坐标以 \(\omega_m\) 为单位，依次连结 \((-7,0),(-6,1),(-5,0)\) 和 \((5,0),(6,1),(7,0)\)，其余贴着横轴。每个三角形都只有原来的一半高。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 六(1) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-21/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-23/)

@@ -1,6 +1,6 @@
 {
   "title": "初始储能引起的两种增长",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三1(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}(t)=-e^t+2e^{2t},\quad t\ge0.
 代零后函数值为 1、导数为 3。正指数来自原方程的负阻尼，不能自行改成衰减。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三1(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-19/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-21/)

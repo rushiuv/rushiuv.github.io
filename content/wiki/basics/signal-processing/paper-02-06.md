@@ -1,6 +1,6 @@
 {
   "title": "两级共射电路中的电流并联反馈",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 二1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第二题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -21,10 +21,8 @@
 
 ## 结论与核对
 
-主环路由第二级发射极网络及 \(R_f,C_f\) 构成交流电流并联负反馈。第二级未旁路的 \(R_{e2}\) 还形成局部电流串联负反馈。第一级发射极电阻在直流下仍有稳定偏置的作用。
+主环路由第二级发射极网络及 \(R_f,C_f\) 构成交流电流并联负反馈。第二级未旁路的 \(R_{e2}\) 还形成局部电流串联负反馈。第一级发射极电阻在直流下仍有稳定偏置的作用。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 15 页 · 原题 二1 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-05/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-07/)

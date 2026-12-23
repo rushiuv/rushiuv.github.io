@@ -1,6 +1,6 @@
 {
   "title": "复数混频把正带移到零频",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四4(1) · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第4小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ X_2(j\omega)=\frac{B-\omega}{2B}.
 连结 \((-B,1),(0,1/2),(B,0)\)，带外为零。谱不再共轭对称，因为复数混频后允许复信号。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四4(1) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-37/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-39/)

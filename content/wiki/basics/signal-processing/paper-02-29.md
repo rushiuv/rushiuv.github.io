@@ -1,6 +1,6 @@
 {
   "title": "从零时刻接通交替序列的暂态",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 七3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第七题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ y[n]=\left[-\tfrac{15}7(-0.5)^n-\tfrac4{21}(0.2)^n+\tfrac{10}3(-1)^n\right]u[n]
 第一拍三项相加为 1。前两项会衰减，保留它们才满足接通瞬间的初值。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 七3 · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-28/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-30/)

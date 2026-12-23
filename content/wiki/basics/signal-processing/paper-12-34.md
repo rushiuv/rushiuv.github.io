@@ -1,6 +1,6 @@
 {
   "title": "由双边幅相图写指数级数",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第3小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)=1+\sum_{n=1}^3(C_ne^{jnt}+C_n^*e^{-jnt}).
  题图幅值在原点标一，不能因相位图的纵轴刻度而删去直流。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-33/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-35/)

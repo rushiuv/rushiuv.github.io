@@ -1,6 +1,6 @@
 {
   "title": "调制载频如何从弧度换成千赫",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 67 页 · 原题 二9 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第二题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -21,10 +21,8 @@
 
 ## 结论与核对
 
-按最高频率的两倍取 14 kHz。汇编把弧度每秒直接加到千赫上，又漏掉了采样率的倍数。
+按最高频率的两倍取 14 kHz。把弧度每秒直接加到千赫上，又漏掉了采样率的倍数。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 67 页 · 原题 二9 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-18/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-20/)

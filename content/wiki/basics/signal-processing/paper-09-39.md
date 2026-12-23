@@ -1,6 +1,6 @@
 {
   "title": "复基带的最大采样周期",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四4(2) · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第4小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ T_{\max}=\frac{2\pi}{\omega_2-\omega_1}.
  这是理想限带临界值，实际留保护带。必须同时保留实部和虚部。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四4(2) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-38/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-40/)

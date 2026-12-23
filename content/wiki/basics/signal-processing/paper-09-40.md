@@ -1,6 +1,6 @@
 {
   "title": "两次测试消除相同初始状态",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 46 页 · 原题 四5 · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y=(1+e^{-t})u(t)-u(t-1).
  一秒处输入跌一，系统直通增益为一，输出也应跌一。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 46 页 · 原题 四5 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-39/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)

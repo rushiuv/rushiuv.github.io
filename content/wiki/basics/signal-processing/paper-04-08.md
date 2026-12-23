@@ -1,6 +1,6 @@
 {
   "title": "从抽头位置读单位样值响应",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一8 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=\delta[n]-5\delta[n-1]+8\delta[n-3]
 从零号起依次为 \(1,-5,0,8\)，之后全零。检查直流增益等于各权重和四。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一8 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-07/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-09/)

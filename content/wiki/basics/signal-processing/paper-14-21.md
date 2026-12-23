@@ -1,6 +1,6 @@
 {
   "title": "无失真传输与实时实现分别要求什么",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 67 页 · 原题 三(a) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第三题(a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 实时物理实现至少要求因果，当前输出不能依赖未来输入。对线性时不变系统就是负时间冲激响应为零。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 67 页 · 原题 三(a) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-20/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-22/)

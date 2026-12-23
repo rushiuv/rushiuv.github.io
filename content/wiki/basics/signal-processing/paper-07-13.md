@@ -1,6 +1,6 @@
 {
   "title": "带通滤波只延迟包络",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 38 页 · 原题 四2 · 条件重述",
+  "description": "福州大学 2021 年 · 第四题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=\frac{2}{3\pi}\mathrm{Sa}(2(t-1))\cos(2000t)
 相位斜率为负，包络应右移。两处带中心相位都为零，不能将载波也替换为延迟一秒的余弦。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 38 页 · 原题 四2 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-12/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-14/)

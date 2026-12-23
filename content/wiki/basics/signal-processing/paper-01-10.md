@@ -1,6 +1,6 @@
 {
   "title": "时间反折让收敛环内外互换",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 10 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第10题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ X_2(z)=\sum_m x_1[m]z^m=X_1(1/z)
 
 ## 结论与核对
 
-参考解选 C。卷面 B 写作 \(X_2(1/z)=X_1(z)\)，在对应定义域内换元即得 C，两项等价，不能据此判 B 错。
+C 成立。卷面 B 写作 \(X_2(1/z)=X_1(z)\)，在对应定义域内换元即得 C，两项等价，不能据此判 B 错。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 10 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-09/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-11/)

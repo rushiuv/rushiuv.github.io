@@ -1,6 +1,6 @@
 {
   "title": "积分器的单位冲激响应",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一5 · 条件重述",
+  "description": "东北大学 2020 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=\int_{-\infty}^{\infty}f(v)u(t-v)dv.
 因此 \(h(t)=u(t)\)。代入单位冲激后积分器永久保留面积一，这也说明它不能消除累计偏置。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 34 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-04/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-06/)

@@ -1,6 +1,6 @@
 {
   "title": "同步相乘得到三块矩形谱",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十二2 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第十二题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ S(\omega)=G(\omega)+\tfrac12[G(\omega-2\omega_0)+G(\omega+2\omega_0)]
 画三块宽 \(4\Omega_0\) 的矩形，中心在 \(-2\omega_0,0,2\omega_0\)，两边高度是中央一半。谱搬移中心看载频，宽度看包络。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十二2 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-33/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-35/)

@@ -1,6 +1,6 @@
 {
   "title": "从滑动时间窗读出冲激响应",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五2 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第五题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -39,10 +39,8 @@ r(t)=\int_0^4 e^{3v}e(t-v)\,dv
 h(t)=e^{3t}[u(t)-u(t-4)]
 \]
 
-汇编解答按负指数计算，只有原式改为 \(e^{-3(t-\tau)}\) 才对应衰减窗。有限窗截断后，两种符号都给出绝对可积的响应。
+若想得到负指数，只有原式改为 \(e^{-3(t-\tau)}\) 才对应衰减窗。有限窗截断后，两种符号都给出绝对可积的响应。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 五2 · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-19/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-21/)

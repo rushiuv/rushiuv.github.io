@@ -1,6 +1,6 @@
 {
   "title": "时间压缩和平移分别改变什么",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三6 · 条件重述",
+  "description": "广州大学 2021 年 · 第三题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 选 A，带宽 \(2\Delta\omega\)。平移量四不能与频带宽度相减，量纲也不一致。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三6 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-25/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-27/)

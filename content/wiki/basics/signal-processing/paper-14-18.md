@@ -1,6 +1,6 @@
 {
   "title": "冲激二阶导数驱动下的右导数",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二8 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第二题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -31,10 +31,8 @@ Y=1+\frac{9/2}{s+2}-\frac{19/2}{s+4}
 y'(0^+)=-9+38=29
 \]
 
-汇编给 3，未能满足题面。复核时普通部分跳变 −6，导数跳变 28，使冲激一阶项与零阶项均抵消。
+若取 3，未能满足题面。复核时普通部分跳变 −6，导数跳变 28，使冲激一阶项与零阶项均抵消。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 二8 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-17/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-19/)

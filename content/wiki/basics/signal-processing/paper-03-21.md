@@ -1,6 +1,6 @@
 {
   "title": "延迟一秒的指数输入",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三1(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ y_{zs}=u(v)(-5e^v/4+7e^{2v}/5-3e^{-3v}/20).
  三项起值相加为零，初始斜率为二，吻合输入导数的冲激作用。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三1(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-20/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-22/)

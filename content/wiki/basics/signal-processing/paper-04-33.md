@@ -1,6 +1,6 @@
 {
   "title": "低通幅度与通带相位",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十二1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第十二题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 阻带幅度为零，相位无定义。相位对频率求负导数为 \(t_0\)，每个通带频率受到同样延迟。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 28 页 · 原题 十二1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-32/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-34/)

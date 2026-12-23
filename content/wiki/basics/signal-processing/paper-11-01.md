@@ -1,6 +1,6 @@
 {
   "title": "单位阶跃的奇分量",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一1 · 条件重述",
+  "description": "海南大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ u_o(t)=[u(t)-u(-t)]/2=\operatorname{sgn}(t)/2
 原点处两个数相同，差必为零。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-02/)

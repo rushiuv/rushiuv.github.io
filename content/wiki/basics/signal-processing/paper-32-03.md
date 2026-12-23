@@ -1,6 +1,6 @@
 {
   "title": "时钟采样的线性",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 3(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第3题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ S[af+bg]=aS[f]+bS[g]
 系统线性。乘法两端中只有一端是待处理输入，另一端为固定函数，所以不能一看到乘法就判非线性。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 136 页 · 原题 3(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-02/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-04/)

@@ -1,6 +1,6 @@
 {
   "title": "幅值和相位怎样从复频响分离",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三3 · 条件重述",
+  "description": "东北大学 2020 年 · 第三题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -29,10 +29,8 @@
 
 ## 结论与核对
 
-示例仅演示方法。原卷缺传递函数、图和具体频点，无法确定唯一数值，单凭幅频曲线通常也不能反推相位。
+示例仅演示方法。缺少传递函数、图和具体频点，无法确定唯一数值，单凭幅频曲线通常也不能反推相位。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三3 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-16/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-18/)

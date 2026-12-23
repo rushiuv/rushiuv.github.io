@@ -1,6 +1,6 @@
 {
   "title": "延迟输入时初始响应不能跟着平移",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(3) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第九题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=e^{-t}+4e^{-8}g(t-1),\quad t\ge0
 第一秒只有初始模态。输入指数写的是 \(t+1\)，故开启时已衰减到 \(4e^{-8}\)。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(3) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-22/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-24/)

@@ -1,6 +1,6 @@
 {
   "title": "反对称谱线对应的虚正弦",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二5 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)=\frac{e^{-j\pi t}-e^{j\pi t}}{2\pi}=-\frac j\pi\sin(\pi t).
 频域为实奇，时域为纯虚奇。两冲激位置调换将导致整体反号。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二5 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-15/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-17/)

@@ -1,6 +1,6 @@
 {
   "title": "有限长等比序列的可去奇点",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二7 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第二题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ X(z)=\sum_{n=0}^9q^n=\frac{1-q^{10}}{1-q}
 收敛域 \(|z|>0\)。\(z=1/2\) 并非极点，分子分母同时为零导致的表面奇点可以消去。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二7 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-21/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-23/)

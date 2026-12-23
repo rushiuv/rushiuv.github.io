@@ -1,6 +1,6 @@
 {
   "title": "初始条件只激发一个模态",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第九题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}(t)=e^{-t},\quad t\ge0
 零输入只表示撤去外部激励，初始储能仍会随自然模态释放。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 九(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-21/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-23/)

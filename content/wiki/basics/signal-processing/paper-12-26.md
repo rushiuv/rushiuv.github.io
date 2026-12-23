@@ -1,6 +1,6 @@
 {
   "title": "由递推关系写系统函数",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三3(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第三题第3小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H=\frac{\sum_k b_kz^{-k}}{\sum_k a_kz^{-k}}.
 反馈移项时要改号。因果实现还要求取最外极点以外的收敛域。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三3(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-25/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-27/)

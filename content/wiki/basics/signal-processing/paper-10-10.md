@@ -1,6 +1,6 @@
 {
   "title": "如何构造环形收敛域",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一10 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第10小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x[n]=2^nu[n]+5^nu[-n-1]
 选 C。若颠倒两项的方向，两收敛域将没有公共部分。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 48 页 · 原题 一10 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-09/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-11/)

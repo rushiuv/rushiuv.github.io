@@ -1,6 +1,6 @@
 {
   "title": "欠采样形成的交错谱带",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五1 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ X_s(\omega)=\frac1T\sum_{k\in\mathbb Z}X(\omega-4k\omega_0)
 每带向两边各展零点四，最近两中心相距二，因此副本没有交叠。横向画图应标中心和边沿。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-34/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-36/)

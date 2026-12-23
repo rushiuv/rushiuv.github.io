@@ -1,6 +1,6 @@
 {
   "title": "三种频率通过四抽头滤波器",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四6(2) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第四题第6小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[k]=6+4\sqrt3\sin(\pi k/3)
 第一频率滞后四分之一周期，第二频率完全消失。代入第零拍可核得输出为 6。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四6(2) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-32/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)

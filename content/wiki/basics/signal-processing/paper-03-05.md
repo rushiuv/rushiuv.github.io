@@ -1,6 +1,6 @@
 {
   "title": "相同极点能否保证相同响应",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一5 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[0]=1,\quad h[k]=(a-b)a^{k-1},\ k\ge1.
 错误。取 \(b=1\) 和 \(b=2\)，同一极点却有不同首拍尾值。零点改变模态权重，收敛域还决定左右边。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-04/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-06/)

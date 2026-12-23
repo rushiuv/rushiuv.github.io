@@ -1,6 +1,6 @@
 {
   "title": "半采样频率上的交替和",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二2(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第2小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(e^{j\pi})=3-2-2+1=0.
 该频点完全抵消。末项本来为负，乘负一后应为正。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二2(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-08/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-10/)

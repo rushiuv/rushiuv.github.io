@@ -1,6 +1,6 @@
 {
   "title": "节点电压如何出现二重极点",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 七2 · 条件重述",
+  "description": "海南大学 2021 年 · 第七题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ U=\frac{s-2}{(s+1)^2}=\frac1{s+1}-\frac3{(s+1)^2}
 所以电压为 \((1-3t)e^{-t}u(t)\) V。二重极点给出额外的时间因子。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 七2 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-27/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-29/)

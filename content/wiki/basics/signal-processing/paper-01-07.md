@@ -1,6 +1,6 @@
 {
   "title": "二阶系统通带落在哪里",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 7 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第7题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@
 选 C，带通。峰值在 \(\sqrt2\) rad/s，增益为 \(1/3\)。若把分子改成常数，直流零点就会消失。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 7 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-06/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-08/)

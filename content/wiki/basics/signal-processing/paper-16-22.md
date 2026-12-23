@@ -1,6 +1,6 @@
 {
   "title": "用频率响应求稳态余弦",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 17(2) · 条件重述",
+  "description": "南昌大学 2021 年 · 第17题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(j)=\frac{1+j}{(2+j)(3+j)}=\frac15
 稳态输出为 \(\cos t\)。相位不变，幅度缩为五分之一。完整零状态输出还包含 \(2e^{-2t}-3e^{-3t}\)。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 74 页 · 原题 17(2) · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-21/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-23/)

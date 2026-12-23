@@ -1,6 +1,6 @@
 {
   "title": "拉氏收敛为何不保证傅里叶收敛",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一4 · 条件重述",
+  "description": "广州大学 2021 年 · 第一题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 正确。应当先看虚轴是否落在收敛域，再考虑令 \(s=j\omega\)。仅有代数式能代入不足以证明积分存在。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一4 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-03/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-05/)

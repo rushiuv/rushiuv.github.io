@@ -1,6 +1,6 @@
 {
   "title": "频域余弦对应时域双冲激",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一4 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)=\delta(t-3)+\delta(t+3)
 两冲激的总面积为二，等于 \(F(0)\)。实偶谱对应时域实偶，位置应关于零对称。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一4 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-03/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-05/)

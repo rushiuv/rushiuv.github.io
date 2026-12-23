@@ -1,6 +1,6 @@
 {
   "title": "临界样本的恢复滤波器",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四5(4b) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第5小题(4b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 在 \(\pm\pi\) 处原谱为零，端点赋值无关。一般采样周期为 \(T\) 时需补偿倍率 \(T\)，本题为一。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 60 页 · 原题 四5(4b) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-43/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-45/)

@@ -1,6 +1,6 @@
 {
   "title": "冲激是否落在积分窗内",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二3 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 积分为零。若区间包含 8 才需要乘以尺度修正因子二。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-10/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-12/)

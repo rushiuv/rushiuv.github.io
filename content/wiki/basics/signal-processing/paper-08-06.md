@@ -1,6 +1,6 @@
 {
   "title": "用傅里叶对偶求洛伦兹型波形的频谱",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一5 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(j\omega)=\pi e^{-|\omega|}
 在原点等于原函数总面积 \(\pi\)，且保持实偶性。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-05/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-07/)

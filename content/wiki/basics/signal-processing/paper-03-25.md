@@ -1,6 +1,6 @@
 {
   "title": "用斜坡记录斜率变化",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三3(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第3小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x=u(t+1)-r(t+1)+r(t-1)+u(t-3)+\delta(t-2).
  检查 \(t>3\) 时两条斜坡合计为负二，恰好抵消两个阶跃。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 21 页 · 原题 三3(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-24/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-26/)

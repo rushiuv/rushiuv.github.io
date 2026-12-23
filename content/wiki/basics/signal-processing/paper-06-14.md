@@ -1,6 +1,6 @@
 {
   "title": "矩形输入如何复用阶跃测试",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三1(2) · 条件重述",
+  "description": "东北大学 2020 年 · 第三题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 y_3(t)=a(t)+g(t-1)-g(t-3).
 \]
 
- 启动前只剩自由响应。汇编把第一次全响应拿去平移，混入了额外初态。
+ 启动前只剩自由响应。如果把第一次全响应拿去平移，混入了额外初态。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三1(2) · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-13/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-15/)

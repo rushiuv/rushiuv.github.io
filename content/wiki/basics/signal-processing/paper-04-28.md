@@ -1,6 +1,6 @@
 {
   "title": "递推累积出阶跃响应",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 九(1) · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第九题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]=\sum_{k=0}^n0.9^k=10-9(0.9)^n,\quad n\ge0
 负时间输出为零。零号输出一，一号为 \(1.9\)，最终趋近十，与直流增益相同。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 九(1) · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-27/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-29/)

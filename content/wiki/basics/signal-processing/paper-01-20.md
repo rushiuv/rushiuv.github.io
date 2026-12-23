@@ -1,6 +1,6 @@
 {
   "title": "为什么最外层区域也救不了超前项",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 18(2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第18题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ H(z)=z-\tfrac94+O(z^{-1})
 内侧不含无穷远，外侧在无穷远仍有极点。仅仅看到收敛区向外延伸，不能替代检查无穷远是否有限。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 18(2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-19/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-21/)

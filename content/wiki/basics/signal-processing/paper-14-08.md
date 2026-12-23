@@ -1,6 +1,6 @@
 {
   "title": "十千赫基带的采样周期上限",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 一8 · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第一题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ T_{\max}=5\times10^{-5}\ \mathrm{s}
 即 50 μs。若端点有独立正弦谱线，实际应选更短周期。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 66 页 · 原题 一8 · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-07/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-09/)

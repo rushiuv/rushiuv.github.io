@@ -1,6 +1,6 @@
 {
   "title": "由差分方程找极点与收敛域",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 七1(a) · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第七题第1小题(a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -36,7 +36,5 @@ H(z)=\frac{1-z^{-1}}{(1+0.5z^{-1})(1-0.2z^{-1})}
 因果性要求响应向右延伸，收敛域为 \(|z|>0.5\)。单位圆包含在其中，故能讨论频率响应。代入 1 检查直流增益确为零。
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 17 页 · 原题 七1(a) · 条件重述。本卷参考解见答案册 PDF 第 8–10 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-25/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-27/)

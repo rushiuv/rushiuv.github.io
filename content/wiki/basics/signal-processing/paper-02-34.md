@@ -1,6 +1,6 @@
 {
   "title": "同时满足平面和球面的三个镜像",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 九2 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第九题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 V=\frac Q{4\pi\epsilon_0}\left[\frac1{R_h}-\frac1{R_{-h}}-\frac a{hR_b}+\frac a{hR_{-b}}\right]
 \]
 
-平面上正负高度距离相等，球面上 \(R_{\pm b}=(a/h)R_{\pm h}\)，两段均为零。
+平面上正负高度距离相等，球面上 \(R_{\pm b}=(a/h)R_{\pm h}\)，两段均为零。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 九2 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-33/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-35/)

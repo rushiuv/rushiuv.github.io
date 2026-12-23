@@ -1,6 +1,6 @@
 {
   "title": "平移递推式时哪个系数不跟着走",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一3(b) · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第3小题(b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 系统时变。相同激励晚到一拍，响应形状发生变化，无法只用输出平移解释。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一3(b) · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-03/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-05/)

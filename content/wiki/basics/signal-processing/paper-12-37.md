@@ -1,6 +1,6 @@
 {
   "title": "并联谐振支路的分压函数",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(1) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第4小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H=\frac{s^2+1/(LC)}{s^2+s/(RC)+1/(LC)}.
 直流时电感近似短路，高频时电容近似短路，两端增益都趋于一，中间存在陷波。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(1) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-36/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-38/)

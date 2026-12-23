@@ -1,6 +1,6 @@
 {
   "title": "两个负极点产生交替衰减",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 五2 · 条件重述",
+  "description": "海南大学 2021 年 · 第五题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=6[(-1/3)^n-(-1/2)^n]u[n]
 首拍相消，下一拍为 1。收敛域 \(|z|>1/2\) 包含单位圆。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 五2 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-18/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-20/)

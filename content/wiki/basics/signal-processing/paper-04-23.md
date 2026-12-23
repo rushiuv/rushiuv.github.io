@@ -1,6 +1,6 @@
 {
   "title": "理想积分器的冲激响应",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 六1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第六题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h_1(t)=\int_{-\infty}^t\delta(\tau)d\tau=u(t)
 冲激只作用一瞬，积分器却一直保存其面积。第二级只影响最终输出。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 六1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-22/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-24/)

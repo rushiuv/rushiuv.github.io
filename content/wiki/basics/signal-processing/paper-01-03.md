@@ -1,6 +1,6 @@
 {
   "title": "冲激导数为什么给出阶跃",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 3 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第3题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -36,7 +36,5 @@ y_2(t)=\int_0^t\sin v\,dv=1-\cos t\quad(t>0)
 选 C，结果为 \(u(t)\)。负时间没有重叠，正时间恒为 1。若误把导数当普通冲激，两路就无法相消。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 3 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-02/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-04/)

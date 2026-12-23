@@ -1,6 +1,6 @@
 {
   "title": "含直通项的状态方程",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 八1 · 条件重述",
+  "description": "海南大学 2021 年 · 第八题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 输出为 \(y_1=x_2,y_2=f-x_3\)。第二路有输入直通，因此输入跳变时它可以立刻跳变。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 55 页 · 原题 八1 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-29/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-31/)

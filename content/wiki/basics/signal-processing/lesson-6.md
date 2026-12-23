@@ -84,28 +84,23 @@ h_d[n]=\frac{\sin(\omega_c n)}{\pi n},\qquad h_d[0]=\frac{\omega_c}{\pi}
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/6.svg" alt="同一条幅频曲线能有不同延迟吗，数字角频率（π）与两组共同的模平方" width="560" height="246"><figcaption>把第一个抽头固定，第二个抽头改成负值，交叉项也会改号。此时低频和高频的大小关系反过来。</figcaption></figure>
 
-## 自编练习
+## 为什么五点平均压不干净 500 Hz
 
-- [平方后的振动为什么冒出直流](/wiki/basics/signal-processing/practice-23/)
+采样率保持 2400 Hz。五点平均把五个等长向量相加，只有各向量恰好绕完一圈或整数圈时才完全相消。第一处零点在 480 Hz，离 500 Hz 还差 20 Hz。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+|H(500)|=\frac{|\sin(5\pi\cdot500/2400)|}{5\sin(\pi\cdot500/2400)}\approx0.0429
+\]
+
+这条振动会留下约 4.3% 的幅度，缓慢变化的信号还会晚两拍，即 0.833 ms。如果要求在 500 Hz 精确挖一个窄口，同时尽量保留邻近频率，就需要单独控制零点和极点。
 
 ## 配套例题
 
-- [2015 · 五　低通幅度为何产生反对称序列](/wiki/basics/signal-processing/2015-05/)
-- [2015 · 七　Kaiser 高通的阶数为何要取偶数](/wiki/basics/signal-processing/2015-07/)
-- [2016 · 五　Ⅳ 类 FIR 除去一个负一零点](/wiki/basics/signal-processing/2016-05/)
-- [2017 · 五　怎样同时判断因果、稳定和无限长](/wiki/basics/signal-processing/2017-05/)
-- [2017 · 八　同一高通指标的两条设计路线](/wiki/basics/signal-processing/2017-08/)
-- [2018 · 六　由一个虚零点确定六抽头滤波器](/wiki/basics/signal-processing/2018-06/)
-- [2019 · 七　用倒数配对补成最低阶 FIR](/wiki/basics/signal-processing/2019-07/)
-- [2020 · 十　三抽头 FIR 的同幅异相实现](/wiki/basics/signal-processing/2020-10/)
-- [2022 · 八　10 kHz 采样的 Kaiser 高通延迟多少](/wiki/basics/signal-processing/2022-08/)
-- [2023 · 十　滑动求和与 Kaiser 低通的设计自由度](/wiki/basics/signal-processing/2023-10/)
-- [2018 · 一·19　Hann 与 Blackman 的取舍](/wiki/basics/signal-processing/2018-01-19/)
-- [2018 · 一·20　从幅度误差换算阻带衰减](/wiki/basics/signal-processing/2018-01-20/)
-- [2019 · 六·2　实响应的频域对称性](/wiki/basics/signal-processing/2019-06-02/)
-- [2020 · 六·4　窗形、窗长与群延迟](/wiki/basics/signal-processing/2020-06-04/)
-- [2021 · 六·5　滑动平均的主瓣与旁瓣](/wiki/basics/signal-processing/2021-06-05/)
-- [2022 · 六·1　全通系统与相位失真](/wiki/basics/signal-processing/2022-06-01/)
-- [2023 · 七·2　实反对称 FIR 的端点](/wiki/basics/signal-processing/2023-07-02/)
+- [滑动平均的主瓣与旁瓣](/wiki/basics/signal-processing/2021-06-05/)　上海交大 2021 · 六·5
+- [三抽头 FIR 的同幅异相实现](/wiki/basics/signal-processing/2020-10/)　上海交大 2020 · 十
+- [窗形、窗长与群延迟](/wiki/basics/signal-processing/2020-06-04/)　上海交大 2020 · 六·4
+- [Hann 与 Blackman 的取舍](/wiki/basics/signal-processing/2018-01-19/)　上海交大 2018 · 一·19
+- [用倒数配对补成最低阶 FIR](/wiki/basics/signal-processing/2019-07/)　上海交大 2019 · 七
+- [Kaiser 高通的阶数为何要取偶数](/wiki/basics/signal-processing/2015-07/)　上海交大 2015 · 七
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

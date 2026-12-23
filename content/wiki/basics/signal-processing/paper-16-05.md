@@ -1,6 +1,6 @@
 {
   "title": "缩放冲激和冲激导数同时出现",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一5 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ I=2g(2)-g'(1)=0
 两个贡献刚好相抵。若只代入函数值而忽略导数的负号，将破坏这个抵消。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-04/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-06/)

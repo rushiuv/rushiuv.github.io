@@ -1,6 +1,6 @@
 {
   "title": "压缩冲激的权重",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 一1 · 条件重述",
+  "description": "福州大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ I=\tfrac13\cos\pi=-\tfrac13
 符号由余弦在取样点的值决定，幅度由自变量斜率的绝对值决定。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-02/)

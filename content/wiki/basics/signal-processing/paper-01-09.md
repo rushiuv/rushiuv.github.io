@@ -1,6 +1,6 @@
 {
   "title": "两个信号的能量何时能相加",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 9 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第9题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ E=E_1+E_2+2\operatorname{Re}\langle f_1,f_2\rangle
 同区间选 C。若题意指全时域能量，仅知道有限区间正交还不够，区间外也可能贡献交叉项。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 9 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-08/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-10/)

@@ -1,6 +1,6 @@
 {
   "title": "三角形频谱反变换",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三6(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第三题第6小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x(t)=\frac1\pi\int_0^{100}(1-\omega/100)\cos(\omega t)d\omega=\frac{1-\cos(100t)
 等价地 \(x(t)=\frac{50}{\pi}(\frac{\sin50t}{50t})^2\)。零时刻取极限 \(50/\pi\)，等于三角面积除以 \(2\pi\)。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 三6(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-32/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-34/)

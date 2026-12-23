@@ -1,6 +1,6 @@
 {
   "title": "带初态的冲激全响应",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四1(2b) · 条件重述",
+  "description": "东北大学 2020 年 · 第四题第1小题(2b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y=\delta(t)-e^{-t}(\cos2t+3\sin2t)u(t).
  只有正弦系数被初态改变。给定的是零时刻左侧状态，不能强令冲激过后状态连续。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四1(2b) · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-21/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-23/)

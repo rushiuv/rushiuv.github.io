@@ -1,6 +1,6 @@
 {
   "title": "调制在滤波之后的频谱",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 三(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第三题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ F(\omega)=4\pi[\delta(\omega-b)+\delta(\omega-b-2)]
 若另求核 \(h_2(t)+2h_2(t)e^{j2t}/2\) 的变换，才会得到中心一和三的两块矩形。它不等于图中输出谱，调制与卷积不能任意交换。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 三(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-05/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-07/)

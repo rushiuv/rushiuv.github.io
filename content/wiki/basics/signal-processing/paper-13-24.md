@@ -1,6 +1,6 @@
 {
   "title": "三阶因果系统的稳定性",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 九(4) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第九题(4)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=\tfrac12e^{-t}(1-e^{-t})^2u(t)
 稳定。响应非负，绝对积分可直接用 \(H(0)=1/6\) 核对。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 九(4) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-23/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-25/)

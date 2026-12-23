@@ -1,6 +1,6 @@
 {
   "title": "双边谱折到单边怎样标高度",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第3小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -26,7 +26,5 @@
 幅值依次为 \(1,2,4,2\)，正频相位依次为 \(\pi/4,\pi/2,-\pi/4\)。若采用 \(a_0/2\) 记法，\(a_0=2\)，均值仍是一。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-34/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-36/)

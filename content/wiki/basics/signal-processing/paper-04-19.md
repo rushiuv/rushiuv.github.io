@@ -1,6 +1,6 @@
 {
   "title": "双边指数的尖顶",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 四1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第四题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(\pm1/\alpha)=e^{-1}
 在两侧各标一个时间常数。零点左右斜率分别为 \(\alpha\) 和 \(-\alpha\)，峰顶有尖角。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 四1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-18/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-20/)

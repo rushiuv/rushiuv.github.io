@@ -1,6 +1,6 @@
 {
   "title": "两个衰减模态构成的数字滤波器",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 八(1) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第八题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=[2(1/2)^n-(1/4)^n]u[n]
 两指数持续衰减却不会在有限拍后恒为零，故是 IIR。两极点都在单位圆内，因果实现稳定。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 八(1) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-17/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-19/)

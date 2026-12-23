@@ -1,6 +1,6 @@
 {
   "title": "连续两次乘同一载波的三块频谱",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四1(1) · 条件重述",
+  "description": "广东工业大学 2021 年 · 第四题第1小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ W(\omega)=\tfrac12X(\omega)+\tfrac14[X(\omega-2\omega_c)+X(\omega+2\omega_c)]
 画三个等宽三角形，中心在 \(-2\omega_c,0,2\omega_c\)，峰值分别为 0.25、0.5、0.25。若谱有重合，重合部分要逐点相加。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四1(1) · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-17/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-19/)

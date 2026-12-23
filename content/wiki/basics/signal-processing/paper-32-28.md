@@ -1,6 +1,6 @@
 {
   "title": "并联 RL 分流器的相频图",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(3b) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第18题(3b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@
 在 \(1\) rad/s 处滞后 \(45^\circ\)，负频率处符号相反。实时域响应对应共轭对称频谱，相位应满足奇对称。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(3b) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-27/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-29/)

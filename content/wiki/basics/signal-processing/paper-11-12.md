@@ -1,6 +1,6 @@
 {
   "title": "级联的单位脉冲列",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 三2 · 条件重述",
+  "description": "海南大学 2021 年 · 第三题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=3\delta[n-2]+7\delta[n-3]+2\delta[n-4]
 第 0、1 拍为零，响应到第 4 拍结束。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 三2 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-11/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-13/)

@@ -1,6 +1,6 @@
 {
   "title": "识别低通核的导数",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八2 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第八题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(j\omega)=j\omega[u(\omega+4\pi)-u(\omega-4\pi)]
 带内表现为微分器，带外为零。直流增益为零，与冲激响应为奇函数相符。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 八2 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-23/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-25/)

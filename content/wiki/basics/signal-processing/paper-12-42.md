@@ -1,6 +1,6 @@
 {
   "title": "第一对零点确定采样上限",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第5小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ T_{\max}=1\ \mathrm s.
  截止角频率对应半赫兹，临界采样率一赫兹。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四5(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-41/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-43/)

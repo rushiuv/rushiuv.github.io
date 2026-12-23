@@ -1,6 +1,6 @@
 {
   "title": "阶跃驱动二阶系统的零状态项",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四2(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第2小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ y_{zs}=(2-3e^{-t}+e^{-2t})u(t).
  初值为零，右导数一，稳态值二，恰好与直流增益吻合。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四2(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-32/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-34/)

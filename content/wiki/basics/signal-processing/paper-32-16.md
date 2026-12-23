@@ -1,6 +1,6 @@
 {
   "title": "从三个延迟阶跃画输入",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 13(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第13题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ f(t)=u(t)-2u(t-1)+u(t-2)
 前一秒为正一，后一秒为负一，其他区间为零。两段面积抵消，故 \(F(0)\) 的极限为零。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 13(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-15/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-17/)

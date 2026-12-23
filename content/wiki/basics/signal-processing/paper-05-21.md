@@ -1,6 +1,6 @@
 {
   "title": "用二阶单位圆判据确定反馈参数",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 六3 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第六题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 下界有根 1，上界两共轭根的模都为 1，两处都不满足严格稳定。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 33 页 · 原题 六3 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-20/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-22/)

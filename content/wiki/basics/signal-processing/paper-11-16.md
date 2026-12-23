@@ -1,6 +1,6 @@
 {
   "title": "解析信号为什么只留正频率",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 四3 · 条件重述",
+  "description": "海南大学 2021 年 · 第四题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ Z(j\omega)=[1+\operatorname{sgn}(\omega)]F(j\omega)
 正频率加倍，负频率归零。存在独立直流项时保留一次。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 四3 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-15/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-17/)

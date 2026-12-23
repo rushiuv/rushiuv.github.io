@@ -1,6 +1,6 @@
 {
   "title": "并联 RL 分流器的幅频图",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(3a) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第18题(3a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 曲线关于原点的纵轴对称，零频增益 1，正负 1 rad/s 处降至 \(1/\sqrt2\)。高频时电感阻抗大，多数电流走电阻。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(3a) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-26/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-28/)

@@ -1,6 +1,6 @@
 {
   "title": "冲激没有落入积分区间",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一4 · 条件重述",
+  "description": "海南大学 2021 年 · 第一题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 积分为 0。上限为 3，没有覆盖抽样位置。只换权重而不看区间会给出错误的非零值。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 53 页 · 原题 一4 · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-03/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-05/)

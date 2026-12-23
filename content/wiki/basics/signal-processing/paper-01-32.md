@@ -1,6 +1,6 @@
 {
   "title": "相干解调后基带为何只剩一半",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 12 页 · 原题 24(2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第24题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ v(t)=\tfrac K2\cos\omega_0t(1+\cos2\omega_ct)
 基带幅度为 \(K/2\)。代入零时刻，三支幅度相加应恢复 \(K\)。若本振有相差，基带还会乘相差的余弦。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 12 页 · 原题 24(2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-31/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-33/)

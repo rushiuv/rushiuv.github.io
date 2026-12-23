@@ -1,6 +1,6 @@
 {
   "title": "周期系数对应的冲激列",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 四(1) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第四题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x(t)=\sum_{m\in\mathbb Z}[\delta(t-3m)+3\delta(t-3m-1.5)]
 系数为 \([1+3(-1)^k]/3\)，同时满足两周期和偶对称。这是广义信号，不能把冲激面积当普通高度。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 62 页 · 原题 四(1) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-07/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-09/)

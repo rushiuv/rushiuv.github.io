@@ -1,6 +1,6 @@
 {
   "title": "直通项与指数尾巴",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 八3 · 条件重述",
+  "description": "福州大学 2021 年 · 第八题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h[n]=1.2\delta[n]-0.2(1/3)^nu[n]
 在零号两项叠加得一。一号为负十五分之一，此后每拍衰减到上一个样点的三分之一。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 八3 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-23/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)

@@ -1,6 +1,6 @@
 {
   "title": "有限对称序列的倒数关系",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 12 · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第12题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(z)=z^{-N}\sum_{m=0}^Nh[m]z^m=z^{-N}H(z^{-1})
 等式在两边有定义处成立。序列有 \(N+1\) 个样点，最后下标为 \(N\)，所以延迟幂次不能再多一拍。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 12 · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-14/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-16/)

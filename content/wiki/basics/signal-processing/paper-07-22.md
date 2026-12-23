@@ -1,6 +1,6 @@
 {
   "title": "超前与延时的两个子系统",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 八1 · 条件重述",
+  "description": "福州大学 2021 年 · 第八题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H_1=z^2-0.4z,\quad H_2=\frac{z^{-2}}{1-z^{-1}/3}
 首级有正幂，等价于读取未来样点。后级明确延迟两拍，足以抵消这段超前。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 39 页 · 原题 八1 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-21/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-23/)

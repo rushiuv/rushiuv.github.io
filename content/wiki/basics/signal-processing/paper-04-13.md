@@ -1,6 +1,6 @@
 {
   "title": "奇偶性如何消去积分",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 二3 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 在积分存在的条件下为真。若只知道对称截断结果，能保证的是主值为零，不能由实信号条件单独保证收敛。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-12/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-14/)

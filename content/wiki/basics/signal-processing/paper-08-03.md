@@ -1,6 +1,6 @@
 {
   "title": "时变系数会破坏线性吗",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一3(a) · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第3小题(a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 系统线性。系数随时间变化，但没有随信号幅值变化。若指定非零固定初值，还要另行处理初始响应。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一3(a) · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-02/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-04/)

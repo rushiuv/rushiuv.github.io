@@ -1,6 +1,6 @@
 {
   "title": "抽样函数为何带限",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一5 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ X(\omega)=\tfrac{\pi}{2}\,[u(\omega+2)-u(\omega-2)]
 选 D，最高角频率为二。时域无限延伸也可能严格带限。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-04/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-06/)

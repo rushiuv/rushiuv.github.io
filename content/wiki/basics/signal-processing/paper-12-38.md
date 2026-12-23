@@ -1,6 +1,6 @@
 {
   "title": "怎样消除二弧度每秒的稳态分量",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第4小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ LC=1/4\ \mathrm{s}^2.
  正电阻保证该频率处分母仍有非零虚部。消除的是稳态，启动瞬态仍然存在。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-37/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-39/)

@@ -1,6 +1,6 @@
 {
   "title": "双边频谱和最高频率",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二4 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 答案 1000 Hz。不能再把双边总宽度当最高频率乘二。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二4 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-14/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-16/)

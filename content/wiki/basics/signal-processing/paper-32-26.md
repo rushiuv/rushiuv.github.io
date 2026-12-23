@@ -1,6 +1,6 @@
 {
   "title": "电源撤掉后电感怎样放电",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(2) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第18题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{zi}(t)=e^{-t},\qquad t>0
 时间常数为 \(L/R=1\) 秒。电感储能从半焦耳开始衰减，恰好等于电阻上总耗散 \(\int_0^\infty e^{-2t}dt\)。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(2) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-25/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-27/)

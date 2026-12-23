@@ -1,6 +1,6 @@
 {
   "title": "陷波后的启动瞬态",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第4小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ v_0=(1-2t)e^{-2t}u(t).
  初始值一，半秒过零，最终衰减到零。重极点产生时间因子。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四4(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-38/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-40/)

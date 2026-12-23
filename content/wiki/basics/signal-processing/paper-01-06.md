@@ -1,6 +1,6 @@
 {
   "title": "单位圆上读到谁的频谱",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 6 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第6题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ H(e^{j\omega})=\sum_n h[n]e^{-j\omega n}
 选 B，单位样值响应。收敛域的限制保证代入有意义，单看代数分式不能跳过这一步。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 8 页 · 原题 6 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-05/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-07/)

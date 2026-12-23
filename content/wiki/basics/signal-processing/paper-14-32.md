@@ -1,6 +1,6 @@
 {
   "title": "四个对称抽头的 FIR 频率响应",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四6(1) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第四题第6小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ H=e^{-1.5j\omega}[2\cos(1.5\omega)+4\cos(0.5\omega)]
 直流增益为 6。对称性产生线性相位，实包络变号时需另计相位跳变。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四6(1) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-31/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-33/)

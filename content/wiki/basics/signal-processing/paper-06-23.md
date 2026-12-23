@@ -1,6 +1,6 @@
 {
   "title": "三角低通留下锯齿波的哪些分量",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四2 · 条件重述",
+  "description": "东北大学 2020 年 · 第四题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y=A-\frac A\pi\sin(2\pi t).
  图未标峰值，若按单位峰值取 \(A=1\)。对锯齿求导再积分会丢失均值，必须从原波形补回。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 36 页 · 原题 四2 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-22/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-24/)

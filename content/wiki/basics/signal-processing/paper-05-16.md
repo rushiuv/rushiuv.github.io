@@ -1,6 +1,6 @@
 {
   "title": "由零直流增益和瞬时响应确定系统函数",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五1 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第五题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(s)=\frac{s}{(s+2)(s+3)},\quad\Re s>-2
 因果性把收敛域放到最右极点右侧。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五1 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-15/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-17/)

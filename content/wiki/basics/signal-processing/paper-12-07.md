@@ -1,6 +1,6 @@
 {
   "title": "一阶反馈参数的单位圆条件",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一7 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第一题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 A，\(1/2<k<3/2\)。中点 \(k=1\) 时反馈消失，端点均为不衰减模态。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 56 页 · 原题 一7 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-06/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-08/)

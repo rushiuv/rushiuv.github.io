@@ -1,6 +1,6 @@
 {
   "title": "由双指数响应恢复微分方程",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一1 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y''+6y'+8y=3x'+9x
 右端含输入导数。以静态值核对，直流增益 \(9/8\) 正好等于冲激响应总面积。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-02/)

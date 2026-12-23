@@ -1,6 +1,6 @@
 {
   "title": "分数周期取公共倍数",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一6 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第一题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ T=4\times3=12
 选 B。两个不同频率分量的初相不改变各自周期。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 47 页 · 原题 一6 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-05/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-07/)

@@ -1,6 +1,6 @@
 {
   "title": "因果性与频响实部的歧义",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 29 页 · 原题 十三1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第十三题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H_0(j\omega)=je^{-j\omega}=\sin\omega+j\cos\omega
 这是无直接馈通时的常用答案。若允许额外 \(jc\delta(t)\)，实数 \(c\) 任取，实部不变。若限定实冲激响应，则实部必须为偶函数，题设无法成立。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 29 页 · 原题 十三1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-35/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-37/)

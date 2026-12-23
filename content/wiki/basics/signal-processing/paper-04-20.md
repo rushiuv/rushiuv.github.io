@@ -1,6 +1,6 @@
 {
   "title": "双边指数的频谱为何没有尖角",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 四2 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第四题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ F(\omega)=\frac1{\alpha-j\omega}+\frac1{\alpha+j\omega}=\frac{2\alpha}{\alpha^2+
 零频峰值 \(2/\alpha\)，在 \(\pm\alpha\) 降至一半，远处按频率平方的倒数衰减。频谱顶端导数为零，须画成圆顶，不能照搬时域尖角。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 四2 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-19/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-21/)

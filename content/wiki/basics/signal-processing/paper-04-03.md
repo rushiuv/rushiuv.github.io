@@ -1,6 +1,6 @@
 {
   "title": "离散冲激的抽取",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一3 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ A=\delta[0]=1
 连续冲激要在积分换元时保面积，才有二分之一的系数。离散抽取保留了零号样点，不存在积分尺度变化。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 24 页 · 原题 一3 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-02/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-04/)

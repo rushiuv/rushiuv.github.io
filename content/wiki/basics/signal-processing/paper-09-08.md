@@ -1,6 +1,6 @@
 {
   "title": "理想低通与上升时间",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一8 · 条件重述",
+  "description": "广州大学 2021 年 · 第一题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ t_r=C/\omega_c.
 错误。提高截止频率能保留更快的边沿变化，带宽加倍时上升时间减半。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 42 页 · 原题 一8 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-07/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-09/)

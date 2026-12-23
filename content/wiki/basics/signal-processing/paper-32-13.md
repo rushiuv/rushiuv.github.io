@@ -1,6 +1,6 @@
 {
   "title": "为什么读出的是旧状态",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 10(2) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第10题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]=\begin{bmatrix}2&0\end{bmatrix}q[n]+0x[n]
 零初始时给一次单位激励，输出前两拍均为零，第三拍为 2。若输出行写成 \([0,2]\)，就会提前一拍。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 137 页 · 原题 10(2) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-12/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-14/)

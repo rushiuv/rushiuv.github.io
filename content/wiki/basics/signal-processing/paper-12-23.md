@@ -1,6 +1,6 @@
 {
   "title": "因果性有哪些等价检查",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三2 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第三题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 直接通路允许使用当前点。只看极点位置而不问收敛域，不能区分左右边实现。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 三2 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-22/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-24/)

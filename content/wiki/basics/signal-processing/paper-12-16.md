@@ -1,6 +1,6 @@
 {
   "title": "五倍时间上限与移位",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二5(2) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第二题第5小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 系统时变。选区间内非零的输入即可使两个积分不同。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 二5(2) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-15/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-17/)

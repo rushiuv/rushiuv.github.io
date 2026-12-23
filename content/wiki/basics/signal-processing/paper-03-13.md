@@ -1,6 +1,6 @@
 {
   "title": "成对谱线合成实信号",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二5 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x(t)=2+e^{j2\pi t}+e^{-j2\pi t}=2+2\cos(2\pi t).
 均值 2，峰值 4，半周期处为零。单边系数一对应实余弦幅度二。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二5 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-12/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-14/)

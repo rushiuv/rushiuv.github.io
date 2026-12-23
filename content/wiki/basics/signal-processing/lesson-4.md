@@ -80,30 +80,24 @@ A=\frac{2\lvert X[k]\rvert}{L}
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/4.svg" alt="幅度谱上为什么要除以样本数，频点 k与八点变换的模" width="560" height="246"><figcaption>加窗之后要计算窗权重总和。若两份谱重叠或信号偏离频点，还要考虑泄漏，单纯改分母无法消除全部误差。</figcaption></figure>
 
-## 自编练习
+## 至少记录多久才把两个候选频率分到不同格
 
-- [从时域能量检查频谱归一化](/wiki/basics/signal-processing/practice-05/)
-- [周期信号的平均功率怎样分摊](/wiki/basics/signal-processing/practice-11/)
-- [两个离散频率的共同记录长度](/wiki/basics/signal-processing/practice-14/)
-- [从表格卷积追踪每一对下标](/wiki/basics/signal-processing/practice-24/)
+现在每秒记录 2400 点。只看 12 点，频点间隔为 200 Hz，500 Hz 正落在两个格子中间。改为实际采集 24 点，观测窗长为 10 ms。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+\Delta f=2400/24=100\ \mathrm{Hz}
+\]
+
+400 Hz 和 500 Hz 分别落在第 4、5 格，从第 0 格开始计数。这两个余弦都恰好截取整数周期，所以矩形窗下可直接分开。若只把原先 12 点补零，另一半观察时间并没有出现。下一讲要算同样的频点，但会减少重复乘法。
 
 ## 配套例题
 
-- [2014 · 七　四点卷积与实序列 FFT 打包](/wiki/basics/signal-processing/2014-07/)
-- [2015 · 六　每周期五个样本，七条谱线怎样折叠](/wiki/basics/signal-processing/2015-06/)
-- [2016 · 六　八个频率样本重建怎样的 FIR](/wiki/basics/signal-processing/2016-06/)
-- [2017 · 七　偶数频点、时域折叠与倒位序](/wiki/basics/signal-processing/2017-07/)
-- [2018 · 二　两个 sinc 相乘得到梯形谱](/wiki/basics/signal-processing/2018-02/)
-- [2020 · 七　把窄带谱放大五倍再做 DFT](/wiki/basics/signal-processing/2020-07/)
-- [2020 · 八　共轭偶分量与频谱实部](/wiki/basics/signal-processing/2020-08/)
-- [2023 · 四　用两路抽取的相位找回十二个频点](/wiki/basics/signal-processing/2023-04/)
-- [2018 · 一·12　直流值与帕塞瓦尔关系](/wiki/basics/signal-processing/2018-01-12/)
-- [2018 · 一·16　两种长度的循环卷积](/wiki/basics/signal-processing/2018-01-16/)
-- [2018 · 一·17　实余弦的 DFT 谱线](/wiki/basics/signal-processing/2018-01-17/)
-- [2019 · 六·4　三点频域取样与时域折叠](/wiki/basics/signal-processing/2019-06-04/)
-- [2019 · 六·5　Hann 窗的分辨率与 FFT 格距](/wiki/basics/signal-processing/2019-06-05/)
-- [2020 · 六·3　四点 DFT 与循环移位](/wiki/basics/signal-processing/2020-06-03/)
-- [2022 · 六·4　重叠保留法的有效输出](/wiki/basics/signal-processing/2022-06-04/)
-- [2023 · 七·4　实频谱约束与循环移位](/wiki/basics/signal-processing/2023-07-04/)
+- [两个离散频率的共同记录长度](/wiki/basics/signal-processing/practice-14/)　自编
+- [实余弦的 DFT 谱线](/wiki/basics/signal-processing/2018-01-17/)　上海交大 2018 · 一·17
+- [Hann 窗的分辨率与 FFT 格距](/wiki/basics/signal-processing/2019-06-05/)　上海交大 2019 · 六·5
+- [从表格卷积追踪每一对下标](/wiki/basics/signal-processing/practice-24/)　自编
+- [两种长度的循环卷积](/wiki/basics/signal-processing/2018-01-16/)　上海交大 2018 · 一·16
+- [直流值与帕塞瓦尔关系](/wiki/basics/signal-processing/2018-01-12/)　上海交大 2018 · 一·12
+- [从时域能量检查频谱归一化](/wiki/basics/signal-processing/practice-05/)　自编
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

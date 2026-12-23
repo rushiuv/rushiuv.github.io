@@ -1,6 +1,6 @@
 {
   "title": "差分放大器怎样抑制共同温漂",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 14 页 · 原题 一3 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第一题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@
 
 ## 结论与核对
 
-选 C，抑制温漂。差分输出对共模变化不敏感，并不能据此保证带宽或输入电阻必然提高。
+选 C，抑制温漂。差分输出对共模变化不敏感，并不能据此保证带宽或输入电阻必然提高。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 14 页 · 原题 一3 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-02/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-04/)

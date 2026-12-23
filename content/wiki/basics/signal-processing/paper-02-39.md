@@ -1,6 +1,6 @@
 {
   "title": "理想导体反射时哪些电场分量变号",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 19 页 · 原题 十一2 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第十一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 \mathbf E_r=(\sqrt3,-2,1)e^{-j(x-\sqrt3 z)}\ \mathrm{V/m}
 \]
 
-在界面上相加，切向分量相消而法向分量加倍，这是表面存在感应电荷的结果。
+在界面上相加，切向分量相消而法向分量加倍，这是表面存在感应电荷的结果。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 19 页 · 原题 十一2 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-38/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)

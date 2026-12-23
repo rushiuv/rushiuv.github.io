@@ -1,6 +1,6 @@
 {
   "title": "公共积分器后的两条支路",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 二7 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第二题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h=u(t)+(1-e^{-2(t-2)})u(t-2).
  开始两秒输出为一，最后趋向二，支路不能漏掉公共积分器。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 二7 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-17/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-19/)

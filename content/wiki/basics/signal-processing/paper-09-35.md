@@ -1,6 +1,6 @@
 {
   "title": "因果条件下两个极点都要保留",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四2(2b) · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第2小题(2b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h=\tfrac13(e^{2t}-e^{-t})u(t).
  正时间有增长项，因果但不稳定。零点右极限为零，符合分母比分子高两阶。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四2(2b) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-34/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-36/)

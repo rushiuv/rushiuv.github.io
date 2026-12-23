@@ -1,6 +1,6 @@
 {
   "title": "阶跃卷积中的整数计数",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一7 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y[n]=n u[n-1]+u[n]
 等价于 \((n+1)u[n]\)。零号样点仅有冲激分支，值为一。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一7 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-06/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-08/)

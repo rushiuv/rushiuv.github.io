@@ -1,6 +1,6 @@
 {
   "title": "并联电感的零状态电流",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第18题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ Y=\frac1{(s+1)(s+2)}=\frac1{s+1}-\frac1{s+2}
 \(y=(e^{-t}-e^{-2t})u(t)\)。初值为零，初始斜率为 1，电流先升后降，最终没有残留。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 139 页 · 原题 18(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-24/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-26/)

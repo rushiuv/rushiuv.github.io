@@ -1,6 +1,6 @@
 {
   "title": "单边指数回声是否有有限带宽",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 七(2) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第七题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 严格带宽无穷大。若特别定义首零带宽，只有 \(\alpha=1\) 且 \(t_0>0\) 时才有首零 \(\pi/t_0\)，其后仍有频谱。工程截止值需另给允许失真标准。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 63 页 · 原题 七(2) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-15/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-17/)

@@ -1,6 +1,6 @@
 {
   "title": "因果稳定系统的极点边界",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三8 · 条件重述",
+  "description": "广州大学 2021 年 · 第三题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 选 A，严格左半平面。虚轴单极点会保留不衰减的模态，不满足 BIBO 稳定。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 44 页 · 原题 三8 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-27/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-29/)

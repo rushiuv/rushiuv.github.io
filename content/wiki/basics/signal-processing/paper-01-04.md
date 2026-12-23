@@ -1,6 +1,6 @@
 {
   "title": "数字频率为什么只需一圈",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 4 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第4题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ e^{-j(\omega+2\pi)n}=e^{-j\omega n}
 选 D 的周期含义。严格取 \([-\pi,\pi)\) 或 \([0,2\pi)\)，保留一个端点即可。只取半圈需要额外的共轭对称条件。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 7 页 · 原题 4 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-03/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-05/)

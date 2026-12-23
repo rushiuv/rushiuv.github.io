@@ -1,6 +1,6 @@
 {
   "title": "同步解调的低通截止范围",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四1(2) · 条件重述",
+  "description": "广东工业大学 2021 年 · 第四题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 留有分隔带需要 \(\omega_c>\omega_M\)。只有理想三角谱端点为零时才可讨论恰好相接。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 41 页 · 原题 四1(2) · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-18/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-20/)

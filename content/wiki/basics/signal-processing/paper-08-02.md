@@ -1,6 +1,6 @@
 {
   "title": "离散余弦的最小整数周期",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一2 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 最小周期为 5。连续角度走一圈只需 2.5 拍，但不能在离散序列中平移半拍。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一2 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-01/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-03/)

@@ -1,6 +1,6 @@
 {
   "title": "加权绝对和对应哪个收敛圆",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 30 页 · 原题 一5 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第一题第5小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 选 D。冲激响应为双边序列，所以非因果。单位圆不在收敛域内，所以不满足有界输入有界输出稳定。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 30 页 · 原题 一5 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-04/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-06/)

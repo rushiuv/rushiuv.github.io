@@ -1,6 +1,6 @@
 {
   "title": "由两项衰减指数检查稳定性",
-  "description": "电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五2 · 条件重述",
+  "description": "电子科技大学 2021 年 · 第五题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=(-2e^{-2t}+3e^{-3t})u(t)
 两项绝对积分之和为 2，故整体绝对积分不超过 2，系统稳定。带符号积分为零对应直流抑制，不能用它代替绝对积分。
 
 ---
-
-电子科技大学 2021 · 信号与系统 · 题册第 32 页 · 原题 五2 · 条件重述。本卷参考解见答案册 PDF 第 26–29 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-05-16/)　[全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-05-18/)

@@ -1,6 +1,6 @@
 {
   "title": "根据电容标注判断输出起点",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 三4 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第三题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -25,10 +25,8 @@
 
 ## 结论与核对
 
-得到 3 秒。输出只需要再下降 6 V，若从正 2 V 起算会多算两秒。
+得到 3 秒。输出只需要再下降 6 V，若从正 2 V 起算会多算两秒。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 16 页 · 原题 三4 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-13/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-15/)

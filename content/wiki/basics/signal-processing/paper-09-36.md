@@ -1,6 +1,6 @@
 {
   "title": "既非因果又不稳定的收敛域",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四2(2c) · 条件重述",
+  "description": "广州大学 2021 年 · 第四题第2小题(2c)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h=\tfrac13(e^{-t}-e^{2t})u(-t).
  负时间有响应，且向负无穷时第一项发散，同时验证两项约束。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 45 页 · 原题 四2(2c) · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-35/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-37/)

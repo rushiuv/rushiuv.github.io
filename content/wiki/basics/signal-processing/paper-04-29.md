@@ -1,6 +1,6 @@
 {
   "title": "零输入响应与自由响应为何不同",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 九(2) · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第九题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y_{\rm free}[n]=-9(0.9)^nu[n]
 自由响应按系统模态划分，零输入响应按激励来源划分。即使初始静止，开启阶跃也会激发自然模态。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 九(2) · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-28/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-30/)

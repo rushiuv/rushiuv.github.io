@@ -1,6 +1,6 @@
 {
   "title": "压缩信号叠加后的采样上限",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二4 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第二题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 理论上限 \(\pi/(5\omega_m)\) 秒。若边缘有谱线要严格小于上限，防止正负谱线重合。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 二4 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-11/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-13/)

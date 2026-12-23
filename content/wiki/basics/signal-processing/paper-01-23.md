@@ -1,6 +1,6 @@
 {
   "title": "两条延迟通路是否因果",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 21(1) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第21题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ t_0-\tau_i<t_0
 系统严格因果。衰减系数是否小于 1 与这个结论无关。若一路延迟变成负值，就必须重新检查未来输入的影响。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 21(1) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-22/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-24/)

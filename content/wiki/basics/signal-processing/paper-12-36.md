@@ -1,6 +1,6 @@
 {
   "title": "共轭成对化为余弦",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第3小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f=1+2\cos(t+\pi/4)-4\sin(2t)+2\cos(3t-\pi/4).
  一个周期平均值应回到一。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 59 页 · 原题 四3(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-35/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-37/)

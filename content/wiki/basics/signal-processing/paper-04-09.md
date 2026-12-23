@@ -1,6 +1,6 @@
 {
   "title": "角采样频率换算成带宽",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 一9 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第一题第9小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 理论边界为 \(2500\) Hz。恰在边界的正弦可能全部采到零，实际采样需留余量。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 25 页 · 原题 一9 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-08/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-10/)

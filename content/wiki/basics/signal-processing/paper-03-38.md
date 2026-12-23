@@ -1,6 +1,6 @@
 {
   "title": "冲激在一阶系统中留下多少初值",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 23 页 · 原题 四2(1) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第四题第2小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=e^{-t}u(t).
  初值一，时间常数一秒，面积为一，与直流增益相符。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 23 页 · 原题 四2(1) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-37/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-39/)

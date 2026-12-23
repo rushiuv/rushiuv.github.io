@@ -1,6 +1,6 @@
 {
   "title": "共享一个延时的前馈与反馈",
-  "description": "华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(1) · 条件重述",
+  "description": "华南理工大学 2021 年 · 第十题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(z)=\frac{1-kz^{-1}/4}{1+kz^{-1}/3}
 两个负权重分别出现在分子与分母，反馈项移到左侧后改变符号。
 
 ---
-
-华南理工大学 2021 · 信号与系统 · 题册第 64 页 · 原题 十(1) · 条件重述。本卷参考解见答案册 PDF 第 69–74 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-13-24/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-26/)

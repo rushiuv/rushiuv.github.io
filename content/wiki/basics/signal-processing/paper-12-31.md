@@ -1,6 +1,6 @@
 {
   "title": "移位与累积并联的卷积",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(3) · 条件重述",
+  "description": "华北电力大学 2021 年 · 第四题第1小题(3)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y=2\delta(t)+u(t-2)-u(t-4)+I(t).
  四秒后只剩累积值四，可用来检查支路系数。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 58 页 · 原题 四1(3) · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-30/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-32/)

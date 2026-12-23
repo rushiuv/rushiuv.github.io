@@ -1,6 +1,6 @@
 {
   "title": "单位圆外的因果极点",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(2) · 条件重述",
+  "description": "北京交通大学 2017 年 · 第四题第1小题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,5 @@ h[k]=(2(-3)^k-(-2)^k)u[k].
  绝对和发散，故不稳定。前两拍为 1、负四，满足原递推。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 22 页 · 原题 四1(2) · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-03-35/)　[全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-37/)

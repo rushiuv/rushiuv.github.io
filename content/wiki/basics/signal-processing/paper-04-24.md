@@ -1,6 +1,6 @@
 {
   "title": "积分器串联指数系统",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 六2 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第六题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ h(t)=u(t)\int_0^te^{-\tau}d\tau=(1-e^{-t})u(t)
 负半轴为零，原点从零开始，以初始斜率一上升，逐渐贴近一。曲线有界却不绝对可积，系统仍不满足 BIBO 稳定。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 26 页 · 原题 六2 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-23/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-25/)

@@ -1,6 +1,6 @@
 {
   "title": "二阶特征式的稳定参数",
-  "description": "广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二6 · 条件重述",
+  "description": "广州大学 2021 年 · 第二题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
  两端分别出现原点极点和虚轴共轭极点，均不能纳入。
 
 ---
-
-广州大学 2021 · 信号与系统 · 题册第 43 页 · 原题 二6 · 条件重述。本卷参考解见答案册 PDF 第 45–52 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-09-16/)　[全卷目录](/wiki/basics/signal-processing/paper-09/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-09-18/)

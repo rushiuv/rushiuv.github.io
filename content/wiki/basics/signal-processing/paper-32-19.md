@@ -1,6 +1,6 @@
 {
   "title": "用微分实验辨识冲激响应",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 15(1) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第15题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(j\omega)=\int_0^\infty e^{-(1+j\omega)t}dt=\frac1{1+j\omega}
 遗漏接通瞬间的跳变，就会错误地认为两次试验只相差一个倍数。这里正是跳变提供了额外信息。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 15(1) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-18/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-20/)

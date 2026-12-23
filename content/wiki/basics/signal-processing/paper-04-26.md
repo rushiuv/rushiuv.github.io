@@ -1,6 +1,6 @@
 {
   "title": "并联阻容分压",
-  "description": "北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 八1 · 条件重述",
+  "description": "北京邮电大学 2021 年 · 第八题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ H(s)=\frac{1/R_1+sC_1}{1/R_1+1/R_2+s(C_1+C_2)}
 分子出现第一组导纳，源于通分。令频率为零，应回到电阻分压 \(R_2/(R_1+R_2)\)。
 
 ---
-
-北京邮电大学 2021 · 信号与系统 · 题册第 27 页 · 原题 八1 · 条件重述。本卷参考解见答案册 PDF 第 19–25 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-04-25/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-27/)

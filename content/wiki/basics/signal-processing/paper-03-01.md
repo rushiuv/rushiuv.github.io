@@ -1,6 +1,6 @@
 {
   "title": "截止频率怎样控制边沿",
-  "description": "北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一1 · 条件重述",
+  "description": "北京交通大学 2017 年 · 第一题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ s(t)=\frac12+\frac1\pi\int_0^{\omega_ct}\frac{\sin v}{v}dv.
 正确。截止频率减半，10% 到 90% 的时间加倍。理想低通非因果，不能从零时刻才开始积分。
 
 ---
-
-北京交通大学 2017 · 信号与系统 · 题册第 20 页 · 原题 一1 · 条件重述。本卷参考解见答案册 PDF 第 11–18 页。
 
 [全卷目录](/wiki/basics/signal-processing/paper-03/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-03-02/)

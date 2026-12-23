@@ -1,6 +1,6 @@
 {
   "title": "带初始电压的两只电容并联",
-  "description": "昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四4(1) · 条件重述",
+  "description": "昆明理工大学 2021 年 · 第四题第4小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 记第一电容向右送出的电流为 \(I\)，公共电压为 \(U\)，则 \(U=U_0/s-I/s\)，同时 \(I=(2s+1)U\)。
 
 ---
-
-昆明理工大学 2021 · 信号与系统 · 题册第 68 页 · 原题 四4(1) · 条件重述。本卷参考解见答案册 PDF 第 75–79 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-14-25/)　[全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-14-27/)

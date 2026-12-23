@@ -92,57 +92,24 @@ H(z)=\frac{z}{z-p},\qquad |z|>|p|
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/2.svg" alt="单边变换怎样把初值带进来，时间（秒）与剩余电压" width="560" height="246"><figcaption>若零时刻另外打入一枚冲激，左右极限可能不相等。把方程在零点两侧积分，先算出跳变量，再核对所用初值是哪一侧。</figcaption></figure>
 
-## 自编练习
+## 尾巴衰减到何时可以忽略
 
-- [从系统函数写出微分方程](/wiki/basics/signal-processing/practice-16/)
-- [同一个极点怎样给出两种时间方向](/wiki/basics/signal-processing/practice-17/)
-- [衰减振荡的极点在复平面哪里](/wiki/basics/signal-processing/practice-29/)
-- [从阶跃响应反推传递函数](/wiki/basics/signal-processing/practice-30/)
-- [求导时何时必须补一个冲激](/wiki/basics/signal-processing/practice-32/)
+沿用上一讲的测量，每隔一拍，残留振幅减半。如果从单位冲击算起，上一拍的输出乘 0.5 就能预测下一拍的残留。这条规则只要一个寄存器，却保留了所有过去激励的影响。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+h[n]=0.5^n u[n],\qquad h[7]=1/128
+\]
+
+第 7 拍降到初值的 0.78%，约经过 7.78 ms。单次敲击能如此计算，连续振动还要看每拍相位。下一个问题是，每秒只看 900 次，能否判断电机究竟振了多少次？
 
 ## 配套例题
 
-- [2014 · 一　两条反馈支路怎样合成一个系统](/wiki/basics/signal-processing/2014-01/)
-- [2014 · 二　左边输入为何得到因果系统](/wiki/basics/signal-processing/2014-02/)
-- [2014 · 三　从延时反馈拆出初值响应](/wiki/basics/signal-processing/2014-03/)
-- [2014 · 五　非最小相位信道能否完全补偿](/wiki/basics/signal-processing/2014-05/)
-- [2015 · 一　输入撞上极点，为什么多出一个 n](/wiki/basics/signal-processing/2015-01/)
-- [2015 · 二　同一个有理式的三种冲激响应](/wiki/basics/signal-processing/2015-02/)
-- [2015 · 三　从可积性找右半平面零点](/wiki/basics/signal-processing/2015-03/)
-- [2016 · 一　并联负载怎样改变二阶低通峰值](/wiki/basics/signal-processing/2016-01/)
-- [2016 · 三　含直通项的二阶全通网络](/wiki/basics/signal-processing/2016-03/)
-- [2016 · 四　二重零点与共振激励](/wiki/basics/signal-processing/2016-04/)
-- [2016 · 五　Ⅳ 类 FIR 除去一个负一零点](/wiki/basics/signal-processing/2016-05/)
-- [2016 · 七　把模拟谐振峰移到 π/2](/wiki/basics/signal-processing/2016-07/)
-- [2017 · 二　全通逆系统为什么有两个输入](/wiki/basics/signal-processing/2017-02/)
-- [2017 · 三　半波整流经过带限微分器](/wiki/basics/signal-processing/2017-03/)
-- [2017 · 四　八拍回声的两种逆滤波器](/wiki/basics/signal-processing/2017-04/)
-- [2017 · 五　怎样同时判断因果、稳定和无限长](/wiki/basics/signal-processing/2017-05/)
-- [2018 · 四　从直流增益与初值还原微分方程](/wiki/basics/signal-processing/2018-04/)
-- [2018 · 五　输出抽头带来的一拍延时](/wiki/basics/signal-processing/2018-05/)
-- [2018 · 六　由一个虚零点确定六抽头滤波器](/wiki/basics/signal-processing/2018-06/)
-- [2019 · 二　指数包络中多出的 n 如何产生](/wiki/basics/signal-processing/2019-02/)
-- [2019 · 三　用交替稳态锁定未知系数](/wiki/basics/signal-processing/2019-03/)
-- [2019 · 四　反馈积分器和被冲激抽取的指数](/wiki/basics/signal-processing/2019-04/)
-- [2020 · 一　五个变换短题中的边界条件](/wiki/basics/signal-processing/2020-01/)
-- [2020 · 二　衰减振荡经过半波限幅](/wiki/basics/signal-processing/2020-02/)
-- [2020 · 三　终值怎样决定单位圆极点的留数](/wiki/basics/signal-processing/2020-03/)
-- [2020 · 十　三抽头 FIR 的同幅异相实现](/wiki/basics/signal-processing/2020-10/)
-- [2021 · 一　从斜坡卷积反推信号](/wiki/basics/signal-processing/2021-01/)
-- [2021 · 四　共用一条延时的前馈与反馈](/wiki/basics/signal-processing/2021-04/)
-- [2022 · 四　RC 周期充放电与原式的连续性检查](/wiki/basics/signal-processing/2022-04/)
-- [2022 · 五　绝对可和条件选出双边序列](/wiki/basics/signal-processing/2022-05/)
-- [2023 · 一　冲激导数、时间平移和延迟起点](/wiki/basics/signal-processing/2023-01/)
-- [2023 · 二　稳定系统何时没有输出终值](/wiki/basics/signal-processing/2023-02/)
-- [2023 · 三　交替指数段的极点列](/wiki/basics/signal-processing/2023-03/)
-- [2018 · 一·4　单边周期信号的拉普拉斯变换](/wiki/basics/signal-processing/2018-01-04/)
-- [2018 · 一·5　周期选样的 Z 变换](/wiki/basics/signal-processing/2018-01-05/)
-- [2018 · 一·7　最小相位系统的零极点](/wiki/basics/signal-processing/2018-01-07/)
-- [2018 · 一·8　差分方程的交替稳态](/wiki/basics/signal-processing/2018-01-08/)
-- [2018 · 一·11　从反馈框图判断稳定性](/wiki/basics/signal-processing/2018-01-11/)
-- [2018 · 一·13　稳定的幅度均衡器](/wiki/basics/signal-processing/2018-01-13/)
-- [2019 · 六·1　自相关序列的零极点图](/wiki/basics/signal-processing/2019-06-01/)
-- [2019 · 六·3　全通级联与零点反射](/wiki/basics/signal-processing/2019-06-03/)
-- [2023 · 七·1　实序列自相关的 Z 变换](/wiki/basics/signal-processing/2023-07-01/)
+- [从阶跃响应反推传递函数](/wiki/basics/signal-processing/practice-30/)　自编
+- [从系统函数写出微分方程](/wiki/basics/signal-processing/practice-16/)　自编
+- [衰减振荡的极点在复平面哪里](/wiki/basics/signal-processing/practice-29/)　自编
+- [同一个极点怎样给出两种时间方向](/wiki/basics/signal-processing/practice-17/)　自编
+- [左边输入为何得到因果系统](/wiki/basics/signal-processing/2014-02/)　上海交大 2014 · 二
+- [输入撞上极点，为什么多出一个 n](/wiki/basics/signal-processing/2015-01/)　上海交大 2015 · 一
+- [稳定的幅度均衡器](/wiki/basics/signal-processing/2018-01-13/)　上海交大 2018 · 一·13
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

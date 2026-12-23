@@ -1,6 +1,6 @@
 {
   "title": "初始条件进入方程的哪一部分",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 12 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第12题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 填与零输入响应有关的项。把初始量清零后，剩下的才是由外部激励单独产生的零状态响应。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 12 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-11/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-13/)

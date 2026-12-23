@@ -1,6 +1,6 @@
 {
   "title": "零点能否保证响应衰减",
-  "description": "华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 一8 · 条件重述",
+  "description": "华北电力大学 2021 年 · 第一题第8小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 选 D，内圆零点不能推出衰减。题中增长应理解为包络，负极点或复极点可使样本振荡。
 
 ---
-
-华北电力大学 2021 · 信号与系统 · 题册第 57 页 · 原题 一8 · 条件重述。本卷参考解见答案册 PDF 第 62–68 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-12-07/)　[全卷目录](/wiki/basics/signal-processing/paper-12/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-12-09/)

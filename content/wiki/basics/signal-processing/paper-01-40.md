@@ -1,6 +1,6 @@
 {
   "title": "输出方程为什么没有直通项",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 27(2) · 条件重述",
+  "description": "北京工业大学 2021 年 · 第27题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y=\begin{bmatrix}1&0&0\end{bmatrix}x+0u
 \(C=[1,0,0]\)，\(D=0\)。零初值下消去状态得到 \(Y/U=3/(s^3+7s^2+14s+8)\)，高频极限为零，也说明没有直接通路。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 13 页 · 原题 27(2) · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-39/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)

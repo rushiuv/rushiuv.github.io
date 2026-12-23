@@ -1,6 +1,6 @@
 {
   "title": "时间乘冲激导数的结果",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一6 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ f(t)=\delta(t),\quad F(j\omega)=1
 先完成方括号内的乘法再微分，若把 \(t\) 先与冲激相乘就改变了运算次序。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一6 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-05/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-07/)

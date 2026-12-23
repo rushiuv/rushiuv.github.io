@@ -1,6 +1,6 @@
 {
   "title": "两路调制信号的奈奎斯特间隔",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二3 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第二题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ T_N=\frac{\pi}{7\pi}=\frac17\ \mathrm{s}
 最高频率是 \(3.5\) Hz，不能把载频本身当作频带上沿。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 49 页 · 原题 二3 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-17/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-19/)

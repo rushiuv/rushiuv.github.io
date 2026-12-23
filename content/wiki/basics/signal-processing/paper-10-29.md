@@ -1,6 +1,6 @@
 {
   "title": "零极点图能划出几种收敛域",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三4(1) · 条件重述",
+  "description": "国防科技大学 2021 年 · 第三题第4小题(1)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 三者互斥，代表不同时间支撑的冲激响应。不能把边界极点纳入收敛域。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 50 页 · 原题 三4(1) · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-28/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-30/)

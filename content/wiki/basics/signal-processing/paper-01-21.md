@@ -1,6 +1,6 @@
 {
   "title": "已知极点和初值还差什么",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 19 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第19题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@
 \(H(s)=(-4s+c)/(s^2+4s+5)\)，实系数系统中 \(c\) 可为任意实数。再测直流增益才可用 \(c=5H(0)\) 确定它。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 10 页 · 原题 19 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-20/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-22/)

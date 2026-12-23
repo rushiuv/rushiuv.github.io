@@ -1,6 +1,6 @@
 {
   "title": "二阶有理式的逆变换",
-  "description": "福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 一6 · 条件重述",
+  "description": "福州大学 2021 年 · 第一题第6小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ x[n]=(2^{n+1}-1)u[n]
 未指定收敛域时，\(1<|z|<2\) 得 \(-2^{n+1}u[-n-1]-u[n]\)，\(|z|<1\) 得 \((1-2^{n+1})u[-n-1]\)。
 
 ---
-
-福州大学 2021 · 信号与系统 · 题册第 37 页 · 原题 一6 · 条件重述。本卷参考解见答案册 PDF 第 36–40 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-07-05/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-07-07/)

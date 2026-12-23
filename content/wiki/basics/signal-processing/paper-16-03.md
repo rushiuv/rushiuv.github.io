@@ -1,6 +1,6 @@
 {
   "title": "复指数的谱峰在哪里",
-  "description": "南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一3 · 条件重述",
+  "description": "南昌大学 2021 年 · 第一题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ F(j\omega)=\int_0^\infty e^{-[2+j(\omega+2)]t}dt=\frac1{2+j(\omega+2)}
 幅度最大值在 \(\omega=-2\)，此时只剩衰减指数面积二分之一。
 
 ---
-
-南昌大学 2021 · 信号与系统 · 题册第 73 页 · 原题 一3 · 条件重述。本卷参考解见答案册 PDF 第 83–88 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-16-02/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-04/)

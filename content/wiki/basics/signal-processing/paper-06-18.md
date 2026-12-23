@@ -1,6 +1,6 @@
 {
   "title": "用直流增益识别电路数据矛盾",
-  "description": "东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三4 · 条件重述",
+  "description": "东北大学 2020 年 · 第三题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@ H=\frac{R}{RLCs^2+Ls+R}.
 
 ## 结论与核对
 
-若按汇编将常数项改为二，比较一次项有 \(L=2\,\mathrm H\)，再由 \(2LC=3\) 得 \(C=3/4\,\mathrm F\)。此为修订条件下的解。
+若将常数项改为二，比较一次项有 \(L=2\,\mathrm H\)，再由 \(2LC=3\) 得 \(C=3/4\,\mathrm F\)。此为修订条件下的解。
 
 ---
-
-东北大学 2020 · 信号与系统 · 题册第 35 页 · 原题 三4 · 条件重述。本卷参考解见答案册 PDF 第 30–35 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-06-17/)　[全卷目录](/wiki/basics/signal-processing/paper-06/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-06-19/)

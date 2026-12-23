@@ -1,6 +1,6 @@
 {
   "title": "几何分母如何把波形重复起来",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 13(2) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第13题(2)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ y(t)=\sum_{m=0}^\infty f(t-2m)
 非负时间为周期 2 秒的方波，负时间按因果延拓为零。相邻两秒平均值为零，但整条因果信号并非双边周期信号。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 138 页 · 原题 13(2) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-16/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-18/)

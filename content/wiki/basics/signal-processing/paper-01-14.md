@@ -1,6 +1,6 @@
 {
   "title": "正弦的正负频率各带多少相位",
-  "description": "北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 14 · 条件重述",
+  "description": "北京工业大学 2021 年 · 第14题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,7 +30,5 @@ x(t)=\tfrac12 e^{-j\pi/4}e^{jt}+\tfrac12 e^{j\pi/4}e^{-jt}
 \(c_1=e^{-j\pi/4}/2\)，\(c_{-1}=e^{j\pi/4}/2\)，其余均为零。两项共轭，代入零时刻求和得到 \(\sqrt2/2\)。
 
 ---
-
-北京工业大学 2021 · 信号与系统 · 题册第 9 页 · 原题 14 · 条件重述。本卷参考解见答案册 PDF 第 2–7 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-01-13/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-15/)

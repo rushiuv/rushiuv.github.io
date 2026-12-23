@@ -1,6 +1,6 @@
 {
   "title": "正交支路为何在载频处翻号",
-  "description": "重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(2b) · 条件重述",
+  "description": "重庆邮电大学 2021 年 · 第19题(2b)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -32,7 +32,5 @@ X_2=\frac{G(\omega-4)-G(\omega+4)}{2j}
 靠近原点的两瓣向上，外侧两瓣向下。在 \(\pm4\) 取主值零。与上路相加时，外侧抵消而内侧加倍。
 
 ---
-
-重庆邮电大学 2021 · 信号与系统 · 题册第 140 页 · 原题 19(2b) · 条件重述。本卷参考解见答案册 PDF 第 183–188 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-32-30/)　[全卷目录](/wiki/basics/signal-processing/paper-32/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-32-32/)

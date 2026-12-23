@@ -1,6 +1,6 @@
 {
   "title": "理想带通逐项筛选正弦信号",
-  "description": "广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一7 · 条件重述",
+  "description": "广东工业大学 2021 年 · 第一题第7小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@ y(t)=3\cos3t-5\sin(6t-\pi/6)
 若真是时变系统，仅给单变量频率响应一般无法确定结果。
 
 ---
-
-广东工业大学 2021 · 信号与系统 · 题册第 40 页 · 原题 一7 · 条件重述。本卷参考解见答案册 PDF 第 41–44 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-08-07/)　[全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-08-09/)

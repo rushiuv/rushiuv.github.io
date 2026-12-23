@@ -1,6 +1,6 @@
 {
   "title": "只保留一个边带是否仍是实信号",
-  "description": "国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五4 · 条件重述",
+  "description": "国防科技大学 2021 年 · 第五题第4小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -28,7 +28,5 @@
 输出为复信号。原输入即使是实信号，使用复本振并只选单侧带也会改变这一性质。
 
 ---
-
-国防科技大学 2021 · 信号与系统 · 题册第 51 页 · 原题 五4 · 条件重述。本卷参考解见答案册 PDF 第 53–57 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-10-37/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-39/)

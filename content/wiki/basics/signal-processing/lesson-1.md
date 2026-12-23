@@ -87,43 +87,24 @@ r[k]=\sum_n x[n]\,y[n+k]
 
 <figure class="signal-figure"><img src="/images/signal819/bridges/1.svg" alt="一段记录怎样测出系统延迟，位移 k（拍）与相关和" width="560" height="246"><figcaption>若发送的是无限重复的正弦，每隔一个周期都能对齐，相关峰无法唯一确定是哪一圈。测时延要选带有明显起止特征的记录。</figcaption></figure>
 
-## 自编练习
+## 一次冲击会占几拍
 
-- [初始静止要清空哪些数](/wiki/basics/signal-processing/practice-01/)
-- [冲激压缩后面积为何会变](/wiki/basics/signal-processing/practice-02/)
-- [冲激导数为什么会多一个负号](/wiki/basics/signal-processing/practice-07/)
-- [乘上时钟信号还算线性吗](/wiki/basics/signal-processing/practice-10/)
-- [两个冲激做卷积，位置与权重怎样合并](/wiki/basics/signal-processing/practice-12/)
-- [从三角脉冲的折点读出二阶导数](/wiki/basics/signal-processing/practice-18/)
-- [反折、压缩与平移怎样安排顺序](/wiki/basics/signal-processing/practice-19/)
-- [阶跃里带负号，开关往哪边开](/wiki/basics/signal-processing/practice-21/)
-- [变上限积分器能不能实时运行](/wiki/basics/signal-processing/practice-28/)
-- [折线怎样写成几段斜坡的和](/wiki/basics/signal-processing/practice-31/)
+一只振动传感器每秒记录 900 点。假设敲一下，连续三拍读到 1、0.5、0.25，后面归零。再隔一拍用同样的力敲一下，第二次的第一拍恰好落在第一次的第二拍。
 
-[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+\[
+y=[1,\;1.5,\;0.75,\;0.25]
+\]
+
+中间的 1.5 是两个响应的叠加。我们能这样算，依赖于两次敲击引起的响应形状相同、叠加时传感器没有饱和。下一讲把第三拍后的人为截断去掉，看看振动还会持续多久。
 
 ## 配套例题
 
-- [2014 · 一　两条反馈支路怎样合成一个系统](/wiki/basics/signal-processing/2014-01/)
-- [2014 · 三　从延时反馈拆出初值响应](/wiki/basics/signal-processing/2014-03/)
-- [2015 · 一　输入撞上极点，为什么多出一个 n](/wiki/basics/signal-processing/2015-01/)
-- [2016 · 四　二重零点与共振激励](/wiki/basics/signal-processing/2016-04/)
-- [2017 · 三　半波整流经过带限微分器](/wiki/basics/signal-processing/2017-03/)
-- [2018 · 五　输出抽头带来的一拍延时](/wiki/basics/signal-processing/2018-05/)
-- [2019 · 四　反馈积分器和被冲激抽取的指数](/wiki/basics/signal-processing/2019-04/)
-- [2019 · 五　从幅相图读出低通微分器](/wiki/basics/signal-processing/2019-05/)
-- [2020 · 一　五个变换短题中的边界条件](/wiki/basics/signal-processing/2020-01/)
-- [2020 · 二　衰减振荡经过半波限幅](/wiki/basics/signal-processing/2020-02/)
-- [2021 · 一　从斜坡卷积反推信号](/wiki/basics/signal-processing/2021-01/)
-- [2021 · 二　并联相减怎样滤掉周期信号的直流](/wiki/basics/signal-processing/2021-02/)
-- [2021 · 三　从一对移位阶跃识别积分窗口](/wiki/basics/signal-processing/2021-03/)
-- [2021 · 五　采样镜像怎样通过微分与希尔伯特级联](/wiki/basics/signal-processing/2021-05/)
-- [2022 · 四　RC 周期充放电与原式的连续性检查](/wiki/basics/signal-processing/2022-04/)
-- [2023 · 一　冲激导数、时间平移和延迟起点](/wiki/basics/signal-processing/2023-01/)
-- [2023 · 六　初值怎样参与差分方程反推](/wiki/basics/signal-processing/2023-06/)
-- [2018 · 一·1　因果性的时间判据](/wiki/basics/signal-processing/2018-01-01/)
-- [2018 · 一·2　单位脉冲与卷积](/wiki/basics/signal-processing/2018-01-02/)
-- [2018 · 一·3　相关与时间翻转](/wiki/basics/signal-processing/2018-01-03/)
-- [2018 · 一·9　希尔伯特变换的相移方向](/wiki/basics/signal-processing/2018-01-09/)
-- [2018 · 一·10　时移、串联与稳定性](/wiki/basics/signal-processing/2018-01-10/)
-- [2021 · 六·1　周期信号的谐波响应](/wiki/basics/signal-processing/2021-06-01/)
+- [冲激压缩后面积为何会变](/wiki/basics/signal-processing/practice-02/)　自编
+- [因果性的时间判据](/wiki/basics/signal-processing/2018-01-01/)　上海交大 2018 · 一·1
+- [两个冲激做卷积，位置与权重怎样合并](/wiki/basics/signal-processing/practice-12/)　自编
+- [相关与时间翻转](/wiki/basics/signal-processing/2018-01-03/)　上海交大 2018 · 一·3
+- [从斜坡卷积反推信号](/wiki/basics/signal-processing/2021-01/)　上海交大 2021 · 一
+- [初始静止要清空哪些数](/wiki/basics/signal-processing/practice-01/)　自编
+- [从延时反馈拆出初值响应](/wiki/basics/signal-processing/2014-03/)　上海交大 2014 · 三
+
+[按学校和知识点找题](../papers/) · [更多例题](../practice/)

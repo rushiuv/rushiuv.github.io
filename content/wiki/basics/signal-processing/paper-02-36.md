@@ -1,6 +1,6 @@
 {
   "title": "平面波磁场的叉乘方向",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 十2 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第十题第2小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -31,10 +31,8 @@
 \mathbf H=\frac{10}{\eta}(-2j,1,0)e^{-j2\pi z}\ \mathrm{A/m}
 \]
 
-电场与磁场的瞬时叉乘沿正 z，反过来叉乘会使符号整体翻转。
+电场与磁场的瞬时叉乘沿正 z，反过来叉乘会使符号整体翻转。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 十2 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-35/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-37/)

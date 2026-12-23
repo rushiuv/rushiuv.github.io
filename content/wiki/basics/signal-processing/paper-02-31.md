@@ -1,6 +1,6 @@
 {
   "title": "静电平衡下导体表面的电位条件",
-  "description": "北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 八1 · 条件重述",
+  "description": "北京航空航天大学 2021 年 · 第八题第1小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -27,10 +27,8 @@
 V_{\rm out}=V_{\rm in}=V_c,\qquad-\epsilon\,\partial_n V_{\rm out}=\sigma_f
 \]
 
-接地时 \(V_c=0\)。若已给电位，面电荷通常由解反推。
+接地时 \(V_c=0\)。若已给电位，面电荷通常由解反推。（题中答案未收录，本页独立推导。）
 
 ---
-
-北京航空航天大学 2021 · 通信类专业综合 · 题册第 18 页 · 原题 八1 · 条件重述。答案册未收此部分，按题意独立推导。
 
 [← 上一问](/wiki/basics/signal-processing/paper-02-30/)　[全卷目录](/wiki/basics/signal-processing/paper-02/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-02-32/)

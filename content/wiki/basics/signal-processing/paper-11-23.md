@@ -1,6 +1,6 @@
 {
   "title": "正交支路低通后剩下什么",
-  "description": "海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六2(a) · 条件重述",
+  "description": "海南大学 2021 年 · 第六题第2小题(a)",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -24,7 +24,5 @@
 若正频带从 0.5 升至 1 且无相位，镜像相减后，虚部从 −0.25 经原点升至 0.25。非零相位时应按复差作图。
 
 ---
-
-海南大学 2021 · 信号与系统 · 题册第 54 页 · 原题 六2(a) · 条件重述。本卷参考解见答案册 PDF 第 58–61 页。
 
 [← 上一问](/wiki/basics/signal-processing/paper-11-22/)　[全卷目录](/wiki/basics/signal-processing/paper-11/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-11-24/)
