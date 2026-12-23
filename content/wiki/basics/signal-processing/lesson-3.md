@@ -66,6 +66,30 @@ Y(\Omega)=\tfrac12 X(\Omega-\Omega_c)+\tfrac12 X(\Omega+\Omega_c)
 
 拿单个 105 Hz 的余弦验证。与 100 Hz 余弦相乘后，一项是 5 Hz，另一项是 205 Hz，两项振幅各为原来的一半。低通留下 5 Hz。把输入换成 95 Hz，低通后也会得到 5 Hz。若测量还要区分偏高还是偏低，就要保留正交分量，或者在搬移前先把两个频带分开。
 
+## 同频解调为什么会怕相位差
+
+输入是幅度为 2 的余弦，本地参考与它同频，却相差一个角度 φ。两路相乘会产生一项直流和一项二倍频。若低通只放过直流，读数就随相位差改变。
+
+\[
+I=\cos\varphi,\qquad Q=\sin\varphi
+\]
+
+规定输入为 2cos(ωt+φ)，两路参考分别为 cos(ωt) 和 −sin(ωt)。第一路在 90 度时完全读不到信号，第二路正好达到 1。把两路平方相加再开方，就恢复了归一化幅度 1。若要还原原来的振幅，还需乘 2。
+
+<figure class="signal-figure"><img src="/images/signal819/bridges/3.svg" alt="同频解调为什么会怕相位差，相位差（度）与同相支路 I" width="560" height="246"><figcaption>两路参考必须正交，增益也要一致。把 Q 路增益调成 0.9，合成结果便随相位在 0.9 与 1 之间变化。</figcaption></figure>
+
+## 自编练习
+
+- [先带限再采样能保住哪一段](/wiki/basics/signal-processing/practice-03/)
+- [延时与衰减从哪一刻开始](/wiki/basics/signal-processing/practice-04/)
+- [两个有周期的波形相加后还有周期吗](/wiki/basics/signal-processing/practice-09/)
+- [正弦时钟与输入相乘，时移误差多大](/wiki/basics/signal-processing/practice-13/)
+- [调制后上下边带怎样分配幅度](/wiki/basics/signal-processing/practice-15/)
+- [把时域导数移到频域后，零频发生什么](/wiki/basics/signal-processing/practice-20/)
+- [矩形谱的高度怎样决定中心样值](/wiki/basics/signal-processing/practice-25/)
+
+[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+
 ## 配套例题
 
 - [2014 · 四　平顶采样的孔径效应](/wiki/basics/signal-processing/2014-04/)

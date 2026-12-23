@@ -68,6 +68,27 @@ w_N[n]=\sum_{m\in\mathbb Z} y[n+mN]
 
 这次补零的目的又变了。把两段都补到至少 139 点，就能给尾部留下实际存放的位置。想检查这个边界，可以让两个输入都只在最后一拍取 1，观察输出那个孤立的 1 出现在 138、10 还是 38。
 
+## 幅度谱上为什么要除以样本数
+
+用八个样本测量一条幅度为 3 的余弦，记录里刚好包含一整圈。正频率那一项每拍贡献 1.5，八拍同向累积得到 12。另一半在负频率处也得到 12。若直接把 12 标成振幅，换个记录长度读数就会变化。
+
+\[
+A=\frac{2\lvert X[k]\rvert}{L}
+\]
+
+这条公式用于矩形窗、正变换不归一化、频率对齐并且正负频率分开的实余弦。补零后分母仍是有效样本数 L。对于常数 3，八拍的直流格为 24，除以 8 已经还原 3，不能再乘 2。
+
+<figure class="signal-figure"><img src="/images/signal819/bridges/4.svg" alt="幅度谱上为什么要除以样本数，频点 k与八点变换的模" width="560" height="246"><figcaption>加窗之后要计算窗权重总和。若两份谱重叠或信号偏离频点，还要考虑泄漏，单纯改分母无法消除全部误差。</figcaption></figure>
+
+## 自编练习
+
+- [从时域能量检查频谱归一化](/wiki/basics/signal-processing/practice-05/)
+- [周期信号的平均功率怎样分摊](/wiki/basics/signal-processing/practice-11/)
+- [两个离散频率的共同记录长度](/wiki/basics/signal-processing/practice-14/)
+- [从表格卷积追踪每一对下标](/wiki/basics/signal-processing/practice-24/)
+
+[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+
 ## 配套例题
 
 - [2014 · 七　四点卷积与实序列 FFT 打包](/wiki/basics/signal-processing/2014-07/)

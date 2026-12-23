@@ -75,6 +75,33 @@ y[n]=\tfrac12 y[n-1]+x[n]
 
 表中输入总和为 4，响应总和为 3，输出合计 12。若希望恒定输入通过后保持原值，就把三个权重都除以 3。此时刚启动的前两拍仍偏小，因为窗口里还缺历史样本。测直流增益时，应等窗口填满再读数。
 
+## 一段记录怎样测出系统延迟
+
+给系统发送三个样本 [1,2,−1]，接收端晚两拍出现 [1,2,−1]。若只盯着峰值，一次尖峰干扰就可能把测量带偏。更稳妥的做法是把整段已知波形沿接收记录滑动，每到一个位置就让对应样本相乘、求和。
+
+\[
+r[k]=\sum_n x[n]\,y[n+k]
+\]
+
+取 y=[0,0,1,2,−1]，超出记录的位置补零。对齐到第 2 拍时，三项乘积为 1、4、1，总和 6。早一拍时得到 0+2−2，晚一拍得到 2−2+0。按这里的定义，正的峰值位置表示接收端更晚。交换两个输入，峰的位置就会变号。
+
+<figure class="signal-figure"><img src="/images/signal819/bridges/1.svg" alt="一段记录怎样测出系统延迟，位移 k（拍）与相关和" width="560" height="246"><figcaption>若发送的是无限重复的正弦，每隔一个周期都能对齐，相关峰无法唯一确定是哪一圈。测时延要选带有明显起止特征的记录。</figcaption></figure>
+
+## 自编练习
+
+- [初始静止要清空哪些数](/wiki/basics/signal-processing/practice-01/)
+- [冲激压缩后面积为何会变](/wiki/basics/signal-processing/practice-02/)
+- [冲激导数为什么会多一个负号](/wiki/basics/signal-processing/practice-07/)
+- [乘上时钟信号还算线性吗](/wiki/basics/signal-processing/practice-10/)
+- [两个冲激做卷积，位置与权重怎样合并](/wiki/basics/signal-processing/practice-12/)
+- [从三角脉冲的折点读出二阶导数](/wiki/basics/signal-processing/practice-18/)
+- [反折、压缩与平移怎样安排顺序](/wiki/basics/signal-processing/practice-19/)
+- [阶跃里带负号，开关往哪边开](/wiki/basics/signal-processing/practice-21/)
+- [变上限积分器能不能实时运行](/wiki/basics/signal-processing/practice-28/)
+- [折线怎样写成几段斜坡的和](/wiki/basics/signal-processing/practice-31/)
+
+[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+
 ## 配套例题
 
 - [2014 · 一　两条反馈支路怎样合成一个系统](/wiki/basics/signal-processing/2014-01/)

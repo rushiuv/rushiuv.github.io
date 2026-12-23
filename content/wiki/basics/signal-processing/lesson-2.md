@@ -80,6 +80,28 @@ H(z)=\frac{z}{z-p},\qquad |z|>|p|
 
 连续系统的自然响应按指数演变。每隔 T 秒取样，保留系数为 \(e^{sT}\)，因此左半平面的衰减模态会落进单位圆。做过零极点约分时，传递函数只描述端口可见的行为，内部储能是否衰减还要回到状态方程检查。
 
+## 单边变换怎样把初值带进来
+
+先给一阶电路充电，然后断开电源。把输出电压记为 y，它在零时刻的左极限为 3。若只写传递函数乘输入，输入为零就会得出零输出。要找回那份电压，应从包含初值的微分方程开始。
+
+\[
+\mathcal L_+\{y'\}=sY(s)-y(0^-)
+\]
+
+若 y′+2y=0，代入得 (s+2)Y=3。正时间的解为 3e⁻²ᵗ。每经过 0.5 秒只剩上一时刻的约 36.8%。这条曲线描述原先的储能如何消退，极点决定衰减速度，初始电压决定曲线高度。
+
+<figure class="signal-figure"><img src="/images/signal819/bridges/2.svg" alt="单边变换怎样把初值带进来，时间（秒）与剩余电压" width="560" height="246"><figcaption>若零时刻另外打入一枚冲激，左右极限可能不相等。把方程在零点两侧积分，先算出跳变量，再核对所用初值是哪一侧。</figcaption></figure>
+
+## 自编练习
+
+- [从系统函数写出微分方程](/wiki/basics/signal-processing/practice-16/)
+- [同一个极点怎样给出两种时间方向](/wiki/basics/signal-processing/practice-17/)
+- [衰减振荡的极点在复平面哪里](/wiki/basics/signal-processing/practice-29/)
+- [从阶跃响应反推传递函数](/wiki/basics/signal-processing/practice-30/)
+- [求导时何时必须补一个冲激](/wiki/basics/signal-processing/practice-32/)
+
+[按主题浏览所有自编练习](../practice/) · [843 大纲与阅读路线](../reading/)
+
 ## 配套例题
 
 - [2014 · 一　两条反馈支路怎样合成一个系统](/wiki/basics/signal-processing/2014-01/)
