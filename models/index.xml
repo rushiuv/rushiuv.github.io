@@ -7092,7 +7092,7 @@
 &lt;li>&lt;strong>环境&lt;/strong>：固定电缆−20～70°C；反复弯折−10～70°C；IP64按安装条件&lt;/li>
 &lt;/ul>
 &lt;h2 id="接入与验证">接入与验证&lt;/h2>
-&lt;p>选型时分开机械转速上限、模拟频率响应和外部细分器限值。18000周期在600rpm下对应180kHz，这是频率换算；不能据截止频率直接给精度放行。联轴器传递误差也应纳入系统。参见&lt;a href="https://sensor.fans/topics/guides/reference-recovery/">参考标记与绝对位置&lt;/a>和&lt;a href="https://sensor.fans/topics/guides/rate-budget/">速率预算&lt;/a>。&lt;/p></description></item><item><title>RT系列</title><link>https://sensor.fans/models/gw-rt/</link><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/gw-rt/</guid><description>&lt;p>弓望RT系列面向机器人关节，目录同时包含双编码器与电池多圈单编码器。应先按机构与断电需求确定结构，再落实完整成员。&lt;/p>
+&lt;p>选型时分开机械转速上限、模拟频率响应和外部细分器限值。18000周期在600rpm下对应180kHz，这是频率换算；不能据截止频率直接给精度放行。联轴器传递误差也应纳入系统。参见&lt;a href="https://sensor.fans/wiki/basics/guides/reference-recovery/">参考标记与绝对位置&lt;/a>和&lt;a href="https://sensor.fans/wiki/basics/guides/rate-budget/">速率预算&lt;/a>。&lt;/p></description></item><item><title>RT系列</title><link>https://sensor.fans/models/gw-rt/</link><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate><guid>https://sensor.fans/models/gw-rt/</guid><description>&lt;p>弓望RT系列面向机器人关节，目录同时包含双编码器与电池多圈单编码器。应先按机构与断电需求确定结构，再落实完整成员。&lt;/p>
 &lt;h2 id="型号与核心异同">型号与核心异同&lt;/h2>
 &lt;table>
  &lt;thead>
