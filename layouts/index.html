@@ -1,75 +1,46 @@
-{{ define "hero" }}
-{{ $posts := where site.RegularPages "Section" "posts" }}
-<section class="home-hero">
-  <div class="wrap home-hero-grid">
-    <div class="home-intro">
-      <p class="home-eyebrow">{{ partial "home-mark.html" "disk" }}如是有为 · 编码器研发与应用</p>
-      <h1>从选型开始，<br>把位置反馈<span>看清楚</span>。</h1>
-      <p class="home-lead">编码器原理、芯片型号与工程应用。<br>把基础概念、官方手册和技术文章连起来。</p>
-      <form class="portal-search" id="portal-search-form" role="search">
-        <label class="sr-only" for="portal-search-input">搜索型号、公司或技术文章</label>
-        <span class="search-icon" aria-hidden="true"></span><input id="portal-search-input" type="search" placeholder="型号、品牌，或一个技术问题" autocomplete="off"><button type="submit">搜索 <span aria-hidden="true">↗</span></button>
-      </form>
-      <div class="portal-hot"><span>试着搜</span>{{ range slice "KTM5300" "AS5047P" "多圈" "校准" }}<button type="button" data-query="{{ . }}">{{ . }}</button>{{ end }}</div>
-      <div class="home-stats"><span><strong>{{ len (where (where site.Pages "Params.wiki" true) "Params.wiki_type" "model") }}</strong> 型号</span><i></i><span><strong>{{ len (where (where site.Pages "Params.wiki" true) "Params.wiki_type" "company") }}</strong> 公司与机构</span><i></i><span><strong>{{ len $posts }}</strong> 篇文章</span></div>
-    </div>
-    <div class="home-art-shell"><a class="home-hero-art" href="{{ "wiki/basics/" | relURL }}" aria-label="从编码器基础知识开始阅读"><span class="art-register" aria-hidden="true"></span><span class="art-caption" aria-hidden="true"><span>POSITION FEEDBACK</span><span>器件 · 磁路 · 信号链</span></span><img src="{{ "images/editorial/chromeos-home-20261018.webp" | relURL }}" alt="轻漫画工程场景：工程师比较电机、芯片与笔记，非安装示意图" width="1536" height="1024" loading="eager" fetchpriority="high"><span class="home-art-foot"><span>从器件到系统</span>{{ partial "home-mark.html" "signal" }}<span aria-hidden="true">↗</span></span></a></div>
-  </div>
-  <div class="wrap"><div class="home-models"><span class="home-models-label">常用型号</span><div>{{ range $name := slice "KTM5300" "MT6835" "AS5047P" "KTM5900" "iC-MU" }}{{ range site.Taxonomies.models.ByCount }}{{ if eq .Page.LinkTitle $name }}<a href="{{ .Page.RelPermalink }}"><strong>{{ $name }}</strong><span>{{ .Count }} 篇</span><b aria-hidden="true">↗</b></a>{{ end }}{{ end }}{{ end }}</div><a class="home-models-all" href="{{ "wiki/" | relURL }}">全部型号 →</a></div></div>
-</section>
-{{ end }}
-
 {{ define "main" }}
-{{ with site.GetPage "/posts/2026-10-18-kth7111-1us-vs-510us.md" }}
-<section class="home-latest" aria-label="最新文章：KTH7111动态响应">
-  <a class="home-latest-link" href="{{ .RelPermalink }}">
-    <div class="latest-copy"><p class="latest-label"><span></span>精选工程笔记 <i>2026.10.18 / 编码器动态响应</i></p><h2><span>KTH7111 每 <em>1 μs</em> 更新，</span><span>为什么滤波时间常数却有 <em>510 μs</em>？</span></h2><p class="latest-description">数据更新周期不等于动态延迟：从跟踪滤波到伺服相位响应，拆解两个时间参数真正的意义。</p><span class="latest-more">阅读全文 <b aria-hidden="true">↗</b></span></div>
-    <div class="latest-visual" aria-hidden="true"><span class="timing-orbit"></span><span class="timing-value">1 <small>μs</small></span><span class="timing-separator">≠</span><span class="timing-value">510 <small>μs</small></span><span class="timing-caption">更新周期 / 滤波时间常数</span></div>
-  </a>
+<section class="sf-cover" aria-label="站内搜索">
+  <div class="sf-intro">
+    <div class="sf-print" aria-hidden="true"><svg width="49" height="16" viewBox="0 0 49 16"><path d="M0 13h7V3h10v10h10V3h10v10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg> SENSOR.FANS</div>
+    <h1>编码器与<span>位置反馈</span></h1>
+    <p>从传感器原理、芯片选型到电机控制</p>
+    <form id="portal-search-form" role="search">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+      <input aria-label="搜索型号、厂商或技术问题" id="portal-search-input" type="search" placeholder="搜型号、厂商或技术问题" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <div class="sf-quick">{{ range slice "AS5047P" "多圈编码器" "FOC" "信号处理" }}<button type="button" data-query="{{ . }}">{{ . }}</button>{{ end }}</div>
+  </div>
+  <div class="sf-art" aria-hidden="true">
+    <img src="/images/editorial/chromeos-home-20261018.webp" alt="" fetchpriority="high">
+    <img src="/images/editorial/chromeos-magnetic-20261024.webp" alt="">
+    <img src="/images/editorial/chromeos-signal-desk-20261025.webp" alt="">
+  </div>
 </section>
-{{ end }}
 <section class="portal-results" id="portal-results" hidden aria-live="polite">
   <div class="portal-section-head"><div><p class="portal-overline">站内检索</p><h2 id="portal-results-title">搜索结果</h2></div><button class="text-button" id="portal-search-clear" type="button">收起结果 ×</button></div>
-  <div class="search-kinds" role="group" aria-label="搜索范围"><button type="button" class="active" data-search-kind="">全部</button><button type="button" data-search-kind="model">型号资料</button><button type="button" data-search-kind="company">公司与品牌</button><button type="button" data-search-kind="post">文章</button><button type="button" data-search-kind="basic">基础知识</button><button type="button" data-search-kind="application">应用场景</button><button type="button" data-search-kind="guide">专题方法</button></div>
+  <div class="search-kinds" role="group" aria-label="搜索范围"><button type="button" class="active" data-search-kind="">全部</button><button type="button" data-search-kind="model">型号资料</button><button type="button" data-search-kind="company">公司与品牌</button><button type="button" data-search-kind="post">文章</button><button type="button" data-search-kind="basic">基础知识</button><button type="button" data-search-kind="application">应用场景</button><button type="button" data-search-kind="guide">教程与工具</button></div>
   <p class="search-count" id="portal-search-count"></p><div id="portal-search-list" class="search-list"></div><button class="search-more" id="portal-search-more" type="button" hidden>显示更多结果 ↓</button>
 </section>
-
-
-<nav class="home-paths" aria-label="资料阅读入口">
-  <a href="{{ "wiki/basics/" | relURL }}"><span class="home-path-num">01 / 从概念开始</span>{{ partial "path-icon.html" "basics" }}<h2>基础知识 <b>↗</b></h2><p>{{ len (site.GetPage "/wiki/basics").RegularPages }} 个词条，读懂原理、参数与接口。</p></a>
-  <a href="{{ "wiki/" | relURL }}"><span class="home-path-num">02 / 从器件开始</span>{{ partial "path-icon.html" "model" }}<h2>型号与官方资料 <b>↗</b></h2><p>找具体芯片、核心性能和数据手册。</p></a>
-  <a href="{{ "wiki/basics/guides/" | relURL }}"><span class="home-path-num">03 / 从问题开始</span>{{ partial "path-icon.html" "topic" }}<h2>工程实践 <b>↗</b></h2><p>沿着磁路、校准与伺服反馈继续深入。</p></a>
+<nav id="directory" class="sf-map" aria-label="网站目录">
+{{ $links := slice
+  (slice "基础知识" "wiki/basics/" "编码器原理与系列教程" "M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21")
+  (slice "型号资料" "wiki/" "查参数和原厂手册" "M5 5H19V19H5ZM9 9H15V15H9ZM9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22")
+  (slice "应用场景" "applications/" "看不同设备如何选型" "M3 21H21M6 21V17H14V21M8 17L5 9M12 17L9 9M9 6L16 4L17 7L10 9M17 7L20 10M17 13L20 10L22 14M9 7A3 3 0 1 1 3 7A3 3 0 1 1 9 7")
+  (slice "工程工具" "tools/" "在线计算与仿真" "M3 4H21V18H3ZM8 22H16M12 18V22M5 12H8L10 8L13 15L16 10H19")
+  (slice "公司品牌" "companies/" "按厂商找产品" "M2 21H22M4 21V5L14 2V21M14 9H20V21M8 8H10M8 12H10M8 16H10")
+  (slice "博客" "archives/" "工程笔记与行业观察" "M5 3H16L20 7V21H5ZM15 3V8H20M9 12H16M9 16H14") }}
+{{ range $links }}
+  <a href="{{ index . 1 | relURL }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ index . 3 }}"/></svg><strong>{{ index . 0 }}</strong><small>{{ index . 2 }}</small><span aria-hidden="true">↗</span></a>
+{{ end }}
 </nav>
-<aside class="guide-banner"><span class="home-guide-seal">{{ partial "home-mark.html" "calibration" }}</span><div><h2>从看懂参数，到做出一次验证</h2><p>工程实践提供计算、测点、失败分支与可下载记录表。</p></div><a class="btn" href="{{ "wiki/basics/guides/" | relURL }}#methods">按问题开始 →</a></aside>
-
-<section class="home-section home-applications" aria-labelledby="home-applications-title">
-  <header class="home-section-head"><div><p class="home-overline">APPLICATIONS / 从场景出发</p><h2 id="home-applications-title">芯片放进系统，先要回答什么？</h2></div><a href="{{ "applications/" | relURL }}">全部应用 <span>↗</span></a></header>
-  <div class="home-app-grid">{{ range site.Data.applications }}{{ $group := . }}{{ $pages := where (where site.RegularPages "Params.application_entry" true) "Params.application_group" .title }}<a class="home-app-card" href="{{ "applications/" | relURL }}#{{ .id }}"><img src="{{ .image | relURL }}" alt="{{ .title }}应用场景插画，非器件结构图" width="1536" height="1024" loading="lazy"><div><span class="app-category-label">{{ .code }} / {{ len $pages }} 个场景</span><h3>{{ .title }} <b aria-hidden="true">↗</b></h3><p>{{ .short }}</p></div></a>{{ end }}</div>
-</section>
-
-<section class="home-section" id="topics">
-  <header class="home-section-head"><div><p class="home-overline">EXPLORE / 技术方向</p><h2>你正在研究什么？</h2></div><a href="{{ "wiki/basics/guides/" | relURL }}">工程实践 <span>↗</span></a></header>
-  {{ partial "foc-entry.html" . }}
-  <div class="home-topics">{{ range site.Data.portal.topics }}{{ $item := . }}{{ range site.Taxonomies.tags.ByCount }}{{ if eq .Page.LinkTitle $item.tag }}<a class="home-topic" href="{{ .Page.RelPermalink }}">{{ $topicArt := index (dict "磁编码器" "magnetic" "电感编码器" "inductive" "光电编码器" "optical" "编码器接口" "interface" "非线性校准" "calibration" "机器人关节" "robot") $item.tag }}<span class="home-topic-visual"><img src="{{ printf "images/editorial/topic-%s-20261025.webp" $topicArt | relURL }}" width="1254" height="1254" loading="lazy" decoding="async" alt="{{ $item.title }}主题插画"><span class="home-topic-number">{{ $item.number }}</span></span><div><h3>{{ $item.title }} <b>↗</b></h3><p>{{ $item.desc }}</p><span class="home-topic-meta">{{ .Count }} 篇文章 <i>·</i> {{ $item.short }}</span></div></a>{{ end }}{{ end }}{{ end }}</div>
-</section>
-
-<section class="home-section home-reading">
-  <header class="home-section-head"><div><p class="home-overline">READ / 精选阅读</p><h2>把一个问题，真正读明白。</h2></div><span class="home-section-note">选自已有文章</span></header>
-  <div class="home-reading-grid">{{ with site.GetPage "/posts/2026-10-18-kth7111-1us-vs-510us.md" }}<a class="home-reading-item home-reading-new" href="{{ .RelPermalink }}"><span class="home-reading-label">KTH7111 · 动态响应</span><img class="home-reading-art" src="{{ "images/editorial/chromeos-signal-desk-20261025.webp" | relURL }}" width="1536" height="1024" loading="lazy" decoding="async" alt="示波器、编码器与电机的工程场景插画"><h3>1 μs 更新，为什么滤波时间常数却有 510 μs？</h3><p>数据更新不等于测量延迟：从一阶低通、跟踪滤波到加减速与伺服相位。</p><span class="home-reading-end">阅读全文 <b aria-hidden="true">↗</b></span></a>{{ end }}{{ range $i,$item := site.Data.portal.reading }}{{ with site.GetPage (printf "/posts/%s" .file) }}<a class="home-reading-item{{ if eq $i 0 }} home-reading-feature{{ end }}" href="{{ .RelPermalink }}"><span class="home-reading-label">{{ $item.label }}</span>{{ $art := index (slice "chromeos-basics-20261018.webp" "chromeos-magnetic-desk-20261025.webp" "chromeos-magnetic-20261024.webp") $i }}<img class="home-reading-art" src="{{ printf "images/editorial/%s" $art | relURL }}" width="1536" height="1024" loading="lazy" decoding="async" alt="{{ $item.label }}的工程场景插画"><h3>{{ $item.heading }}</h3><p>{{ .Description | plainify | truncate 95 }}</p><span class="home-reading-end">阅读全文 <b aria-hidden="true">↗</b></span></a>{{ end }}{{ end }}</div>
-</section>
-
-<section class="home-section home-library">
-  <div class="home-library-intro"><p class="home-overline">REFERENCE / 型号资料</p><h2>落到器件，<br>找到可靠的资料。</h2><p>核心参数、安装接入与校准条件，连接官方手册和相关文章。</p><a href="{{ "wiki/" | relURL }}">浏览资料库 <span>→</span></a><figure class="home-library-art"><img src="{{ "images/editorial/chromeos-reference-desk-20261025.webp" | relURL }}" width="1536" height="1024" loading="lazy" decoding="async" alt="码盘、传感器、量具与工程笔记的静物插画"><figcaption>器件 · 磁路 · 测量</figcaption></figure></div>
-  <div class="home-library-list">{{ range $name := slice "KTM5300" "MT6835" "AS5047P" "MLX90382" "TLE5012B" "KTH78" }}{{ range site.Taxonomies.models.ByCount }}{{ if eq .Page.LinkTitle $name }}<a href="{{ .Page.RelPermalink }}"><span class="home-library-symbol" aria-hidden="true">{{ partial "home-mark.html" "chip" }}</span><div><strong>{{ $name }}</strong><span>{{ .Page.Params.wiki_category | default "角度测量" }}</span></div><p>{{ .Page.Description | plainify | truncate 65 }}</p><b aria-hidden="true">↗</b></a>{{ end }}{{ end }}{{ end }}</div>
-</section>
-
-<section class="home-section home-journal">
-  <header class="home-section-head"><div><p class="home-overline">JOURNAL / 持续记录</p><h2>最近的文章</h2></div><a href="{{ "archives/" | relURL }}">浏览博客 <span>↗</span></a></header>
-  {{ $updates := (where site.RegularPages "Section" "posts").ByLastmod.Reverse }}
-  <div class="home-journal-list">{{ range first 5 $updates }}<article><time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006.01.02" }}</time><div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description | plainify | truncate 100 }}</p></div><a class="home-journal-arrow" href="{{ .RelPermalink }}" aria-label="阅读{{ .Title }}">↗</a></article>{{ end }}</div>
-</section>
-
-<section class="home-about"><div><p class="home-overline">ABOUT / 如是有为</p><h2>沿着位置反馈，理解器件与系统。</h2></div><p>一个芯片工程师的持续记录。写编码器、磁传感器、伺服与机器人关节，也讨论这一行里的人和事。<a href="{{ "companies/" | relURL }}">浏览公司与品牌 →</a></p></section>
+<div class="sf-tail">
+  <div class="sf-apps">{{ range site.Data.applications }}<a class="home-app-card" href="/applications/#{{ .id }}">{{ .title }}</a>{{ end }}</div>
+  <a href="/wiki/basics/guides/#methods">工程算例 →</a>
+</div>
+{{ with site.GetPage "/posts/2026-10-18-kth7111-1us-vs-510us.md" }}
+<aside class="sf-feature"><a href="{{ .RelPermalink }}"><b>精选笔记</b><span>KTH7111 每 1 μs 更新，为什么滤波时间常数却有 510 μs？</span><i aria-hidden="true">→</i></a></aside>
+{{ end }}
 
 {{ $index := slice }}
 {{ range where site.Pages "Params.wiki" true }}{{ $aliases := delimit (.Params.related_companies | default slice) " " }}{{ $members := delimit (.Params.search_aliases | default slice) " " }}{{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" (.Description | plainify) "kind" .Params.wiki_type "keywords" (printf "%s %s %s %s" (.Params.wiki_category | default "") $aliases $members (.Params.catalog_form | default ""))) }}{{ end }}
@@ -82,6 +53,11 @@
 {{ end }}
 {{ range where site.Pages "Params.foc" true }}
   {{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" "FOC 教程 磁场定向控制") }}
+{{ end }}
+{{ range slice "signal-processing" "verilog-mcu" }}
+  {{ with site.GetPage (printf "/wiki/basics/%s" .) }}
+    {{ $index = $index | append (dict "title" .Title "url" .RelPermalink "description" .Description "kind" "guide" "keywords" "基础知识 教程") }}
+  {{ end }}
 {{ end }}
 <script type="application/json" id="portal-search-data">{{ $index | jsonify | safeJS }}</script>
 <script src="{{ "js/portal.js" | relURL }}?v={{ readFile "static/js/portal.js" | crypto.SHA256 | truncate 12 "" }}" defer></script>

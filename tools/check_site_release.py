@@ -97,16 +97,6 @@ def faq_section(content):
     return BeautifulSoup("".join(parts), "html.parser")
 
 
-def is_latest_link(anchor):
-    if anchor.find_parent(class_="home-reading") is not None:
-        return False
-    if "最新文章" in anchor.get_text(" ", strip=True) + anchor.get("aria-label", ""):
-        return True
-    section = anchor.find_parent(["section", "aside"])
-    return bool(section and "最新文章" in (
-        section.get("aria-label", "") + section.get_text(" ", strip=True)))
-
-
 class Checks:
     def __init__(self, root):
         self.root = root
@@ -391,12 +381,10 @@ def check_release(root, forbidden_titles, forbidden_slugs, minimum_svg, baseline
 
         kth_links = [a for a in home.find_all("a", href=True)
                      if site_path(a["href"]) == KTH_PATH]
-        checks.record("kth_latest_banner", any(is_latest_link(a) for a in kth_links),
-                      "KTH must be linked from a latest-article banner, not just the search JSON")
-        reading = home.select_one(".home-reading, .home-reading-grid")
-        featured = bool(reading and any(site_path(a["href"]) == KTH_PATH
-                                       for a in reading.find_all("a", href=True)))
-        checks.record("kth_featured_reading", featured, "KTH must remain in the curated reading section")
+        checks.record("single_featured_note", len(kth_links)==1 and bool(kth_links[0].find_parent(class_="sf-feature")), "one KTH7111 reading link")
+        shortcuts = [(a.strong.get_text(strip=True), site_path(a["href"])) for a in home.select(".sf-map a[href]") if a.strong]
+        checks.record("home_directory", shortcuts == required_nav[1:], repr(shortcuts))
+
 
     if model is not None:
         content = model.select_one(".wiki-content, article .content")

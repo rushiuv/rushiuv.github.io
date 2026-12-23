@@ -13,12 +13,10 @@
 <link rel="stylesheet" href="{{ "css/wiki.css" | relURL }}?v={{ now.Unix }}">
 {{ if or (eq .Section "wiki") (eq .Section "applications") .Params.engineering_entry .Params.foc .IsHome }}<link rel="stylesheet" href="{{ "css/basics.css" | relURL }}?v=20261016-open-toc">{{ end }}
 <link rel="stylesheet" href="{{ "css/portal.css" | relURL }}?v=20261016-home-cartoon">
-{{ if .IsHome }}<link rel="stylesheet" href="{{ "css/home.css" | relURL }}?v=20261016-refine-2">{{ end }}
 {{ $refinedVersion := substr (crypto.SHA256 (readFile "static/css/refined.css")) 0 12 }}
 <link rel="stylesheet" href="{{ "css/refined.css" | relURL }}?v={{ $refinedVersion }}">
 {{ if or .Params.foc .Params.engineering_entry (eq .Layout "engineering-index") .IsHome (eq .Layout "portal-topics") .Params.basic_entry .Params.application_entry .Params.model_card (eq .Layout "wiki-index") }}{{ $gv := substr (crypto.SHA256 (readFile "static/css/engineering.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/engineering.css" | relURL }}?v={{ $gv }}">{{ end }}
 {{ if eq .Params.wiki_type "company" }}{{ $cv := substr (crypto.SHA256 (readFile "static/css/company-editorial.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/company-editorial.css" | relURL }}?v={{ $cv }}">{{ end }}
-{{ if .IsHome }}{{ $hv := substr (crypto.SHA256 (readFile "static/css/home-editorial.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/home-editorial.css" | relURL }}?v={{ $hv }}">{{ end }}
 {{ if or .IsHome $isHub }}{{ $cv := substr (crypto.SHA256 (readFile "static/css/circuit-paper.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/circuit-paper.css" | relURL }}?v={{ $cv }}">{{ end }}
 {{ if $isHub }}{{ range slice "hub-directories" "hub-overviews" }}{{ $path := printf "static/css/%s.css" . }}{{ if fileExists $path }}{{ $dv := substr (crypto.SHA256 (readFile $path)) 0 12 }}<link rel="stylesheet" href="{{ printf "css/%s.css" . | relURL }}?v={{ $dv }}">{{ end }}{{ end }}{{ end }}
 {{ if or .Params.basic_entry .Params.application_entry (eq .Layout "basics-index") (eq .Layout "applications-index") }}{{ $lv := substr (crypto.SHA256 (readFile "static/css/knowledge-learning.css")) 0 12 }}<link rel="stylesheet" href="{{ "css/knowledge-learning.css" | relURL }}?v={{ $lv }}">{{ end }}
@@ -28,12 +26,14 @@
 {{ if eq .Section "tools" }}<link rel="stylesheet" href="/css/lab.css?v={{ substr (crypto.SHA256 (readFile "static/css/lab.css")) 0 12 }}">{{ end }}
 {{ if .Params.question_bank }}<link rel="stylesheet" href="{{ "css/signal-bank.css" | relURL }}?v={{ substr (crypto.SHA256 (readFile "static/css/signal-bank.css")) 0 12 }}">{{ end }}
 {{ if .Params.rv4 }}<link rel="stylesheet" href="{{ "css/rv4.css" | relURL }}?v={{ substr (crypto.SHA256 (readFile "static/css/rv4.css")) 0 12 }}">{{ end }}
+{{ if .IsHome }}<link rel="stylesheet" href="/css/front.css?v={{ substr (crypto.SHA256 (readFile "static/css/front.css")) 0 12 }}">{{ end }}
 </head>
 <body{{ if .IsHome }} class="is-home"{{ else if $isHub }} class="is-hub"{{ end }}>
 <a class="skip-link" href="#main-content">跳到正文</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{{ "/" | relURL }}">{{ partial "logo.html" . }}<span class="brand-text"><span class="brand-title">{{ site.Title }}</span><span class="brand-sub">{{ site.Params.subtitle }}</span></span></a>
+    {{ if .IsHome }}<a class="sf-jump" href="#directory">网站目录 ↓</a>{{ end }}
     <nav aria-label="主导航">
       <a href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>首页</a>
       <a href="{{ "/wiki/basics/" | relURL }}"{{ if or .Params.basic_entry .Params.question_bank .Params.rv4 .Params.foc .Params.engineering_entry (eq .Layout "portal-topics") (eq .Layout "basics-index") }} aria-current="page"{{ end }}>基础知识</a>
