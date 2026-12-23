@@ -1,8 +1,7 @@
 ---
-title: "编码器基础知识"
-description: "从位置反馈到磁敏机理、安装、精度、开关与接口，逐项解释芯片参数和工程边界。"
+title: "基础知识"
+description: "学习有感 FOC、信号处理和 Verilog 与 SystemVerilog，查阅编码器原理、器件、安装、精度和接口。"
 layout: "basics-index"
 date: 2026-10-16
-lastmod: 2026-10-18
+lastmod: 2026-12-23
 ---
-从一个不明白的概念开始，读懂它怎样影响选型、安装与位置反馈。

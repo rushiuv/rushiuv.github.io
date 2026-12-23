@@ -4,6 +4,7 @@ weight: 5
 description: "用慢慢转动的磁场检查相序、转向和跟随情况。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/open-loop/"]
 stage: "从电机到旋转磁场"
 lastmod: '2026-12-14'
 ---

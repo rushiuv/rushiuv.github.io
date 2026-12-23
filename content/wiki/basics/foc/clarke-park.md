@@ -4,6 +4,7 @@ weight: 3
 description: "把三根相线里的电流投影到随转子旋转的两条轴上，分清励磁和出力。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/clarke-park/"]
 stage: "从电机到旋转磁场"
 lastmod: '2026-12-14'
 ---

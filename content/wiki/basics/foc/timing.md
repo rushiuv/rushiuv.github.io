@@ -4,6 +4,7 @@ weight: 9
 description: "算一算读角、采电流和 PWM 生效之间相差几十微秒会带来多大误差。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/timing/"]
 stage: "从电流到位置"
 lastmod: '2026-12-14'
 ---

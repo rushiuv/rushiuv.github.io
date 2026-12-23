@@ -4,6 +4,7 @@ weight: 4
 description: "从期望电压算出三路 PWM 占空比，看看母线电压如何限制输出。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/svpwm/"]
 stage: "从电机到旋转磁场"
 lastmod: '2026-12-14'
 ---

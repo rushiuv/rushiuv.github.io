@@ -3,6 +3,7 @@ title: "有感 FOC 教程"
 description: "从磁编码器到电机三环。跟着一台七对极电机，学会读角度、控制电流，再让转速和位置跟上指令。"
 layout: "foc-index"
 foc: true
+aliases: ["/topics/foc/"]
 lastmod: '2026-12-14'
 ---
 

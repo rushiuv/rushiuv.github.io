@@ -4,6 +4,7 @@ weight: 12
 description: "从抖动、反转和电流异常出发，挑出下一次要量的信号。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/diagnosis/"]
 stage: "从读角到实测"
 lastmod: '2026-12-14'
 ---

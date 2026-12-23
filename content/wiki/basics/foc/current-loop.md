@@ -4,6 +4,7 @@ weight: 6
 description: "从分流电阻上的毫伏信号出发，选采样窗口，调 d、q 两个电流 PI。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/current-loop/"]
 stage: "从电流到位置"
 lastmod: '2026-12-14'
 ---

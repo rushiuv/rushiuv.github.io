@@ -4,6 +4,7 @@ weight: 2
 description: "把手转的四分之一圈换成编码器读数，再算出七对极电机的换相角。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/electrical-angle/"]
 stage: "从电机到旋转磁场"
 lastmod: '2026-12-14'
 ---

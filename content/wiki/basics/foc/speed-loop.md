@@ -4,6 +4,7 @@ weight: 7
 description: "处理跨零和低速跳码，用速度误差决定下一步需要多少电流。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/speed-loop/"]
 stage: "从电流到位置"
 lastmod: '2026-12-14'
 ---

@@ -10,4 +10,4 @@ instrument: "magnet"
 
 [圆柱磁体模型参考 · Caciagli 等，2018](https://webspace.science.uu.nl/~kuipe103/Publications/JournalOfMagnetism2018.pdf)
 
-[磁铁安装与读角 →](/topics/foc/kth7812/)
+[磁铁安装与读角 →](/wiki/basics/foc/kth7812/)

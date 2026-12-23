@@ -4,6 +4,7 @@ weight: 11
 description: "安排中断、采样与输出更新，让每次计算用上同一时刻的反馈。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/firmware/"]
 stage: "从读角到实测"
 lastmod: '2026-12-14'
 ---

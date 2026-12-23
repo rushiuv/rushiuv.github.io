@@ -4,6 +4,7 @@ weight: 13
 description: "用五道题检查角度、延时、采样和测速换算。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/exercises/"]
 stage: "从读角到实测"
 lastmod: '2026-12-14'
 ---

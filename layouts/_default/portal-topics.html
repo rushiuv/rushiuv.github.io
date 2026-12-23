@@ -3,17 +3,9 @@
 <header class="topic-hub-hero">
   <div>
     <h1 class="page-title">{{ .Title }}</h1>
-    {{ with site.GetPage "/topics/foc" }}
-    <p class="portal-overline">系列教程 / 共 {{ len .RegularPages }} 章</p>
-    <h2><a href="{{ .RelPermalink }}">有感 FOC 教程</a></h2>
-    <p class="content">从磁编码器读角开始，跟着一台七对极电机学换相，调好电流环、速度环和位置环。</p>
-    <div class="topics-course-actions">
-      <a class="btn" href="{{ .RelPermalink }}">进入 FOC 教程 →</a>
-      <a class="btn ghost" href="/topics/foc/kth7812/">KTH7812 台架实操 ↗</a>
-    </div>
-    {{ end }}
+    <p class="content">{{ .Description }}</p>
   </div>
-  <figure><a href="/topics/foc/"><img src="/images/editorial/chromeos-industrial-20261018.webp" alt="打开有感 FOC 教程目录" width="1536" height="1024" fetchpriority="high"></a></figure>
+  <figure><img src="/images/editorial/chromeos-industrial-20261018.webp" alt="工业控制与位置反馈" width="1536" height="1024" fetchpriority="high"></figure>
 </header>
 <div class="topics-browse">
   <h2>按工程问题查找</h2>

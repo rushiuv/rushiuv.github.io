@@ -4,6 +4,7 @@ weight: 10
 description: "逐一核对 KTH7812、KTH7824、KTM5200 和 KTH7111 的接口与校准细节。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/encoders/"]
 stage: "从读角到实测"
 lastmod: '2026-12-14'
 ---

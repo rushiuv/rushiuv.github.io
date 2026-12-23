@@ -4,6 +4,7 @@ weight: 8
 description: "让转盘靠近目标时主动减速，分清位置、速度、电流三层各管什么。"
 layout: "foc-lesson"
 foc: true
+aliases: ["/topics/foc/position-loop/"]
 stage: "从电流到位置"
 lastmod: '2026-12-14'
 ---
