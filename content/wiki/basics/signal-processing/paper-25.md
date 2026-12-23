@@ -1,6 +1,6 @@
 {
   "title": "西北工业大学 2020 · 信号与系统",
-  "description": "24 道分题解析",
+  "description": "26 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -20,13 +20,15 @@
 - [第6小题　有限长前级接两个积分支路](/wiki/basics/signal-processing/paper-25-06/)
 - [第7小题　负频率的复特征函数](/wiki/basics/signal-processing/paper-25-07/)
 - [第8小题　倒推两拍历史](/wiki/basics/signal-processing/paper-25-08/)
-- [第9小题　一条前馈延迟如何改变留数](/wiki/basics/signal-processing/paper-25-09/)
+- [第9小题（1）　二阶差分式的传递函数](/wiki/basics/signal-processing/paper-25-09/)
+- [第9小题（2）　一拍前馈如何改变指数权重](/wiki/basics/signal-processing/paper-25-09b/)
 - [第10小题　斜坡指数信号的延时分解](/wiki/basics/signal-processing/paper-25-10/)
 - [第11小题　二阶分母配方后读衰减振荡](/wiki/basics/signal-processing/paper-25-11/)
 
 ## 第二题
 
-- [(1)　负反馈串接积分器](/wiki/basics/signal-processing/paper-25-12/)
+- [(1)（1）　积分器串接一阶系统后的闭环传函](/wiki/basics/signal-processing/paper-25-12/)
+- [(1)（2）　负反馈后的阻尼振荡](/wiki/basics/signal-processing/paper-25-12b/)
 - [(2)　单位角频率处的九十度相移](/wiki/basics/signal-processing/paper-25-13/)
 
 ## 第三题

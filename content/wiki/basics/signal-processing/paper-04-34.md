@@ -31,4 +31,4 @@ S(\omega)=G(\omega)+\tfrac12[G(\omega-2\omega_0)+G(\omega+2\omega_0)]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-04-33/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-35/)
+[← 上一问](/wiki/basics/signal-processing/paper-04-33b/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-35/)

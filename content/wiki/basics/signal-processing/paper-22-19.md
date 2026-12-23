@@ -13,6 +13,8 @@
 
 输入 \(\sum_{n\in\mathbb Z}e^{jnt}\)，先经 \(h_1=e^{-|t|}\)，再乘 \(\cos t\)，最后通过 \(|\omega|<1.5\) 的单位低通，求输出及谱图。
 
+![离散线谱经移频再低通](/images/signal819/papers/paper-22-19.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>整数谱线</span><span>邻线平均</span><span>三根通过</span></div>
 
 ## 原理与推导

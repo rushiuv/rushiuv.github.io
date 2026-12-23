@@ -1,6 +1,6 @@
 {
   "title": "福州大学 2021 · 信号与系统",
-  "description": "24 道分题解析",
+  "description": "26 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -54,6 +54,8 @@
 
 ## 第八题
 
-- [第1小题　超前与延时的两个子系统](/wiki/basics/signal-processing/paper-07-22/)
-- [第2小题　总体因果性需要收敛域](/wiki/basics/signal-processing/paper-07-23/)
+- [第1小题（1）　延迟的是输出时如何求第一级传函](/wiki/basics/signal-processing/paper-07-22/)
+- [第1小题（2）　第二级传函的延时在分子还是分母](/wiki/basics/signal-processing/paper-07-22b/)
+- [第2小题（1）　两级合成后还需要未来样点吗](/wiki/basics/signal-processing/paper-07-23/)
+- [第2小题（2）　串联传函该选择哪个收敛环](/wiki/basics/signal-processing/paper-07-23b/)
 - [第3小题　直通项与指数尾巴](/wiki/basics/signal-processing/paper-07-24/)

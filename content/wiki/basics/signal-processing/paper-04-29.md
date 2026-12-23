@@ -13,6 +13,8 @@
 
 初始静止的因果系统 \(y[n]-0.9y[n-1]=u[n]\)，分辨零输入和自由响应。
 
+![零输入响应与自由响应为何不同](/images/signal819/papers/paper-04-29.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>无初值故零输入为零</span><span>常数特解十</span><span>自由项补偿初值</span></div>
 
 ## 原理与推导

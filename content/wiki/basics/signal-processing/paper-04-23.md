@@ -29,4 +29,4 @@ h_1(t)=\int_{-\infty}^t\delta(\tau)d\tau=u(t)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-04-22/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-24/)
+[← 上一问](/wiki/basics/signal-processing/paper-04-22b/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-24/)

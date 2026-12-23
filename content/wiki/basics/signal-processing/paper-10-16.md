@@ -1,6 +1,6 @@
 {
-  "title": "能量与平均功率的两种极限",
-  "description": "国防科技大学 2021 年 · 第二题第1小题",
+  "title": "功率信号的总能量",
+  "description": "国防科技大学 2021 年 · 第二题第1小题（1）",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -11,22 +11,22 @@
 
 ## 题意
 
-非零有限平均功率的信号有多少能量？有限能量信号的平均功率又是多少？
+正的有限平均功率信号，其总能量是多少？
 
-<div class="solve-flow" aria-label="推导顺序"><span>扩大观察窗</span><span>比较累计能量</span><span>判断平均值</span></div>
+<div class="solve-flow" aria-label="推导顺序"><span>扩大时间窗</span><span>保持正平均功率</span><span>能量无界增加</span></div>
 
 ## 原理与推导
 
-设 \(E_T\) 为长度 \(T\) 的居中观察窗内平方积分，平均功率为 \(E_T/T\) 的极限。若极限为正，累计能量必须随窗口无界增加。若总能量有限，则分子有上界。
+记以原点为中心、长度为 \(T\) 的观察窗内能量为 \(E_T\)。若平均功率为正，就存在足够大的窗口，使单位时间收集的能量至少为平均值的一半。
 
 \[
-0\le E_T/T\le E/T\to0
+E_T/T\to P>0\quad\Rightarrow\quad E_T>PT/2
 \]
 
 ## 结论与核对
 
-两空依次为无穷大、零。第一空按功率信号的标准约定要求功率严格为正。
+总能量无穷大。这里按功率信号的定义要求平均功率严格为正，如果仅要求功率有限且允许为零，就不能直接推出结论。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-10-15/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-17/)
+[← 上一问](/wiki/basics/signal-processing/paper-10-15/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-16b/)

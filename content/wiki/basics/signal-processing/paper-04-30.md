@@ -13,6 +13,8 @@
 
 实系数三抽头 FIR 的延时为零、一、二拍，要求直流增益一、角频率 \(2\pi/3\) 处响应零，求系数。
 
+![三抽头平均器如何消掉三拍周期](/images/signal819/papers/paper-04-30.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>三相量闭合</span><span>三权相等</span><span>归一化</span></div>
 
 ## 原理与推导

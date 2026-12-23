@@ -13,6 +13,8 @@
 
 对 \(\alpha>0\) 画 \(f(t)=e^{-\alpha|t|}\)。
 
+![双边指数的尖顶](/images/signal819/papers/paper-04-19.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>左尾渐升</span><span>零时刻峰值一</span><span>右尾渐降</span></div>
 
 ## 原理与推导

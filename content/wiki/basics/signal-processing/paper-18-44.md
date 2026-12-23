@@ -13,6 +13,8 @@
 
 \(a=\omega_m/2\)，正弦混频谱在 \([-a,a]\) 为 \(-j\omega/(2a)\)，通过截止 \(a\) 的单位低通后画谱。
 
+![下路低通保留纯虚直线](/images/signal819/papers/paper-18-44.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>左端正虚</span><span>原点为零</span><span>右端负虚</span></div>
 
 ## 原理与推导

@@ -29,4 +29,4 @@ r=(e^{-t}-e^{-2t})u(t)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-22-23/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-25/)
+[← 上一问](/wiki/basics/signal-processing/paper-22-23b/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-25/)

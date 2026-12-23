@@ -1,6 +1,6 @@
 {
   "title": "东北大学 2020 · 信号与系统",
-  "description": "27 道分题解析",
+  "description": "27 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -34,7 +34,7 @@
 - [第1小题(2)　矩形输入如何复用阶跃测试](/wiki/basics/signal-processing/paper-06-14/)
 - [第2小题(1)　发散频谱怎样理解逆变换](/wiki/basics/signal-processing/paper-06-15/)
 - [第2小题(2)　直流冲激加两个衰减极点](/wiki/basics/signal-processing/paper-06-16/)
-- [第3小题　幅值和相位怎样从复频响分离](/wiki/basics/signal-processing/paper-06-17/)
+- [第3小题　幅值与相位的计算方法（题干不全）](/wiki/basics/signal-processing/paper-06-17/)
 - [第4小题　用直流增益识别电路数据矛盾](/wiki/basics/signal-processing/paper-06-18/)
 - [第5小题　反馈网络求逆时延迟会变成超前](/wiki/basics/signal-processing/paper-06-19/)
 

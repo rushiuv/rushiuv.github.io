@@ -13,6 +13,8 @@
 
 画 \(H=2(s-1)/[(s+1)(s+2)]\) 的幅频特性。
 
+![镜像零点让幅频曲线简化](/images/signal819/papers/paper-22-18.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>抵消相等距离</span><span>直流增益一</span><span>两侧下降</span></div>
 
 ## 原理与推导
@@ -29,4 +31,4 @@
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-22-17/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-19/)
+[← 上一问](/wiki/basics/signal-processing/paper-22-17c/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-19/)

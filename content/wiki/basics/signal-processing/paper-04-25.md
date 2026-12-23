@@ -13,6 +13,8 @@
 
 \(x=e^{-\alpha t}u(t)\)，\(\alpha>0\)。求对称频带 \([-W,W]\) 容纳总能量九成的 \(W\)。
 
+![九成能量带宽](/images/signal819/papers/paper-04-25.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>时域总能量</span><span>频域积分</span><span>反求带宽</span></div>
 
 ## 原理与推导

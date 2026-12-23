@@ -29,4 +29,4 @@ h[n]=1.2\delta[n]-0.2(1/3)^nu[n]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-07-23/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)
+[← 上一问](/wiki/basics/signal-processing/paper-07-23b/)　[全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)

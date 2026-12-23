@@ -29,4 +29,4 @@ y_{zs}=[(2t-3)e^{-t}+3e^{-2t}]u(t)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-19-07/)　[全卷目录](/wiki/basics/signal-processing/paper-19/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-19-09/)
+[← 上一问](/wiki/basics/signal-processing/paper-19-07b/)　[全卷目录](/wiki/basics/signal-processing/paper-19/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-19-09/)

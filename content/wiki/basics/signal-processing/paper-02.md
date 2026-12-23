@@ -1,6 +1,6 @@
 {
   "title": "北京航空航天大学 2021 · 通信类专业综合",
-  "description": "39 道分题解析",
+  "description": "39 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,

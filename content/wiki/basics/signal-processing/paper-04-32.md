@@ -13,6 +13,8 @@
 
 \(H(s)=(s+4)/[(s+1)(s+2)(s+3)]\)，各路增益 \(3/2,-2,1/2\) 放在积分前，写状态与输出方程。
 
+![以并联支路输出为状态](/images/signal819/papers/paper-04-32.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入驱动</span><span>独立状态</span><span>输出求和</span></div>
 
 ## 原理与推导

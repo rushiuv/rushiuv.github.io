@@ -13,6 +13,8 @@
 
 升余弦 \(x=(1+\cos\omega t)/2\) 限于 \(|t|\le\pi/\omega\)，\(\omega>0\)。画 \(x(t)\delta(t-\pi/(2\omega))\)。
 
+![冲激采样后的箭头权重](/images/signal819/papers/paper-04-18.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>定位冲激</span><span>读取半高</span><span>加权箭头</span></div>
 
 ## 原理与推导

@@ -13,6 +13,8 @@
 
 实信号含中心零和二的两个正余弦半波，宽二高一。画频谱实部的逆变换。
 
+![实部反变换对应偶分量](/images/signal819/papers/paper-18-23.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>时间反射</span><span>两图平均</span><span>中间高两侧半高</span></div>
 
 ## 原理与推导

@@ -13,6 +13,8 @@
 
 求 \(h(t)=\sin(\pi t/8)/(\pi t)\) 的频率响应并作图。
 
+![系统理想低通的截止点](/images/signal819/papers/paper-25-16.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>时域抽样函数</span><span>半宽八分之π</span><span>单位低通</span></div>
 
 ## 原理与推导

@@ -13,6 +13,8 @@
 
 三个单位延时串接，输入、一级末、三级末分别乘 \(1,-5,8\) 后求和。求单位样值响应。
 
+![从抽头位置读单位样值响应](/images/signal819/papers/paper-04-08.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>零拍取一</span><span>一拍负五</span><span>三拍取八</span></div>
 
 ## 原理与推导

@@ -13,6 +13,8 @@
 
 原信号在 −3 处有面积 2 的冲激，在 −1 至 1 高 1，在 1 至 2 高 2，其余为零。画 \(x(1-t/2)u(t-3)\)。
 
+![反转伸展后再用阶跃截取](/images/signal819/papers/paper-20-23.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>位置反解</span><span>冲激面积加倍</span><span>截去三秒以前</span></div>
 
 ## 原理与推导

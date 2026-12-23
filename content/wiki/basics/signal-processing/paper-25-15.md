@@ -13,6 +13,8 @@
 
 求 \(f(t)=\sin(\pi t/4)/(\pi t)\) 的傅里叶变换并作图。
 
+![从抽样函数读输入谱宽](/images/signal819/papers/paper-25-15.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>比较正弦角频率</span><span>标两端</span><span>高度一</span></div>
 
 ## 原理与推导

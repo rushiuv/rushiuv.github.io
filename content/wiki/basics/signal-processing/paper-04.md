@@ -1,6 +1,6 @@
 {
   "title": "北京邮电大学 2021 · 信号与系统",
-  "description": "40 道分题解析",
+  "description": "44 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -44,8 +44,11 @@
 
 ## 第五题
 
-- [第1小题　衰减序列的因果性与稳定性](/wiki/basics/signal-processing/paper-04-21/)
-- [第2小题　从等比级数画零极点](/wiki/basics/signal-processing/paper-04-22/)
+- [第1小题（1）　如何画右边衰减指数序列](/wiki/basics/signal-processing/paper-04-21/)
+- [第1小题（2）　无限长冲激响应能否稳定](/wiki/basics/signal-processing/paper-04-21b/)
+- [第1小题（3）　阶跃因子如何决定离散系统的因果性](/wiki/basics/signal-processing/paper-04-21c/)
+- [第2小题（1）　衰减指数序列的系统函数](/wiki/basics/signal-processing/paper-04-22/)
+- [第2小题（2）　在复平面标出零点和极点](/wiki/basics/signal-processing/paper-04-22b/)
 
 ## 第六题
 
@@ -77,7 +80,8 @@
 
 ## 第十二题
 
-- [第1小题　低通幅度与通带相位](/wiki/basics/signal-processing/paper-04-33/)
+- [第1小题（1）　理想低通的幅度矩形](/wiki/basics/signal-processing/paper-04-33/)
+- [第1小题（2）　通带相位与群延迟](/wiki/basics/signal-processing/paper-04-33b/)
 - [第2小题　同步相乘得到三块矩形谱](/wiki/basics/signal-processing/paper-04-34/)
 - [第3小题　低通后包络的时间位置](/wiki/basics/signal-processing/paper-04-35/)
 

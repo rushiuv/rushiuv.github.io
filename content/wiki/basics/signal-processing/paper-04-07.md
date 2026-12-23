@@ -13,6 +13,8 @@
 
 已知稳定连续系统 \(H(s)=(3s-1)/(s^2+s-6)\)，求冲激响应。
 
+![稳定条件如何选定双边响应](/images/signal819/papers/paper-04-07.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>分离两极点</span><span>包含虚轴</span><span>两侧衰减</span></div>
 
 ## 原理与推导

@@ -29,4 +29,4 @@ y_s(t)=10\cos(t-\pi/2)=10\sin t
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-25-12/)　[全卷目录](/wiki/basics/signal-processing/paper-25/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-25-14/)
+[← 上一问](/wiki/basics/signal-processing/paper-25-12b/)　[全卷目录](/wiki/basics/signal-processing/paper-25/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-25-14/)

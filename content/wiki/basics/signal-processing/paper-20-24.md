@@ -25,7 +25,7 @@
 F=\frac{A\tau}2\operatorname{Sa}(2v)+\frac{A\tau}4\operatorname{Sa}^2(v)
 \]
 
-零频面积应为 \(3A\tau/4\)。题中按端点降至零的完整三角波处理，面积不符。
+零频面积应为 \(3A\tau/4\)。如果按端点降至零的完整三角波处理，面积不符。
 
 ---
 

@@ -1,6 +1,6 @@
 {
-  "title": "低通幅度与通带相位",
-  "description": "北京邮电大学 2021 年 · 第十二题第1小题",
+  "title": "理想低通的幅度矩形",
+  "description": "北京邮电大学 2021 年 · 第十二题第1小题（1）",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -11,24 +11,24 @@
 
 ## 题意
 
-\(\Omega_0>0\)，画 \(H=[u(\omega+2\Omega_0)-u(\omega-2\Omega_0)]e^{-j\omega t_0}\) 的幅频与相频图。
+\(\Omega_0>0\)，画 \(H=[u(\omega+2\Omega_0)-u(\omega-2\Omega_0)]e^{-j\omega t_0}\) 的幅频图。
 
-<div class="solve-flow" aria-label="推导顺序"><span>矩形通带</span><span>线性相位</span><span>等群延时</span></div>
+![理想低通的幅度矩形](/images/signal819/papers/paper-04-33.svg)
+
+<div class="solve-flow" aria-label="推导顺序"><span>负截止点升起</span><span>通带高度一</span><span>正截止点落下</span></div>
 
 ## 原理与推导
 
-两个阶跃相减划出矩形窗，复指数模恒为一。通带 \(|\omega|<2\Omega_0\) 内有
+复指数的幅度恒为一。考察两个阶跃，负截止点以前均为零，在两截止点之间只有第一项为一，正截止点以后两项相减抵消。
 
 \[
-|H|=1,\quad\phi=-\omega t_0
+|H|=\begin{cases}1&|\omega|<2\Omega_0\\0&|\omega|>2\Omega_0\end{cases}
 \]
-
-相位展开后是一条经过原点、斜率为 \(-t_0\) 的直线。
 
 ## 结论与核对
 
-阻带幅度为零，相位无定义。相位对频率求负导数为 \(t_0\)，每个通带频率受到同样延迟。
+矩形以零频为中心，宽 \(4\Omega_0\)，高一。边界值由阶跃在零点的约定决定。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-04-32/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-34/)
+[← 上一问](/wiki/basics/signal-processing/paper-04-32/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-33b/)

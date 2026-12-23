@@ -1,6 +1,6 @@
 {
   "title": "厦门大学 2020 · 信号与系统",
-  "description": "20 道分题解析",
+  "description": "21 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -15,7 +15,8 @@
 - [第2题(3)　叠加初始状态与外部激励](/wiki/basics/signal-processing/paper-19-04/)
 - [第2题(4)　自由响应为何含输入启动的模态](/wiki/basics/signal-processing/paper-19-05/)
 - [第2题(5)　用待定系数求强迫项](/wiki/basics/signal-processing/paper-19-06/)
-- [第3题(1)　二级积分器的反馈取点辨析](/wiki/basics/signal-processing/paper-19-07/)
+- [第3题(1)（1）　两级积分反馈的系统函数](/wiki/basics/signal-processing/paper-19-07/)
+- [第3题(1)（2）　两种反馈接法的冲激响应](/wiki/basics/signal-processing/paper-19-07b/)
 - [第3题(2)　指数输入激发的重极点](/wiki/basics/signal-processing/paper-19-08/)
 - [第4题(1)　两条差分式消去中间序列](/wiki/basics/signal-processing/paper-19-09/)
 - [第4题(2)　两极点的因果单位样值响应](/wiki/basics/signal-processing/paper-19-10/)

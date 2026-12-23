@@ -13,6 +13,8 @@
 
 为 \(H(s)=(s+4)/(s^3+6s^2+11s+6)\) 设计并联信号流图。
 
+![并联结构的三个积分支路](/images/signal819/papers/paper-04-31.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入分三路</span><span>各乘留数</span><span>负反馈积分</span><span>输出求和</span></div>
 
 ## 原理与推导

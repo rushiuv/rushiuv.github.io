@@ -13,6 +13,8 @@
 
 画 \(x[n]=4\cos(n\pi/2)/[(1-n)\pi]\) 的样值，按连续延拓定义第 1 拍。
 
+![离散 sinc 序列的可去奇点](/images/signal819/papers/paper-17-17.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>改写正弦</span><span>平移中心</span><span>求极限</span><span>对称标点</span></div>
 
 ## 原理与推导

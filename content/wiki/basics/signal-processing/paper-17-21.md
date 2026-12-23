@@ -13,6 +13,8 @@
 
 求 \(2\sin(100\pi t)/[\pi(t-1)]+\sin^2(60\pi t)/[60\pi^2(t-1)^2]\) 的频谱，画幅相图。
 
+![矩形谱和三角谱共同延迟](/images/signal819/papers/paper-17-21.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>提出一秒延迟</span><span>矩形叠三角</span><span>幅度相加</span><span>线性相位</span></div>
 
 ## 原理与推导

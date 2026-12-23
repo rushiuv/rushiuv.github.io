@@ -13,6 +13,8 @@
 
 求 \(e^{-\alpha|t|}\) 的傅里叶变换并画谱，\(\alpha>0\)。
 
+![双边指数的频谱为何没有尖角](/images/signal819/papers/paper-04-20.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>左右积分</span><span>共轭相加</span><span>实偶圆顶</span></div>
 
 ## 原理与推导

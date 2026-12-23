@@ -29,4 +29,4 @@ r[k]+3r[k-1]+2r[k-2]=e[k]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-22-27/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-29/)
+[← 上一问](/wiki/basics/signal-processing/paper-22-27b/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-29/)

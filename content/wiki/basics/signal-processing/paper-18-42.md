@@ -13,6 +13,8 @@
 
 基带谱 \(X_2=1-|\omega|/(2a)\) 限于 \([-a,a]\)，其中 \(a=\omega_m/2\)。乘 \(\cos(ct)\)，\(c=\omega_c+a\) 且载频远高于带宽，画谱。
 
+![上路第二次余弦搬移](/images/signal819/papers/paper-18-42.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>基带截断峰</span><span>搬到正负中心</span><span>高度减半</span></div>
 
 ## 原理与推导

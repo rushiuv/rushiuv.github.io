@@ -29,4 +29,4 @@ x(t)=-\tfrac t2[u(t+6)-u(t)]+2\delta(t-3)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-10-22/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-24/)
+[← 上一问](/wiki/basics/signal-processing/paper-10-22b/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-24/)

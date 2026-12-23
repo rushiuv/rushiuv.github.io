@@ -13,6 +13,8 @@
 
 \(g(t)=e(t)-e(t-1)\)，输入 \(e(t)=\int_{t-5}^{t-1}\delta(\tau)d\tau\)。求零状态响应并描述框图。
 
+![移动积分窗经过一秒差分](/images/signal819/papers/paper-22-13.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>积分窗变矩形</span><span>复制延迟</span><span>正负边沿</span></div>
 
 ## 原理与推导

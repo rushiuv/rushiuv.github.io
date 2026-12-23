@@ -13,6 +13,8 @@
 
 \(\omega>0\)，在 \(|t|\le\pi/\omega\) 取 \(x(t)=(1+\cos\omega t)/2\)，窗外为零。画脉冲。
 
+![升余弦脉冲的五个定位点](/images/signal819/papers/paper-04-16.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>左端零</span><span>半高</span><span>峰顶一</span><span>半高</span><span>右端零</span></div>
 
 ## 原理与推导

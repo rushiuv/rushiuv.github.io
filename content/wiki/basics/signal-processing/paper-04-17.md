@@ -13,6 +13,8 @@
 
 \(\omega>0\)，\(|t|\le\pi/\omega\) 时 \(x=(1+\cos\omega t)/2\)，窗外为零，求能量。
 
+![升余弦脉冲能量](/images/signal819/papers/paper-04-17.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>波形平方</span><span>整周期取平均</span><span>乘窗宽</span></div>
 
 ## 原理与推导

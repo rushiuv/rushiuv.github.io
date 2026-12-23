@@ -1,5 +1,5 @@
 {
-  "title": "幅值和相位怎样从复频响分离",
+  "title": "幅值与相位的计算方法（题干不全）",
   "description": "东北大学 2020 年 · 第三题第3小题",
   "layout": "signal-practice",
   "date": "2026-12-23",
@@ -11,9 +11,9 @@
 
 ## 题意
 
-回忆卷仅保留幅频曲线、幅值和相位三个关键词，配套答案也注明题干缺失。能从一般频响推出哪些关系？
+这道题缺少具体的频响与频点。下面用一个例子说明，知道复频响后，怎样分别求出幅值和相位？
 
-![幅值和相位怎样从复频响分离](/images/signal819/papers/paper-06-17.svg)
+![幅值与相位的计算方法（题干不全）](/images/signal819/papers/paper-06-17.svg)
 
 <div class="solve-flow" aria-label="推导顺序"><span>取频率点</span><span>分解实虚部</span><span>长度与角度</span></div>
 

@@ -13,6 +13,8 @@
 
 将 \(z^{-1}/[(1-1.5z^{-1})(1+0.5z^{-1})]\) 画成并联型，并解释稳定实现。
 
+![稳定双边系统的并联结构](/images/signal819/papers/paper-20-36.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入分两支</span><span>外极点逆向递推</span><span>内极点正向递推</span><span>输出相加</span></div>
 
 ## 原理与推导

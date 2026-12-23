@@ -1,6 +1,6 @@
 {
-  "title": "衰减序列的因果性与稳定性",
-  "description": "北京邮电大学 2021 年 · 第五题第1小题",
+  "title": "如何画右边衰减指数序列",
+  "description": "北京邮电大学 2021 年 · 第五题第1小题（1）",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -11,22 +11,24 @@
 
 ## 题意
 
-离散 LTI 系统 \(h[n]=0.8^nu[n]\)。画图并判断因果和稳定。
+已知离散系统的单位样值响应为 \(h[n]=0.8^nu[n]\)，画出样点。
 
-<div class="solve-flow" aria-label="推导顺序"><span>仅右边有样点</span><span>逐拍衰减</span><span>绝对和为五</span></div>
+![如何画右边衰减指数序列](/images/signal819/papers/paper-04-21.svg)
+
+<div class="solve-flow" aria-label="推导顺序"><span>负下标为零</span><span>零号一</span><span>逐拍乘零点八</span></div>
 
 ## 原理与推导
 
-在零号起依次画高度为 \(1,0.8,0.64,0.512\) 的离散竖线，零号以前全为零，因此卷积只用现在和过去的输入。
+先用阶跃确定取值范围。负下标全部取零，零号从一开始，每向右走一拍，把前一个数乘零点八。
 
 \[
-\sum_n|h[n]|=\sum_{n=0}^\infty0.8^n=5
+h[0:4]=(1,0.8,0.64,0.512,0.4096)
 \]
 
 ## 结论与核对
 
-因果且 BIBO 稳定。若输入绝对值不超过一，输出绝对值不超过五，说明无限长尾部也能有有限总影响。
+在每个非负整数上画独立竖线，顶端标实点。序列逐渐贴近零轴，整数点之间无需连线。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-04-20/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-22/)
+[← 上一问](/wiki/basics/signal-processing/paper-04-20/)　[全卷目录](/wiki/basics/signal-processing/paper-04/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-04-21b/)

@@ -13,6 +13,8 @@
 
 回声幅度 0.5、延迟 0.5 秒。画出恢复原信号的因果系统冲激响应。
 
+![画出半秒间隔的反回声冲激列](/images/signal819/papers/paper-17-20.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>单位冲激</span><span>半秒后反相减半</span><span>再半秒恢复正向</span><span>交替衰减</span></div>
 
 ## 原理与推导

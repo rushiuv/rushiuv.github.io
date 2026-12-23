@@ -13,6 +13,8 @@
 
 为 \(H=2s/(s^2+2s+3)\) 构造一个结构框图。
 
+![避免直接求导的二阶框图](/images/signal819/papers/paper-20-32.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>误差加法器</span><span>一级积分并取输出</span><span>二级积分</span><span>两路反馈</span></div>
 
 ## 原理与推导

@@ -13,6 +13,8 @@
 
 设 \(a=\omega_m/2\)，余弦混频后中心区 \(|\omega|\le a\) 的谱为 \(1-|\omega|/(2a)\)，再经截止 \(a\) 的单位低通。画输出。
 
+![上路低通截出的中心谱](/images/signal819/papers/paper-18-41.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>左端半高</span><span>中心一</span><span>右端半高</span><span>带外零</span></div>
 
 ## 原理与推导

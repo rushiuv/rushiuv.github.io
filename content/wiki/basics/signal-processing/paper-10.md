@@ -1,6 +1,6 @@
 {
   "title": "国防科技大学 2021 · 信号与系统",
-  "description": "42 道分题解析",
+  "description": "45 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -30,13 +30,16 @@
 
 ## 第二题
 
-- [第1小题　能量与平均功率的两种极限](/wiki/basics/signal-processing/paper-10-16/)
+- [第1小题（1）　功率信号的总能量](/wiki/basics/signal-processing/paper-10-16/)
+- [第1小题（2）　有限能量信号的平均功率](/wiki/basics/signal-processing/paper-10-16b/)
 - [第2小题　希尔伯特变换的符号](/wiki/basics/signal-processing/paper-10-17/)
 - [第3小题　两路调制信号的奈奎斯特间隔](/wiki/basics/signal-processing/paper-10-18/)
 - [第4小题　阶跃响应有跳变时如何求导](/wiki/basics/signal-processing/paper-10-19/)
 - [第5小题　Z 平面旋转半周](/wiki/basics/signal-processing/paper-10-20/)
-- [第6小题　无失真传输的两种表达](/wiki/basics/signal-processing/paper-10-21/)
-- [第7小题　有限长等比序列的可去奇点](/wiki/basics/signal-processing/paper-10-22/)
+- [第6小题（1）　无失真传输的频响条件](/wiki/basics/signal-processing/paper-10-21/)
+- [第6小题（2）　无失真传输的时域条件](/wiki/basics/signal-processing/paper-10-21b/)
+- [第7小题（1）　十项截断指数的 Z 变换](/wiki/basics/signal-processing/paper-10-22/)
+- [第7小题（2）　有限长序列的收敛域](/wiki/basics/signal-processing/paper-10-22b/)
 
 ## 第三题
 

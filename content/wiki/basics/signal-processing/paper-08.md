@@ -1,6 +1,6 @@
 {
   "title": "广东工业大学 2021 · 信号与系统",
-  "description": "20 道分题解析",
+  "description": "20 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,

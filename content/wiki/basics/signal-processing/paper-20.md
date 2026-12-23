@@ -1,6 +1,6 @@
 {
   "title": "四川大学 2020 · 信号与系统",
-  "description": "37 道分题解析",
+  "description": "37 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,

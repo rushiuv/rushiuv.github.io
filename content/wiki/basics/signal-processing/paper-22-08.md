@@ -29,4 +29,4 @@ p(ae_1+be_2)=a(pe_1)+b(pe_2)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-22-07/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-09/)
+[← 上一问](/wiki/basics/signal-processing/paper-22-07b/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-09/)

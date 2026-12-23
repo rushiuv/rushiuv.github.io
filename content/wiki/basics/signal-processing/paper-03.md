@@ -1,6 +1,6 @@
 {
   "title": "北京交通大学 2017 · 信号与系统",
-  "description": "42 道分题解析",
+  "description": "42 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,

@@ -1,6 +1,6 @@
 {
   "title": "武汉理工大学 2021 · 信号与系统",
-  "description": "34 道分题解析",
+  "description": "40 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -17,8 +17,10 @@
 - [第3小题　压缩延迟信号再积分](/wiki/basics/signal-processing/paper-22-03/)
 - [第4小题　从指数分母读阶梯函数](/wiki/basics/signal-processing/paper-22-04/)
 - [第5小题　冲激和挑出哪个下标](/wiki/basics/signal-processing/paper-22-05/)
-- [第6小题(1)　时间拉长四倍的采样间隔](/wiki/basics/signal-processing/paper-22-06/)
-- [第6小题(2)　时间拉长两倍的采样间隔](/wiki/basics/signal-processing/paper-22-07/)
+- [第6小题(1)（1）　时间拉长四倍的采样率](/wiki/basics/signal-processing/paper-22-06/)
+- [第6小题(1)（2）　四倍展宽波形的采样间隔](/wiki/basics/signal-processing/paper-22-06b/)
+- [第6小题(2)（1）　时间拉长两倍的采样率](/wiki/basics/signal-processing/paper-22-07/)
+- [第6小题(2)（2）　两倍展宽波形的采样间隔](/wiki/basics/signal-processing/paper-22-07b/)
 
 ## 第二题
 
@@ -40,7 +42,9 @@
 ## 第五题
 
 - [(1)　由直流增益定比例](/wiki/basics/signal-processing/paper-22-16/)
-- [(2)　阶跃响应中的自由与强迫项](/wiki/basics/signal-processing/paper-22-17/)
+- [(2)（1）　阶跃启动的零状态响应](/wiki/basics/signal-processing/paper-22-17/)
+- [(2)（2）　初始松弛时为何仍有自由项](/wiki/basics/signal-processing/paper-22-17b/)
+- [(2)（3）　恒定输入对应的强迫项](/wiki/basics/signal-processing/paper-22-17c/)
 - [(3)　镜像零点让幅频曲线简化](/wiki/basics/signal-processing/paper-22-18/)
 
 ## 第六题
@@ -55,14 +59,16 @@
 
 ## 第八题
 
-- [(1)　双边指数标定传函](/wiki/basics/signal-processing/paper-22-23/)
+- [(1)（1）　双边指数标定传函](/wiki/basics/signal-processing/paper-22-23/)
+- [(1)（2）　由指数实验反演冲激响应](/wiki/basics/signal-processing/paper-22-23b/)
 - [(2)　原点零点消去阶跃极点](/wiki/basics/signal-processing/paper-22-24/)
 - [(3)　从原点零点看输入导数](/wiki/basics/signal-processing/paper-22-25/)
 - [(4)　两积分器如何选择输出节点](/wiki/basics/signal-processing/paper-22-26/)
 
 ## 第九题
 
-- [(1)　两次实验相减消除未知初态](/wiki/basics/signal-processing/paper-22-27/)
+- [(1)（1）　两次同初态实验反求系统函数](/wiki/basics/signal-processing/paper-22-27/)
+- [(1)（2）　从差分实验得到单位样值响应](/wiki/basics/signal-processing/paper-22-27b/)
 - [(2)　从负实极点得到递推系数](/wiki/basics/signal-processing/paper-22-28/)
 - [(3)　两拍反馈的实现图](/wiki/basics/signal-processing/paper-22-29/)
 - [(4a)　负下标初值求零输入项](/wiki/basics/signal-processing/paper-22-30/)

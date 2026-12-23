@@ -13,6 +13,8 @@
 
 已知 \(X_5=-j\omega/(2a)\) 限于 \([-a,a]\)，再乘 \(\sin(ct)\)，\(c=\omega_c+a\gg a\)，画频谱。
 
+![两次正弦混频后的实谱](/images/signal819/papers/paper-18-45.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>两次虚因子相乘</span><span>正带下降</span><span>负带镜像</span></div>
 
 ## 原理与推导

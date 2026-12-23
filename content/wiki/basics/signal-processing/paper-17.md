@@ -1,6 +1,6 @@
 {
   "title": "南京大学 2021 · 信号与系统",
-  "description": "34 道分题解析",
+  "description": "34 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,

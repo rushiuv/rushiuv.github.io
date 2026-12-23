@@ -13,6 +13,8 @@
 
 系统 \(r[k]+3r[k-1]+2r[k-2]=e[k]\)，画框图。
 
+![两拍反馈的实现图](/images/signal819/papers/paper-22-29.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入加法器</span><span>输出取样</span><span>两级延迟</span><span>两路负权回送</span></div>
 
 ## 原理与推导

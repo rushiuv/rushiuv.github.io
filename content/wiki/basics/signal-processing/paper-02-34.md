@@ -25,7 +25,7 @@
 V=\frac Q{4\pi\epsilon_0}\left[\frac1{R_h}-\frac1{R_{-h}}-\frac a{hR_b}+\frac a{hR_{-b}}\right]
 \]
 
-平面上正负高度距离相等，球面上 \(R_{\pm b}=(a/h)R_{\pm h}\)，两段均为零。（题中答案未收录，本页独立推导。）
+平面上正负高度距离相等，球面上 \(R_{\pm b}=(a/h)R_{\pm h}\)，两段均为零。
 
 ---
 

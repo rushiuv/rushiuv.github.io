@@ -1,6 +1,6 @@
 {
-  "title": "时间拉长四倍的采样间隔",
-  "description": "武汉理工大学 2021 年 · 第一题第6小题(1)",
+  "title": "时间拉长四倍的采样率",
+  "description": "武汉理工大学 2021 年 · 第一题第6小题(1)（1）",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -11,22 +11,22 @@
 
 ## 题意
 
-\(f\) 最高频率一百赫兹，求 \(f(t/4)\) 的奈奎斯特频率与采样间隔。
+\(f\) 最高频率一百赫兹，求 \(f(t/4)\) 的奈奎斯特采样率。
 
-<div class="solve-flow" aria-label="推导顺序"><span>拉长四倍</span><span>二十五赫兹</span><span>二十毫秒</span></div>
+<div class="solve-flow" aria-label="推导顺序"><span>时间拉长四倍</span><span>半宽二十五</span><span>采样率五十</span></div>
 
 ## 原理与推导
 
-波形拉长到四倍，相同周期所需时间增至四倍，最高频率降为二十五赫兹。按题中以奈奎斯特采样率表示的约定，取带宽两倍。
+所有振荡完成一周的用时增至原来四倍，最高频率随之降为二十五赫兹。对实基带信号，相邻频谱副本间隔至少等于正负频率总宽。
 
 \[
-f_s=50\ \mathrm{Hz},\quad T_s=1/50\ \mathrm{s}
+f_{s,\min}=2(100/4)=50\ \mathrm{Hz}
 \]
 
 ## 结论与核对
 
-即二十毫秒。间隔与采样频率互为倒数。
+这里以奈奎斯特采样率表述，区别于最高信号频率二十五赫兹。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-22-05/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-07/)
+[← 上一问](/wiki/basics/signal-processing/paper-22-05/)　[全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-22-06b/)

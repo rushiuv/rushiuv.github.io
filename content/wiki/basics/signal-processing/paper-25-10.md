@@ -29,4 +29,4 @@ F(s)=e^{1-s}\left[\frac1{(s+1)^2}+\frac1{s+1}\right]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-25-09/)　[全卷目录](/wiki/basics/signal-processing/paper-25/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-25-11/)
+[← 上一问](/wiki/basics/signal-processing/paper-25-09b/)　[全卷目录](/wiki/basics/signal-processing/paper-25/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-25-11/)

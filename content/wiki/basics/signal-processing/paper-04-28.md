@@ -13,6 +13,8 @@
 
 因果系统 \(y[n]-0.9y[n-1]=x[n]\)，初始静止，求单位阶跃响应。
 
+![递推累积出阶跃响应](/images/signal819/papers/paper-04-28.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>每拍加入一</span><span>旧值保留九成</span><span>趋近十</span></div>
 
 ## 原理与推导

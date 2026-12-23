@@ -1,6 +1,6 @@
 {
   "title": "南昌大学 2021 · 信号与系统",
-  "description": "24 道分题解析",
+  "description": "25 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -26,7 +26,8 @@
 - [第12小题　按题面负极点求因果序列](/wiki/basics/signal-processing/paper-16-12/)
 - [第13题(1)　并联递归支路的等效传递函数](/wiki/basics/signal-processing/paper-16-13/)
 - [第13题(2)　将并联递归改写成单一递推](/wiki/basics/signal-processing/paper-16-14/)
-- [第14题(1)　将负幅度与正弦统一为余弦谱](/wiki/basics/signal-processing/paper-16-15/)
+- [第14题(1)（1）　画单边幅度谱](/wiki/basics/signal-processing/paper-16-15/)
+- [第14题(1)（2）　画以余弦为参考的单边相位谱](/wiki/basics/signal-processing/paper-16-15b/)
 - [第14题(2)　谐波正交与平均功率](/wiki/basics/signal-processing/paper-16-16/)
 - [第15题(1)　已知闭环增益反求反馈支路](/wiki/basics/signal-processing/paper-16-17/)
 - [第15题(2)　总传函恒定是否保证子系统稳定](/wiki/basics/signal-processing/paper-16-18/)

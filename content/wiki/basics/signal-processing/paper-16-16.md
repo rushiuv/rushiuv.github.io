@@ -29,4 +29,4 @@ P=(3^2+1^2+2^2)/2=7
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-16-15/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-17/)
+[← 上一问](/wiki/basics/signal-processing/paper-16-15b/)　[全卷目录](/wiki/basics/signal-processing/paper-16/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-16-17/)

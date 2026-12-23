@@ -13,6 +13,8 @@
 
 \(X\) 在 \([-\omega_m,\omega_m]\) 内为高 1 的偶对称拱形谱。令 \(v=x\cos\omega_ct\)，\(\omega_c=3\omega_m\)，从 \(v\) 减去它通过截止 \(\omega_c\) 单位低通的输出，画结果。
 
+![从双边带中减去内侧半谱](/images/signal819/papers/paper-17-28.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>余弦搬移</span><span>低通取内侧</span><span>原信号相减</span><span>留外侧</span></div>
 
 ## 原理与推导

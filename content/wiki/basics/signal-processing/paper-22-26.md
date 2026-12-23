@@ -13,6 +13,8 @@
 
 为 \(H=s/(s^2+3s+2)\) 画不含微分器的实现框图。
 
+![两积分器如何选择输出节点](/images/signal819/papers/paper-22-26.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入减两路反馈</span><span>第一积分取输出</span><span>再积分回馈</span></div>
 
 ## 原理与推导

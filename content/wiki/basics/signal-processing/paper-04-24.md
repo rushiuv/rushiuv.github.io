@@ -13,6 +13,8 @@
 
 零初始理想积分器与 \(h_2=e^{-t}u(t)\) 串联，求总冲激响应并画图。
 
+![积分器串联指数系统](/images/signal819/papers/paper-04-24.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>零点起步</span><span>累加指数</span><span>渐近一</span></div>
 
 ## 原理与推导

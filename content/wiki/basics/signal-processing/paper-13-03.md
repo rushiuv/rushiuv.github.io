@@ -29,4 +29,4 @@ h(t)=e^{1-t}u(t)
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-13-02/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-04/)
+[← 上一问](/wiki/basics/signal-processing/paper-13-02c/)　[全卷目录](/wiki/basics/signal-processing/paper-13/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-13-04/)

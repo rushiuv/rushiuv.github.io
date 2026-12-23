@@ -29,4 +29,4 @@ y(t)=2\sin\omega_0t-3\cos\omega_0t
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-10-16/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-18/)
+[← 上一问](/wiki/basics/signal-processing/paper-10-16b/)　[全卷目录](/wiki/basics/signal-processing/paper-10/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-10-18/)

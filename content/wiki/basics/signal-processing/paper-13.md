@@ -1,6 +1,6 @@
 {
   "title": "华南理工大学 2021 · 信号与系统",
-  "description": "29 道分题解析",
+  "description": "32 个小问",
   "layout": "signal-practice",
   "date": "2026-12-23",
   "question_bank": true,
@@ -12,8 +12,11 @@
 
 ## 第一题
 
-- [第1小题　非线性时标是否破坏叠加性](/wiki/basics/signal-processing/paper-13-01/)
-- [第2小题　两项离散余弦的周期与功率](/wiki/basics/signal-processing/paper-13-02/)
+- [第1小题（1）　按正弦时刻取样是否线性](/wiki/basics/signal-processing/paper-13-01/)
+- [第1小题（2）　正弦时标是否允许交换时移](/wiki/basics/signal-processing/paper-13-01b/)
+- [第2小题（1）　两个离散余弦能否同时重复](/wiki/basics/signal-processing/paper-13-02/)
+- [第2小题（2）　两个余弦相加的最小周期](/wiki/basics/signal-processing/paper-13-02b/)
+- [第2小题（3）　周期余弦和属于能量还是功率信号](/wiki/basics/signal-processing/paper-13-02c/)
 
 ## 第二题
 

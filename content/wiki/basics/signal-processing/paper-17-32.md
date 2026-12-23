@@ -13,6 +13,8 @@
 
 \(H=z(z-1/2)/[(z+1/2)(z+1/4)]\)。画极零图与 \(0\) 到 \(2\pi\) 的幅频曲线，并判断类型。
 
+![单位圆走一圈时增益怎样变化](/images/signal819/papers/paper-17-32.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>实轴标点</span><span>距离比</span><span>半周上升</span><span>另外半周镜像</span></div>
 
 ## 原理与推导
