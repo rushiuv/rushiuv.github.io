@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ $d := site.Data.signal_bank_index }}
+<div class="signal-bank-home">
+<a href="../">← 信号处理教程</a>　<a href="../papers/">全部学校</a>
+<h1>{{ .Title }}</h1>
+<nav class="basics-footlinks"><a href="#by-year">按年份</a>　<a href="#by-topic">按考点</a>　<a href="../analysis/">跨年解题路线</a></nav>
+<section id="by-year" class="signal-bank-section"><header><p class="basics-kicker">BY YEAR / 按年份</p><h2>按年份选题</h2><p>2022 年前三题缺少题干，现有题目沿用原题号。</p></header>
+{{ range $d.years }}<article class="signal-year"><h3>{{ .year }} 年 <span>{{ .count }} 题</span></h3><div class="signal-year-list">{{ range .pages }}<a href="{{ .url }}"><span class="signal-qno">第{{ .no }}大题</span><span class="signal-qtitle">{{ .title }}</span><span class="signal-qtopics">{{ .topics }}</span><span class="signal-qgo" aria-hidden="true">→</span></a>{{ end }}</div></article>{{ end }}
+</section>
+
+<section id="by-topic" class="signal-bank-section"><header><p class="basics-kicker">BY TOPIC / 按知识点</p><h2>按考点回查</h2><p>6 组选择题已拆成 41 道选择题和 2 道计算题。题号“2018·一·16”表示 2018 年第一大题第 16 问，点击直接进入这一问。</p></header><div class="signal-topic-grid">{{ range $i,$topic := $d.topics }}<article id="topic-{{ add $i 1 }}" class="signal-topic"><h3>{{ .name }} <span>{{ .count }}</span></h3><div>{{ range .pages }}<a href="{{ .url }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .year }}·{{ .no }}{{ with .title }}　{{ . }}{{ end }}</a>{{ end }}</div></article>{{ end }}</div></section>
+
+</div>
+{{ end }}

@@ -18,6 +18,6 @@
 {{ if gt $idx 0 }}{{ with index $items (sub $idx 1) }}<a href="{{ .RelPermalink }}"><span>← 上一问</span>{{ .Title }}</a>{{ end }}{{ end }}
 {{ if lt $idx (sub (len $items) 1) }}{{ with index $items (add $idx 1) }}<a href="{{ .RelPermalink }}"><span>下一问 →</span>{{ .Title }}</a>{{ end }}{{ end }}
 </nav>
-<div class="basics-footlinks"><a href="{{ $bank.RelPermalink }}#by-topic">按考点找题 ↗</a><a href="{{ $bank.RelPermalink }}#by-year">按年份找题 ↗</a></div>
+<div class="basics-footlinks"><a href="{{ $bank.RelPermalink }}sjtu-819/#by-topic">按考点找题 ↗</a><a href="{{ $bank.RelPermalink }}sjtu-819/#by-year">按年份找题 ↗</a></div>
 </article></div>
 {{ end }}

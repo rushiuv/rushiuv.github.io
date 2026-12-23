@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $d := site.Data.signal_bank_index }}
+<div class="signal-bank-home">
+<a href="../">← 信号处理教程</a>　<a href="../papers/">全部学校</a>
+<h1>{{ .Title }}</h1>
+<nav class="basics-footlinks"></nav>
+<section class="signal-bank-section"><header><p class="basics-kicker">DIAGRAMS / 图示库</p><h2>先看图，再推导</h2><p>专栏共用一套示意图，覆盖零极点与 ROC、采样频谱、FFT 蝶形、窗函数与双线性映射等；题页按考点自动带上相关图。</p></header><div class="signal-diagram-grid">{{ range $d.diagram_list }}<figure><img src="/images/signal819/diagrams/{{ .id }}.svg" alt="{{ .title }}：{{ .caption }}" width="680" height="{{ .height }}" loading="lazy"><figcaption>{{ .title }}</figcaption></figure>{{ end }}</div></section>
+
+</div>
+{{ end }}
