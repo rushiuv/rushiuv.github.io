@@ -17,7 +17,7 @@
 
 ## 原理与推导
 
-令 \(s=\sigma+j\omega\)，则 
+令 \(s=\sigma+j\omega\)，则
 
 \[
 |z|=e^{\sigma T},\qquad \arg z=\omega T\pmod{2\pi}.

@@ -17,7 +17,7 @@
 
 ## 原理与推导
 
-矩形频响反变换给出 \(h(t)=\sin(\omega_ct)/(\pi t)\)。从负无穷积到现在，并令 \(v=\omega_ct\)，阶跃响应变为 
+矩形频响反变换给出 \(h(t)=\sin(\omega_ct)/(\pi t)\)。从负无穷积到现在，并令 \(v=\omega_ct\)，阶跃响应变为
 
 \[
 s(t)=\frac12+\frac1\pi\int_0^{\omega_ct}\frac{\sin v}{v}dv.

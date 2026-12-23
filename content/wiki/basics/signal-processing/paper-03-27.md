@@ -13,6 +13,8 @@
 
 原波形在 \((-1,1)\) 为 \(-t\)，在 \((1,3)\) 为负一，其余为零，另在 2 处有单位冲激。画 \(x(-2t-1)\)。
 
+![翻转压缩时冲激面积如何改变](/images/signal819/papers/paper-03-27.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>负二起平台</span><span>负一点五加冲激</span><span>负一起上升</span><span>零处回零</span></div>
 
 ## 原理与推导
@@ -21,7 +23,7 @@
 
 ## 结论与核对
 
-另加 
+另加
 
 \[
 \delta(-2t-3)=\tfrac12\delta(t+3/2).

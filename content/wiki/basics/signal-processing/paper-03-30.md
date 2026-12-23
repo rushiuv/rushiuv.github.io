@@ -13,6 +13,8 @@
 
 为 \(h(t)=(3e^{-t}-2e^{-3t})u(t)\) 构造直接型模拟框图。
 
+![两个积分器实现二阶系统](/images/signal819/papers/paper-03-30.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>输入减两路反馈</span><span>积分得第一状态</span><span>再积分得第二状态</span><span>加权求和</span></div>
 
 ## 原理与推导

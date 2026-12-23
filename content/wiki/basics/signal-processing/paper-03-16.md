@@ -17,7 +17,7 @@
 
 ## 原理与推导
 
-取任意整数 \(k\)，逆变换为 
+取任意整数 \(k\)，逆变换为
 
 \[
 x[k]=\frac1{2\pi}\int_{-\pi}^{\pi}X(e^{j\Omega})e^{j\Omega k}d\Omega.

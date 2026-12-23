@@ -25,7 +25,7 @@
 
 ## 结论与核对
 
-由正 z 方向叉乘得 
+由正 z 方向叉乘得
 
 \[
 \mathbf H=\frac{10}\eta(2\sin\theta,\cos\theta,0)\ \mathrm{A/m}

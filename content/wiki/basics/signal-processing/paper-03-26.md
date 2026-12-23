@@ -13,6 +13,8 @@
 
 信号在 \((-1,1)\) 为 \(-t\)，在 \((1,3)\) 为负一，其他处为零，另在 2 有单位冲激。求导并描述图形。
 
+![分段直线求导后的特殊点](/images/signal819/papers/paper-03-26.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>负一处正冲激</span><span>负一平台至一</span><span>二处冲激偶</span><span>三处正冲激</span></div>
 
 ## 原理与推导

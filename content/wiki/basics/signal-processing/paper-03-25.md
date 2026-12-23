@@ -13,6 +13,8 @@
 
 波形在 \((-1,1)\) 为 \(-t\)，在 \((1,3)\) 为 \(-1\)，其余普通部分为零，另有位于 2 的单位冲激。用阶跃、斜坡和冲激表示。
 
+![用斜坡记录斜率变化](/images/signal819/papers/paper-03-25.svg)
+
 <div class="solve-flow" aria-label="推导顺序"><span>负一处起坡</span><span>一处变平</span><span>二处冲激</span><span>三处回零</span></div>
 
 ## 原理与推导
