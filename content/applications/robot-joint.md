@@ -55,6 +55,6 @@
 
 ## 断电后单圈码不变，仍要核圈数解释
 
-[Nikon双编码器执行器资料](https://www.nikon.com/business/intelligent-actuator-units/)提供了外力检测与输出轴全闭环的具体产品例，不能外推为任意两路角度都能测扭矩。先核[单圈与多圈](/wiki/basics/singleturn-multiturn/)和[延迟](/wiki/basics/latency/)，再进入[双编码器预算](/topics/guides/dual-encoder-difference-budget/)。
+[Nikon双编码器执行器资料](https://www.nikon.com/business/intelligent-actuator-units/)提供了外力检测与输出轴全闭环的具体产品例，不能外推为任意两路角度都能测扭矩。先核[单圈与多圈](/wiki/basics/singleturn-multiturn/)和[延迟](/wiki/basics/latency/)，再进入[双编码器预算](/wiki/basics/guides/dual-encoder-difference-budget/)。
 
-自设100:1减速比，若断电期间电机轴转过一整圈，单圈码可回到原值，输出却理想移动0.01圈即3.6°。在台架允许的范围内，用独立输出参考记录断电前后姿态、圈数和首次有效帧；缺少圈数保持证据时，不能按“单圈码相同”恢复旧坐标。依据[位置有效性](/topics/guides/position-validity-state/)区分未就绪与有效输出，并按[配置数据完整性](/topics/guides/calibration-data-integrity/)核重启配置，恢复条件由实际关节行程与机构定义。
+自设100:1减速比，若断电期间电机轴转过一整圈，单圈码可回到原值，输出却理想移动0.01圈即3.6°。在台架允许的范围内，用独立输出参考记录断电前后姿态、圈数和首次有效帧；缺少圈数保持证据时，不能按“单圈码相同”恢复旧坐标。依据[位置有效性](/wiki/basics/guides/position-validity-state/)区分未就绪与有效输出，并按[配置数据完整性](/wiki/basics/guides/calibration-data-integrity/)核重启配置，恢复条件由实际关节行程与机构定义。

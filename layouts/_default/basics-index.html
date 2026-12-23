@@ -25,6 +25,13 @@
 .study .basics-card{display:block;min-height:0;background:none;border:none;border-radius:0;box-shadow:none;padding:7px 10px;font-size:15px;line-height:1.6;margin:0 0 4px}
 .study summary:hover,.study .basics-card:hover,.study .row a:hover{color:#165e90;background:#f2f6fa}
 @media(max-width:850px){.study .courses,.study .terms{grid-template-columns:1fr}.study .courses{gap:10px}.study .courses a{padding:14px 16px;grid-template-columns:38px 1fr auto;gap:3px 10px}.study .courses svg{grid-area:1/1/3/2;width:35px}.study .courses p{grid-column:2/-1;font-size:14px}.study .go{grid-area:1/3;font-size:0}.study .go:after{content:"→";font-size:18px}.study .courses strong{font-size:18px}.study{padding:18px 0 40px}.study .row{margin:20px 0 10px}.study summary{padding:14px 0;gap:8px}.study summary span{font-size:13px}}
+
+.study .practice{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.study .practice a{display:flex;align-items:center;justify-content:space-between;background:#ffffffc9;border:1px solid #dce3e7;border-radius:10px;padding:13px 15px;font-size:16px}
+.study .practice a:hover,.study .practice a:focus-visible{border-color:#225f88;color:#225f88}
+.study .practice span{color:#225f88}
+@media(max-width:850px){.study .practice{grid-template-columns:repeat(2,1fr);gap:8px}.study .practice a{font-size:14px;padding:12px 8px}}
+@media(max-width:350px){.study .practice span{display:none}}
 </style>
 <div class="study">
 <h1>基础知识</h1>
@@ -56,6 +63,12 @@
 </details>
 {{ end }}
 </div>
+<div class="row"><h2><a style="color:inherit;font-size:inherit" href="guides/">工程实践</a></h2><a href="guides/#methods">全部方法与算例 →</a></div>
+<nav class="practice" aria-label="按工程问题查找">
+{{ range site.Data.topic_paths.tracks }}
+<a href="guides/#{{ .id }}">{{ .title }}<span aria-hidden="true">→</span></a>
+{{ end }}
+</nav>
 </div>
 <script>
 function openBasicGroup(){

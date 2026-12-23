@@ -38,7 +38,7 @@ RESOLUTE RL负责沿绝对码尺读取直线位置。纳米输出格式、周期
 
 ## 接入与验证
 
-先按码尺与安装方式确定间隙、热基准和长度条件，再核输出协议。原厂不同页面列出的最高速度、最低分辨率及特殊版本不能自动组合成一套同时保证值。参见[标尺热安装](/topics/guides/linear-scale-thermal/)与[直线电机](/applications/linear-motor/)。
+先按码尺与安装方式确定间隙、热基准和长度条件，再核输出协议。原厂不同页面列出的最高速度、最低分辨率及特殊版本不能自动组合成一套同时保证值。参见[标尺热安装](/wiki/basics/guides/linear-scale-thermal/)与[直线电机](/applications/linear-motor/)。
 
 ## 官方资料
 

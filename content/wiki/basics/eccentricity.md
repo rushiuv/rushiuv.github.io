@@ -48,4 +48,4 @@
 
 ## 同一个偏心量，在不同半径代价不同
 
-仅在圆形刻线几何的小偏心近似下，自设e=0.01mm、R=20mm，幅值约\(e/R=0.0005\)rad，即103角秒；半径增至40mm约减半。[Renishaw旋转编码器精度说明](https://www.renishaw.com/en/the-accuracy-of-rotary-encoders--47130)将偏心与系统安装联系起来，不能据此推导任意轴端磁体的误差。实际测点需同时留径向跳动和参考角差，并按[安装变量](/wiki/basics/mounting/)区分固定偏移。进入[双读头谐波预算](/topics/guides/multihead-harmonics/)前，还须确认同轴同步；[减速器](/applications/gearbox/)负载变形另立工况。
+仅在圆形刻线几何的小偏心近似下，自设e=0.01mm、R=20mm，幅值约\(e/R=0.0005\)rad，即103角秒；半径增至40mm约减半。[Renishaw旋转编码器精度说明](https://www.renishaw.com/en/the-accuracy-of-rotary-encoders--47130)将偏心与系统安装联系起来，不能据此推导任意轴端磁体的误差。实际测点需同时留径向跳动和参考角差，并按[安装变量](/wiki/basics/mounting/)区分固定偏移。进入[双读头谐波预算](/wiki/basics/guides/multihead-harmonics/)前，还须确认同轴同步；[减速器](/applications/gearbox/)负载变形另立工况。

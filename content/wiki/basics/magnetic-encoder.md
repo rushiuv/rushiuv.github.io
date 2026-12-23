@@ -60,4 +60,4 @@
 
 ## 加强磁场之前，先检查方向误差
 
-自设目标场沿x为20mT，另叠加恒定y向1mT，当前位置方向偏转为\(\arctan(1/20)=2.86^\circ\)。这是单一角度的向量算例，不能当整圈误差上限。目标场增至40mT时同点偏转约1.43°，但仍须满足器件场强与磁路条件。[TDK日文产品说明](https://product.tdk.com/ja/products/sensor/angle/tmr-angle/index.html)将外乱磁场列为需处理的问题，并未承诺材料天然免疫外场。结合[安装关系](/wiki/basics/mounting/)与[坐标检查](/topics/guides/magnetic-field-coordinates/)，在[无刷电机](/applications/brushless-dc-motor/)样机上同步记录通电与断电场轨迹。
+自设目标场沿x为20mT，另叠加恒定y向1mT，当前位置方向偏转为\(\arctan(1/20)=2.86^\circ\)。这是单一角度的向量算例，不能当整圈误差上限。目标场增至40mT时同点偏转约1.43°，但仍须满足器件场强与磁路条件。[TDK日文产品说明](https://product.tdk.com/ja/products/sensor/angle/tmr-angle/index.html)将外乱磁场列为需处理的问题，并未承诺材料天然免疫外场。结合[安装关系](/wiki/basics/mounting/)与[坐标检查](/wiki/basics/guides/magnetic-field-coordinates/)，在[无刷电机](/applications/brushless-dc-motor/)样机上同步记录通电与断电场轨迹。

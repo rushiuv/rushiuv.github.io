@@ -48,4 +48,4 @@
 
 ## 互质不等于差相位只转一圈
 
-自设两轨7与4周期，完整相位组合一圈内唯一，但差相位为\(\operatorname{wrap}(3u)\)，在u=0、1/3、2/3相同。因此“互质即可直接用相位差当机械角”是反例；8与6则连完整组合也每半圈重复。以上只讨论理想相位且零点方向已确定，实际还要量判区裕量。[iC-MN原厂页](https://www.ichaus.de/product/ic-mn/)给出多轨Nonius解算器件入口。沿[绝对位置范围](/wiki/basics/absolute-incremental/)和[唯一性推导](/topics/guides/vernier-uniqueness/)核对后，再定义[减速器](/applications/gearbox/)的断电移动测试。
+自设两轨7与4周期，完整相位组合一圈内唯一，但差相位为\(\operatorname{wrap}(3u)\)，在u=0、1/3、2/3相同。因此“互质即可直接用相位差当机械角”是反例；8与6则连完整组合也每半圈重复。以上只讨论理想相位且零点方向已确定，实际还要量判区裕量。[iC-MN原厂页](https://www.ichaus.de/product/ic-mn/)给出多轨Nonius解算器件入口。沿[绝对位置范围](/wiki/basics/absolute-incremental/)和[唯一性推导](/wiki/basics/guides/vernier-uniqueness/)核对后，再定义[减速器](/applications/gearbox/)的断电移动测试。

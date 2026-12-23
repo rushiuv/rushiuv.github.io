@@ -62,6 +62,6 @@ q=\frac{360^\circ}{2^N}
 
 ## 把刻度和检验方法分开
 
-合成设16位输出步距为1/65536圈，即0.005493°，但整圈误差峰值仍为0.2°；把输出改成20位，只让台阶变细，不会使这条误差曲线缩小。先用独立参考扫描整圈，再固定位置测波动。[海德汉德文测量准确度说明](https://content.heidenhain.de/presentation/LMG/de/index/N10D9F/N10D9F.html)把刻线、扫描和处理电子学分开讨论。对照[量化推导](/topics/guides/atan2-quantization/)与[整圈非线性](/wiki/basics/inl/)，才能知道升级位数有没有碰到当前瓶颈。
+合成设16位输出步距为1/65536圈，即0.005493°，但整圈误差峰值仍为0.2°；把输出改成20位，只让台阶变细，不会使这条误差曲线缩小。先用独立参考扫描整圈，再固定位置测波动。[海德汉德文测量准确度说明](https://content.heidenhain.de/presentation/LMG/de/index/N10D9F/N10D9F.html)把刻线、扫描和处理电子学分开讨论。对照[量化推导](/wiki/basics/guides/atan2-quantization/)与[整圈非线性](/wiki/basics/inl/)，才能知道升级位数有没有碰到当前瓶颈。
 
 比较两档输出时保持磁体、参考和带宽不变，才有条件把变化归给数字刻度。

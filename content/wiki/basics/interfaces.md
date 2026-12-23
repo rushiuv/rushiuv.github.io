@@ -61,6 +61,6 @@ CRC检查规定比特范围内的数据是否满足校验关系，用于发现�
 
 ## 连接成功后，还要配对采样事件
 
-串行帧能解码，不代表两路位置属于同一刻。[MLX90382原厂手册](https://www.melexis.com/-/media/files/documents/datasheets/mlx90382-datasheet-melexis.pdf)单独提供多器件同步读取能力，不能由“都支持SPI”推断同步。合成设两路有效时刻差3µs，在50圈/秒下便混入0.00015圈，即0.054°运动量。接入[机器人关节](/applications/robot-joint/)前，应把锁存、返回与使用时刻逐一标注，再用[采样时间约定](/topics/guides/sample-time-contract/)判定该角差是否可用。
+串行帧能解码，不代表两路位置属于同一刻。[MLX90382原厂手册](https://www.melexis.com/-/media/files/documents/datasheets/mlx90382-datasheet-melexis.pdf)单独提供多器件同步读取能力，不能由“都支持SPI”推断同步。合成设两路有效时刻差3µs，在50圈/秒下便混入0.00015圈，即0.054°运动量。接入[机器人关节](/applications/robot-joint/)前，应把锁存、返回与使用时刻逐一标注，再用[采样时间约定](/wiki/basics/guides/sample-time-contract/)判定该角差是否可用。
 
 建议在逻辑分析仪记录中给两路锁存事件分别编号，避免只凭接收缓冲区顺序配对。

@@ -49,6 +49,6 @@
 
 ## 确认校准改了信号，还是改了角度映射
 
-[MLX90382手册第21页](https://www.melexis.com/-/media/files/documents/datasheets/mlx90382-datasheet-melexis.pdf#page=21)分别描述I/Q相对灵敏度、正交度自校准和16点线性化，不能合成一项“自动消除所有误差”。合成设信号相位为u+0.001sin(2πu)，轨迹即使完全成圆，机械角仍有最大0.36°偏差。验收要保留校准前后的独立参考残差，并在重启后复测；[校准证据](/topics/guides/calibration-evidence/)解释为何圆形轨迹不是[INL](/wiki/basics/inl/)合格证明。
+[MLX90382手册第21页](https://www.melexis.com/-/media/files/documents/datasheets/mlx90382-datasheet-melexis.pdf#page=21)分别描述I/Q相对灵敏度、正交度自校准和16点线性化，不能合成一项“自动消除所有误差”。合成设信号相位为u+0.001sin(2πu)，轨迹即使完全成圆，机械角仍有最大0.36°偏差。验收要保留校准前后的独立参考残差，并在重启后复测；[校准证据](/wiki/basics/guides/calibration-evidence/)解释为何圆形轨迹不是[INL](/wiki/basics/inl/)合格证明。
 
 如果机械运动覆盖不到手册要求的区域，先核对适用条件，不能由完成标志推断全圈已经校准。

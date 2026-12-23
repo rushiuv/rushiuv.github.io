@@ -60,4 +60,4 @@
 
 ## 把一次安装扫描变成可比记录
 
-自设一套轴端样机，保持同一磁体与PCB，分别在标称气隙及轴向增加0.2mm时采整圈；每组同时存参考角、两路原始信号和幅值范围。0.2mm只是试验步长，不能当容差结论。若均值场强仍合格而角误差增大，应继续检查分量轨迹，不能仅凭“有磁场”放行。[ADI的特定AMR布置研究](https://www.analog.com/en/resources/app-notes/an-1314.html)同样把磁体和偏移条件一起给出。先按[偏心分类](/wiki/basics/eccentricity/)明确变量，再用[几何预算](/topics/guides/eccentricity-budget/)安排测点；[机器人关节](/applications/robot-joint/)还应覆盖实际轴承负载。
+自设一套轴端样机，保持同一磁体与PCB，分别在标称气隙及轴向增加0.2mm时采整圈；每组同时存参考角、两路原始信号和幅值范围。0.2mm只是试验步长，不能当容差结论。若均值场强仍合格而角误差增大，应继续检查分量轨迹，不能仅凭“有磁场”放行。[ADI的特定AMR布置研究](https://www.analog.com/en/resources/app-notes/an-1314.html)同样把磁体和偏移条件一起给出。先按[偏心分类](/wiki/basics/eccentricity/)明确变量，再用[几何预算](/wiki/basics/guides/eccentricity-budget/)安排测点；[机器人关节](/applications/robot-joint/)还应覆盖实际轴承负载。

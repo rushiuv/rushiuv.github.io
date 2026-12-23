@@ -47,6 +47,6 @@
 
 ## 流水返回要先编号再计算年龄
 
-[AS5047P手册正文12—13页](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf#page=14)说明读操作快照与后续返回关系。合成安排两次片选上升沿相差3µs，第二帧结束即使用，则已知寄存器年龄约3µs；若每100µs只读一帧，这一段便可能是100µs。这里两数是主控计划，不是器件最小时序规格。记录命令地址、片选和返回值编号，按[SPI数据年龄](/topics/guides/spi-data-age/)逐帧配对，再与[延迟](/wiki/basics/latency/)预算相接。
+[AS5047P手册正文12—13页](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf#page=14)说明读操作快照与后续返回关系。合成安排两次片选上升沿相差3µs，第二帧结束即使用，则已知寄存器年龄约3µs；若每100µs只读一帧，这一段便可能是100µs。这里两数是主控计划，不是器件最小时序规格。记录命令地址、片选和返回值编号，按[SPI数据年龄](/wiki/basics/guides/spi-data-age/)逐帧配对，再与[延迟](/wiki/basics/latency/)预算相接。
 
 验证时改变任务负载，观察快照到实际使用的最长间隔，而不是只测空闲系统。

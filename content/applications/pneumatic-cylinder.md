@@ -51,4 +51,4 @@
 
 [Festo SDBT-MSX说明](https://press.festo.com/en-gb/industry-segments/first-programmable-proximity-switch)列出可设切换窗口；窗口属于该产品功能，不能当所有气缸开关的重复精度。结合[动作与释放阈值](/wiki/basics/bop-brp/)及[安装关系](/wiki/basics/mounting/)，先区分触发边界和机械端点。
 
-在受控慢速伸缩中，用独立位移尺记录亮灯、熄灯位置，并保持压力和负载。自设一次伸出在98mm亮灯、缩回在97mm熄灯，1mm差值只是这次观测的方向相关切换间隔，不能直接叫重复定位误差；须在同一接近条件重复后比较散布。按[参数条件核对](/topics/guides/parameter-conditions/)写清读头位置和缸筒版本；若连续位移用于求速度，再按[速度差分噪声](/topics/guides/velocity-noise/)选采样间隔，避免把触发跳变解释成真实速度尖峰。
+在受控慢速伸缩中，用独立位移尺记录亮灯、熄灯位置，并保持压力和负载。自设一次伸出在98mm亮灯、缩回在97mm熄灯，1mm差值只是这次观测的方向相关切换间隔，不能直接叫重复定位误差；须在同一接近条件重复后比较散布。按[参数条件核对](/wiki/basics/guides/parameter-conditions/)写清读头位置和缸筒版本；若连续位移用于求速度，再按[速度差分噪声](/wiki/basics/guides/velocity-noise/)选采样间隔，避免把触发跳变解释成真实速度尖峰。

@@ -47,4 +47,4 @@ CRC把规定比特序列按既定多项式计算成校验值，接收端重新�
 
 ## 把状态位纳入真实测试向量
 
-[BiSS AN3 Rev E3](https://biss-interface.com/wp-content/uploads/2025/07/BiSS_AN3_appnote_E3en.pdf)指出典型过程数据CRC覆盖数据通道中的传感器值、状态及生命计数，且发送前取反。只校验位置字段，会把不同的受保护消息当成相同输入。调试时先保存一帧原始比特，再分别翻转状态位与位置位，确认接收器确实拒收；不要用“收到六位校验”代替算法验证。[时间约定](/topics/guides/sample-time-contract/)还要检查重试后数据是否过旧，[配置完整性](/topics/guides/calibration-data-integrity/)则处理保存过程的另一类损坏。
+[BiSS AN3 Rev E3](https://biss-interface.com/wp-content/uploads/2025/07/BiSS_AN3_appnote_E3en.pdf)指出典型过程数据CRC覆盖数据通道中的传感器值、状态及生命计数，且发送前取反。只校验位置字段，会把不同的受保护消息当成相同输入。调试时先保存一帧原始比特，再分别翻转状态位与位置位，确认接收器确实拒收；不要用“收到六位校验”代替算法验证。[时间约定](/wiki/basics/guides/sample-time-contract/)还要检查重试后数据是否过旧，[配置完整性](/wiki/basics/guides/calibration-data-integrity/)则处理保存过程的另一类损坏。

@@ -57,6 +57,6 @@ Z常见为每机械圈一次，但也存在可配置周期、门控和相位。�
 
 ## 应答频率与机械转速同时验算
 
-[欧姆龙日文选型表](https://www.fa.omron.co.jp/product/selection/34/func_spec.html)将分辨率、最高应答频率和允许最高转速分列；其中任一项合格都不能替代其余项。合成设1000周期/圈、应答上限100kHz，电信号容量对应6000rpm；x4接收端此时需处理400000边沿/秒。应先用慢速整圈核对计数，再提高速度查是否欠计。[速率预算](/topics/guides/rate-budget/)区分三种频率；[闭环步进](/applications/closed-loop-stepper/)还须把计数方向与控制坐标一致。
+[欧姆龙日文选型表](https://www.fa.omron.co.jp/product/selection/34/func_spec.html)将分辨率、最高应答频率和允许最高转速分列；其中任一项合格都不能替代其余项。合成设1000周期/圈、应答上限100kHz，电信号容量对应6000rpm；x4接收端此时需处理400000边沿/秒。应先用慢速整圈核对计数，再提高速度查是否欠计。[速率预算](/wiki/basics/guides/rate-budget/)区分三种频率；[闭环步进](/applications/closed-loop-stepper/)还须把计数方向与控制坐标一致。
 
 若达到机械允许转速前便开始丢边沿，继续提高输出分辨率会使容量缺口更大。

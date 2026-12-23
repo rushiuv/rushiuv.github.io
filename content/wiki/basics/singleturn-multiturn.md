@@ -60,4 +60,4 @@
 
 ## 验收要包含无主电源时的运动
 
-[POSITAL德文Wiegand说明](https://www.posital.com/media/posital_media/documents/flyer_wiegand_sensor/flyer_Wiegand-Sensors_de.pdf)介绍Wiegand脉冲用于信号及能量采集，并用于免电池多圈；这不等于任意存储器都会自行计圈。可做合成验收动作：记录12.25圈，切主电源后再正转两圈，恢复后检查是否为14.25圈，同时测试产品规定的反转边界。若仍回到12.25圈，最多说明读到了旧值，尚未证明断电期间正确计圈。结合[配置完整性](/topics/guides/calibration-data-integrity/)及[减速器坐标](/applications/gearbox/)分别验证记录、计圈与传动换算。
+[POSITAL德文Wiegand说明](https://www.posital.com/media/posital_media/documents/flyer_wiegand_sensor/flyer_Wiegand-Sensors_de.pdf)介绍Wiegand脉冲用于信号及能量采集，并用于免电池多圈；这不等于任意存储器都会自行计圈。可做合成验收动作：记录12.25圈，切主电源后再正转两圈，恢复后检查是否为14.25圈，同时测试产品规定的反转边界。若仍回到12.25圈，最多说明读到了旧值，尚未证明断电期间正确计圈。结合[配置完整性](/wiki/basics/guides/calibration-data-integrity/)及[减速器坐标](/applications/gearbox/)分别验证记录、计圈与传动换算。

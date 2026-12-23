@@ -42,7 +42,7 @@ product_image_caption: 原厂为该订货配置展示的产品图
 
 ## 接入与验证
 
-此型号页面明确是Lab Sample，不能作为既成量产替换推荐。恢复位置还应验证断电移动、反转、上电首帧、Preset和圈数边界。先读[免电池多圈的状态边界](/topics/guides/batteryless-multiturn/)，再将应用所需配置与量产供货状态向原厂逐项确认。
+此型号页面明确是Lab Sample，不能作为既成量产替换推荐。恢复位置还应验证断电移动、反转、上电首帧、Preset和圈数边界。先读[免电池多圈的状态边界](/wiki/basics/guides/batteryless-multiturn/)，再将应用所需配置与量产供货状态向原厂逐项确认。
 
 ## 官方资料
 

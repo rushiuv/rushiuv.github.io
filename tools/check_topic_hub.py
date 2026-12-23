@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 root = Path(__file__).resolve().parents[1]
 build = Path(sys.argv[1])
 tracks = json.loads((root / "data/topic_paths.json").read_text())["tracks"]
-html = BeautifulSoup((build / "topics/index.html").read_text(), "html.parser")
+html = BeautifulSoup((build / "wiki/basics/guides/index.html").read_text(), "html.parser")
 assert len(html.select("h1")) == 1
 assert len(tracks) == len(html.select(".topic-dossier")) == 6
 assert len(html.select(".topic-reading-path li")) == 12

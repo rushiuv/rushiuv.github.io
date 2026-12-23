@@ -18,7 +18,7 @@ related_models:
 
 [SMD-01B](/models/smd-01b/)把LED和带PD阵列的OEIC放在一个封装内，输出模拟A/B信号；SMD-04B、SME-08A/B和SM3414B属于其他输出/配置路线，不能从一款的周期、电源和插值方式推给整个系列。原厂日文选型表同时列线性与旋转的应用示例，码尺形态仍需匹配。
 
-阅读时先看[光学信号形成](/topics/guides/optical-signal-chain/)，再看[周期与细分](/topics/guides/rate-budget/)。小封装不等于所有机械安装误差已被芯片消除；产品页的“易安装”也不能替代配套码尺条件。
+阅读时先看[光学信号形成](/wiki/basics/guides/optical-signal-chain/)，再看[周期与细分](/wiki/basics/guides/rate-budget/)。小封装不等于所有机械安装误差已被芯片消除；产品页的“易安装”也不能替代配套码尺条件。
 
 ## 官方资料
 

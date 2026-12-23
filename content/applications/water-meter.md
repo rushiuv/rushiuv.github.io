@@ -31,7 +31,7 @@
 
 [DRV5032](https://www.ti.com/product/DRV5032)和[Allegro A1171](https://www.allegromicro.com/en/products/sense/switches-and-latches/switches/a1171)是可审查的霍尔磁事件候选，采样、极性和阈值按具体版本核对。[KTM1301](/models/ktm1301/)采用TMR开关路线，50Hz与5000Hz等版本不能混用功耗和计数结论；[KTH4622原厂页](https://www.conntek.com.cn/html/web/product/switchPositionDetectionChip/highsensitive2Dhallswitch/index.html)提供二维速度与方向路线，也不直接输出多少升。
 
-休眠采样降低平均电流，却会留下两次观测之间的空窗。自设磁场越过动作阈值仅持续6ms、理想采样间隔50ms，即使平均事件频率很低，也可能整段错过。这是观测时序算例，不是某型号漏计率。应在最大流量、最差气隙和最小磁有效宽度下量波形，参见[速率预算](/topics/guides/rate-budget/)。
+休眠采样降低平均电流，却会留下两次观测之间的空窗。自设磁场越过动作阈值仅持续6ms、理想采样间隔50ms，即使平均事件频率很低，也可能整段错过。这是观测时序算例，不是某型号漏计率。应在最大流量、最差气隙和最小磁有效宽度下量波形，参见[速率预算](/wiki/basics/guides/rate-budget/)。
 
 ## 磁极、边沿与累计量不能混着计数
 

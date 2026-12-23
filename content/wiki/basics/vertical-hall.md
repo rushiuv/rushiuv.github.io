@@ -46,4 +46,4 @@ Infineon TLE4966V 的公开说明给出了一个具体例子：两片垂直霍�
 
 ## 封装转向之后，正负号也要重测
 
-自设器件敏感轴沿板内x方向，磁场仅沿全局x；若PCB在平面内转90°，同一磁场对新敏感轴的理想投影变为零，而非原幅值。[Infineon TLE4966V原厂说明](https://www.infineon.com/dgdl/Infineon-Hall_Switches_TLE4966V-PB-v1.0-en.pdf.PDF?fileId=db3a3043429a38690142c312e8272ca0)限定的是具体面内双霍尔路线。装板后应先用已知极性磁场核轴向和边沿先后，再测反转。与[三轴霍尔](/wiki/basics/3d-hall/)区分，并按[磁场坐标](/topics/guides/magnetic-field-coordinates/)记录方向；[水表](/applications/water-meter/)低速往返不能只统计总脉冲。
+自设器件敏感轴沿板内x方向，磁场仅沿全局x；若PCB在平面内转90°，同一磁场对新敏感轴的理想投影变为零，而非原幅值。[Infineon TLE4966V原厂说明](https://www.infineon.com/dgdl/Infineon-Hall_Switches_TLE4966V-PB-v1.0-en.pdf.PDF?fileId=db3a3043429a38690142c312e8272ca0)限定的是具体面内双霍尔路线。装板后应先用已知极性磁场核轴向和边沿先后，再测反转。与[三轴霍尔](/wiki/basics/3d-hall/)区分，并按[磁场坐标](/wiki/basics/guides/magnetic-field-coordinates/)记录方向；[水表](/applications/water-meter/)低速往返不能只统计总脉冲。

@@ -63,4 +63,4 @@ KTM5200与KTM5900增加了AMR、TMR两类磁反馈候选，不是仅按标称位
 
 [欧姆龙日文技术解说](https://www.fa.omron.co.jp/guide/technicalguide/14/186/index.html)按检测器安装位置区分半闭环与全闭环。排查“驱动器显示到位，工件却未到位”时，同时记录电机反馈和末端独立量具，先分清[分辨率与准确度](/wiki/basics/resolution-accuracy/)及[数据延迟](/wiki/basics/latency/)。
 
-设丝杆导程5mm/圈，电机端剩余偏差0.002圈，理想对应10µm；这是自设换算，不包含丝杆、联轴器与安装误差。若末端偏差超过项目预算而电机端已收敛，先检查两测点间的传动关系；运动中偏差随速度增大，再按[采样时间约定](/topics/guides/sample-time-contract/)与[动态延迟测试](/topics/guides/dynamic-latency-test/)分离时间项。判据须以末端任务及参考不确定度制定，不能用驱动器到位位代替。
+设丝杆导程5mm/圈，电机端剩余偏差0.002圈，理想对应10µm；这是自设换算，不包含丝杆、联轴器与安装误差。若末端偏差超过项目预算而电机端已收敛，先检查两测点间的传动关系；运动中偏差随速度增大，再按[采样时间约定](/wiki/basics/guides/sample-time-contract/)与[动态延迟测试](/wiki/basics/guides/dynamic-latency-test/)分离时间项。判据须以末端任务及参考不确定度制定，不能用驱动器到位位代替。

@@ -60,4 +60,4 @@
 
 ## 插值之前先确认前端没有削顶
 
-自设TIA的线性输出范围0.2至3.1V，偏置2.5V、反馈100kΩ，光电流20±2µA对应0.3至0.7V；光照加倍便要求负电压，已超出假定范围。数字位数再多也恢复不了此前削顶的波形。[TI光电TIA设计资料](https://www.ti.com/lit/an/sboa324a/sboa324a.pdf)用于核增益、偏置与稳定性，数值并非其中器件指标。与[分辨率](/wiki/basics/resolution-accuracy/)分开检查，沿[光学信号链](/topics/guides/optical-signal-chain/)逐级留波形；[直线电机](/applications/linear-motor/)还要在实际污染和间隙下复测。
+自设TIA的线性输出范围0.2至3.1V，偏置2.5V、反馈100kΩ，光电流20±2µA对应0.3至0.7V；光照加倍便要求负电压，已超出假定范围。数字位数再多也恢复不了此前削顶的波形。[TI光电TIA设计资料](https://www.ti.com/lit/an/sboa324a/sboa324a.pdf)用于核增益、偏置与稳定性，数值并非其中器件指标。与[分辨率](/wiki/basics/resolution-accuracy/)分开检查，沿[光学信号链](/wiki/basics/guides/optical-signal-chain/)逐级留波形；[直线电机](/applications/linear-motor/)还要在实际污染和间隙下复测。

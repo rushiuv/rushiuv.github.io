@@ -11,7 +11,7 @@ const fs=require('fs');
  for(const width of [1440,360]){
   await page.setViewportSize({width,height:1000});
   for(const slug of [''].concat(data.items.map(x=>x.slug))){
-   const route=slug?'/topics/guides/'+slug+'/':'/topics/';
+   const route=slug?'/wiki/basics/guides/'+slug+'/':'/wiki/basics/guides/';
    await page.goto(base+route,{waitUntil:'networkidle'});
    const result=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,math:[...document.querySelectorAll('.content math')].map(x=>({width:x.getBoundingClientRect().width,display:getComputedStyle(x).display})),font:getComputedStyle(document.querySelector('.content')).fontSize}));
    if(result.scroll>width+1)throw Error('page overflow '+width+' '+slug+' '+result.scroll);
@@ -22,7 +22,7 @@ const fs=require('fs');
   }
   for(const route of extraRoutes){await page.goto(base+route,{waitUntil:'networkidle'});const res=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length}));if(res.scroll>width+1||res.h1!==1)throw Error('extended layout '+width+' '+route+' '+JSON.stringify(res));checks.push({width,route,...res});}
  }
- await page.goto(base+'/topics/guides/measurement-tools/',{waitUntil:'networkidle'});
+ await page.goto(base+'/wiki/basics/guides/measurement-tools/',{waitUntil:'networkidle'});
  const text=async id=>page.locator('#'+id+' output').innerText();
  let s=await text('frequency-tool');if(!s.includes('409,600')||!s.includes('102,400'))throw Error('frequency defaults '+s);
  s=await text('latency-tool');if(!s.includes('2.52')||!s.includes('0.36'))throw Error('latency defaults '+s);

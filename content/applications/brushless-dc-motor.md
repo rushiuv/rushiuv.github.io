@@ -46,4 +46,4 @@
 
 先用驱动器批准的限流流程确认[UVW相序](/wiki/basics/uvw/)、极对数、电零位和转向，再做静止启动、低速加载、反转及快速加减速。记录独立机械位置、三路状态或角度、相电流和故障状态。
 
-最大相电流、温升、轴材与电机漏磁都可能改变实际磁场；空载断电读数准确不足以代表这些工况。按[磁场坐标核对](/topics/guides/magnetic-field-coordinates/)检查敏感分量，再按[采样时间约定](/topics/guides/sample-time-contract/)核对数据时刻。换相位置可用之后，才有依据评价转矩波动与效率。
+最大相电流、温升、轴材与电机漏磁都可能改变实际磁场；空载断电读数准确不足以代表这些工况。按[磁场坐标核对](/wiki/basics/guides/magnetic-field-coordinates/)检查敏感分量，再按[采样时间约定](/wiki/basics/guides/sample-time-contract/)核对数据时刻。换相位置可用之后，才有依据评价转矩波动与效率。

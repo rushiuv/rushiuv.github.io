@@ -51,7 +51,7 @@
 {{ end }}
 {{ else if .Params.topic_guide }}
 <section class="topic-guide" aria-labelledby="topic-guide-title">
-  <header class="topic-guide-head"><a class="topic-back" href="{{ "topics/" | relURL }}">技术专题 /</a><h1 id="topic-guide-title">{{ .Title }}</h1><p class="topic-guide-deck">{{ .Description }}</p><div class="topic-guide-meta"><span>主题导读</span><span>{{ len .Pages }} 篇相关文章</span><a href="#related-posts">直接阅读文章 ↓</a></div></header>
+  <header class="topic-guide-head"><a class="topic-back" href="{{ "wiki/basics/guides/" | relURL }}">工程实践 /</a><h1 id="topic-guide-title">{{ .Title }}</h1><p class="topic-guide-deck">{{ .Description }}</p><div class="topic-guide-meta"><span>主题导读</span><span>{{ len .Pages }} 篇相关文章</span><a href="#related-posts">直接阅读文章 ↓</a></div></header>
   {{ if eq $pager.PageNumber 1 }}
   <div class="topic-guide-grid"><article class="content topic-guide-body">{{ .Content }}</article><aside class="topic-guide-aside"><h2>相关主题</h2>{{ partial "topic-basic-link.html" . }}{{ range $name := .Params.related_topics }}{{ range site.Taxonomies.tags.ByCount }}{{ if eq .Page.LinkTitle $name }}<a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span>↗</span></a>{{ end }}{{ end }}{{ end }}<p>具体器件参数，请继续查对应型号与官方资料。</p><a class="topic-library-link" href="{{ "wiki/" | relURL }}">进入型号与公司资料库 →</a></aside></div>
   {{ else }}

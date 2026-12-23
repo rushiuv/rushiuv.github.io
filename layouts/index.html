@@ -36,11 +36,11 @@
 
 
 <nav class="home-paths" aria-label="资料阅读入口">
-  <a href="{{ "wiki/basics/" | relURL }}"><span class="home-path-num">01 / 从概念开始</span>{{ partial "path-icon.html" "basics" }}<h2>编码器基础知识 <b>↗</b></h2><p>{{ len (site.GetPage "/wiki/basics").RegularPages }} 个词条，读懂原理、参数与接口。</p></a>
+  <a href="{{ "wiki/basics/" | relURL }}"><span class="home-path-num">01 / 从概念开始</span>{{ partial "path-icon.html" "basics" }}<h2>基础知识 <b>↗</b></h2><p>{{ len (site.GetPage "/wiki/basics").RegularPages }} 个词条，读懂原理、参数与接口。</p></a>
   <a href="{{ "wiki/" | relURL }}"><span class="home-path-num">02 / 从器件开始</span>{{ partial "path-icon.html" "model" }}<h2>型号与官方资料 <b>↗</b></h2><p>找具体芯片、核心性能和数据手册。</p></a>
-  <a href="{{ "topics/" | relURL }}"><span class="home-path-num">03 / 从问题开始</span>{{ partial "path-icon.html" "topic" }}<h2>技术专题与应用 <b>↗</b></h2><p>沿着磁路、校准与伺服反馈继续深入。</p></a>
+  <a href="{{ "wiki/basics/guides/" | relURL }}"><span class="home-path-num">03 / 从问题开始</span>{{ partial "path-icon.html" "topic" }}<h2>工程实践 <b>↗</b></h2><p>沿着磁路、校准与伺服反馈继续深入。</p></a>
 </nav>
-<aside class="guide-banner"><span class="home-guide-seal">{{ partial "home-mark.html" "calibration" }}</span><div><h2>从看懂参数，到做出一次验证</h2><p>技术专题提供计算、测点、失败分支与可下载记录表。</p></div><a class="btn" href="{{ "topics/" | relURL }}#methods">按问题开始 →</a></aside>
+<aside class="guide-banner"><span class="home-guide-seal">{{ partial "home-mark.html" "calibration" }}</span><div><h2>从看懂参数，到做出一次验证</h2><p>工程实践提供计算、测点、失败分支与可下载记录表。</p></div><a class="btn" href="{{ "wiki/basics/guides/" | relURL }}#methods">按问题开始 →</a></aside>
 
 <section class="home-section home-applications" aria-labelledby="home-applications-title">
   <header class="home-section-head"><div><p class="home-overline">APPLICATIONS / 从场景出发</p><h2 id="home-applications-title">芯片放进系统，先要回答什么？</h2></div><a href="{{ "applications/" | relURL }}">全部应用 <span>↗</span></a></header>
@@ -48,7 +48,7 @@
 </section>
 
 <section class="home-section" id="topics">
-  <header class="home-section-head"><div><p class="home-overline">EXPLORE / 技术方向</p><h2>你正在研究什么？</h2></div><a href="{{ "topics/" | relURL }}">全部专题 <span>↗</span></a></header>
+  <header class="home-section-head"><div><p class="home-overline">EXPLORE / 技术方向</p><h2>你正在研究什么？</h2></div><a href="{{ "wiki/basics/guides/" | relURL }}">工程实践 <span>↗</span></a></header>
   {{ partial "foc-entry.html" . }}
   <div class="home-topics">{{ range site.Data.portal.topics }}{{ $item := . }}{{ range site.Taxonomies.tags.ByCount }}{{ if eq .Page.LinkTitle $item.tag }}<a class="home-topic" href="{{ .Page.RelPermalink }}">{{ $topicArt := index (dict "磁编码器" "magnetic" "电感编码器" "inductive" "光电编码器" "optical" "编码器接口" "interface" "非线性校准" "calibration" "机器人关节" "robot") $item.tag }}<span class="home-topic-visual"><img src="{{ printf "images/editorial/topic-%s-20261025.webp" $topicArt | relURL }}" width="1254" height="1254" loading="lazy" decoding="async" alt="{{ $item.title }}主题插画"><span class="home-topic-number">{{ $item.number }}</span></span><div><h3>{{ $item.title }} <b>↗</b></h3><p>{{ $item.desc }}</p><span class="home-topic-meta">{{ .Count }} 篇文章 <i>·</i> {{ $item.short }}</span></div></a>{{ end }}{{ end }}{{ end }}</div>
 </section>

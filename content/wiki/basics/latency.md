@@ -61,6 +61,6 @@
 
 ## 把使用时刻也标到图上
 
-合成设一帧对应的寄存器快照比控制使用早100µs，转速50圈/秒，则这段运动为0.005圈，即1.8°。[AS5047P手册](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf#page=14)说明读操作的流水返回；它并未把SPI快照沿定义成模拟采样沿。实测应同时记录片选与任务使用标记，先算已知数据年龄，再核内部链路。详见[SPI数据年龄](/topics/guides/spi-data-age/)和[动态外推试验](/topics/guides/dynamic-latency-test/)，用于[伺服反馈](/applications/servo-motor/)时尤其需要此时间关系。
+合成设一帧对应的寄存器快照比控制使用早100µs，转速50圈/秒，则这段运动为0.005圈，即1.8°。[AS5047P手册](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf#page=14)说明读操作的流水返回；它并未把SPI快照沿定义成模拟采样沿。实测应同时记录片选与任务使用标记，先算已知数据年龄，再核内部链路。详见[SPI数据年龄](/wiki/basics/guides/spi-data-age/)和[动态外推试验](/wiki/basics/guides/dynamic-latency-test/)，用于[伺服反馈](/applications/servo-motor/)时尤其需要此时间关系。
 
 若提高总线时钟后角差不再缩小，接着查内部转换和控制任务等待，别只看帧长。

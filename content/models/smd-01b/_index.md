@@ -42,7 +42,7 @@ SMD-01B把光源和光检测/模拟处理封在一起，以反射码尺的相对
 
 ## 接入与验证
 
-先核码尺反射/非反射条件、安装间距与SWV/SWL设置，再保存A/B原始波形。2m/s除以20µm得到100kHz周期率，只是单位换算；可用精度仍由幅相、噪声、插值与安装共同验证。对应[光学信号链](/topics/guides/optical-signal-chain/)及[直线电机](/applications/linear-motor/)。
+先核码尺反射/非反射条件、安装间距与SWV/SWL设置，再保存A/B原始波形。2m/s除以20µm得到100kHz周期率，只是单位换算；可用精度仍由幅相、噪声、插值与安装共同验证。对应[光学信号链](/wiki/basics/guides/optical-signal-chain/)及[直线电机](/applications/linear-motor/)。
 
 ## 官方资料
 

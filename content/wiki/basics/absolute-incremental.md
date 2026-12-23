@@ -60,4 +60,4 @@ Z索引提供一个可重复识别的标记。控制器常用它配合回零流�
 
 ## 断电跨零位，先问是否保留了圈数
 
-自设单圈读数从u=0.95断电后转到1.05，上电只得到0.05；没有额外多圈信息，无法区分前进0.10圈与倒退0.90圈。[HEIDENHAIN德文测量原理](https://content.heidenhain.de/presentation/LMG/de/index/N101F5/N1052A/N10586/N10586.html)说明绝对码尺直接提供范围内位置，不等于无限圈数。测试应同时保存启动有效状态与独立运动记录，再核[单圈和多圈](/wiki/basics/singleturn-multiturn/)。按[位置有效性](/topics/guides/position-validity-state/)通过检查后，[闭环步进](/applications/closed-loop-stepper/)才能把读数送入机器坐标。
+自设单圈读数从u=0.95断电后转到1.05，上电只得到0.05；没有额外多圈信息，无法区分前进0.10圈与倒退0.90圈。[HEIDENHAIN德文测量原理](https://content.heidenhain.de/presentation/LMG/de/index/N101F5/N1052A/N10586/N10586.html)说明绝对码尺直接提供范围内位置，不等于无限圈数。测试应同时保存启动有效状态与独立运动记录，再核[单圈和多圈](/wiki/basics/singleturn-multiturn/)。按[位置有效性](/wiki/basics/guides/position-validity-state/)通过检查后，[闭环步进](/applications/closed-loop-stepper/)才能把读数送入机器坐标。

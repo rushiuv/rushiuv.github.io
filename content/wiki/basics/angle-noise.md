@@ -56,6 +56,6 @@
 
 ## 先排除重复读取制造的样本量
 
-合成设100个独立新样本的标准差为0.0001圈，平均后为0.00001圈，即0.0036°；把每点复制100遍，文件虽有一万行，却不再改善十倍。[海德汉ATS德文手册](https://product.heidenhain.de/JPBC/image/HWP.EN/hlr-system/ATS_539862-xx_BHB_543734_Ver19_01_de.pdf)也将采样率与每信号周期的采样点数分别检查。测试时保存新数据标志及时间，再按[独立样本](/topics/guides/independent-samples/)核算；若还要差分求速度，应另看[速度噪声](/topics/guides/velocity-noise/)，而非只追求显示稳定。
+合成设100个独立新样本的标准差为0.0001圈，平均后为0.00001圈，即0.0036°；把每点复制100遍，文件虽有一万行，却不再改善十倍。[海德汉ATS德文手册](https://product.heidenhain.de/JPBC/image/HWP.EN/hlr-system/ATS_539862-xx_BHB_543734_Ver19_01_de.pdf)也将采样率与每信号周期的采样点数分别检查。测试时保存新数据标志及时间，再按[独立样本](/wiki/basics/guides/independent-samples/)核算；若还要差分求速度，应另看[速度噪声](/wiki/basics/guides/velocity-noise/)，而非只追求显示稳定。
 
 固定数值不跳也可能来自量化台阶；须把静止时间统计与整圈误差记录分开保存。

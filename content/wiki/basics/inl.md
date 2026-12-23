@@ -47,6 +47,6 @@
 
 ## 先核对INL约束的是哪一级
 
-“通道INL为1%”不等于机械角误差为3.6°。[TI LDC5072-Q1手册](https://www.ti.com/lit/ds/symlink/ldc5072-q1.pdf)定义的是每通道传输函数相对最佳拟合线的偏差，外部反正切还取决于两路误差形状。只有误差明确为电相位时才可按周期数换算：合成设8周期结构、电角误差0.36°，局部机械误差为0.045°，且扇区必须判对。[误差层次](/topics/guides/inductive-error-definition/)与[校准独立验收](/topics/guides/calibration-validation/)给出对应测量动作。
+“通道INL为1%”不等于机械角误差为3.6°。[TI LDC5072-Q1手册](https://www.ti.com/lit/ds/symlink/ldc5072-q1.pdf)定义的是每通道传输函数相对最佳拟合线的偏差，外部反正切还取决于两路误差形状。只有误差明确为电相位时才可按周期数换算：合成设8周期结构、电角误差0.36°，局部机械误差为0.045°，且扇区必须判对。[误差层次](/wiki/basics/guides/inductive-error-definition/)与[校准独立验收](/wiki/basics/guides/calibration-validation/)给出对应测量动作。
 
 注入理想信号与接回实际靶体两轮试验，应分别留档，不把系统误差混入通道规格。

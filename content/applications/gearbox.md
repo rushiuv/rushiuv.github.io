@@ -54,6 +54,6 @@
 
 ## 目录刚度不能直接替代整机负载曲线
 
-[Nabtesco德文刚度说明](https://www.nabtesco.de/service/faq/begriffserklaerung/torsionssteifigkeit)给出固定输入、对输出加载卸载的测量方式，并在指定载荷区间取斜率。先按[INL](/wiki/basics/inl/)区分传感器误差，按[延迟](/wiki/basics/latency/)排除运动中的采样错位，再使用[双编码器预算](/topics/guides/dual-encoder-difference-budget/)。
+[Nabtesco德文刚度说明](https://www.nabtesco.de/service/faq/begriffserklaerung/torsionssteifigkeit)给出固定输入、对输出加载卸载的测量方式，并在指定载荷区间取斜率。先按[INL](/wiki/basics/inl/)区分传感器误差，按[延迟](/wiki/basics/latency/)排除运动中的采样错位，再使用[双编码器预算](/wiki/basics/guides/dual-encoder-difference-budget/)。
 
-自设同一加载支路中，输出扭矩由10增至20N·m、扭角增加0.5角分，局部斜率是20N·m/角分；这不代表零载附近或卸载支路也相同。用独立负载参考同步记录两端连续圈数和扭矩，卸载数据保持原样；判定对象是当前两测点间的传动链，不能把轴和联轴器柔性都归给齿轮。把加载范围、温度、预载与参考写入[整机验收记录](/topics/guides/system-acceptance-record/)，再决定目录值是否适用。
+自设同一加载支路中，输出扭矩由10增至20N·m、扭角增加0.5角分，局部斜率是20N·m/角分；这不代表零载附近或卸载支路也相同。用独立负载参考同步记录两端连续圈数和扭矩，卸载数据保持原样；判定对象是当前两测点间的传动链，不能把轴和联轴器柔性都归给齿轮。把加载范围、温度、预载与参考写入[整机验收记录](/wiki/basics/guides/system-acceptance-record/)，再决定目录值是否适用。

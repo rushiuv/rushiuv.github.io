@@ -53,4 +53,4 @@
 
 ## 电角误差必须先确认周期数
 
-自设每机械圈有8个解调周期，且当前周期判定正确，0.4°电角相位误差折算为\(0.4/8=0.05^\circ\)机械角。若错认一个周期，跳变却达45°；两者不能并入一个小数精度。[TI LDC5072-Q1手册](https://www.ti.com/lit/ds/symlink/ldc5072-q1.pdf)也区分输出通道INL与外部计算角度误差。因此先看[游标判区](/wiki/basics/vernier/)，再按[电感误差定义](/topics/guides/inductive-error-definition/)分开记录原始包络、计算角与独立参考；[伺服电机](/applications/servo-motor/)反转时尤其要留整周期跳变。
+自设每机械圈有8个解调周期，且当前周期判定正确，0.4°电角相位误差折算为\(0.4/8=0.05^\circ\)机械角。若错认一个周期，跳变却达45°；两者不能并入一个小数精度。[TI LDC5072-Q1手册](https://www.ti.com/lit/ds/symlink/ldc5072-q1.pdf)也区分输出通道INL与外部计算角度误差。因此先看[游标判区](/wiki/basics/vernier/)，再按[电感误差定义](/wiki/basics/guides/inductive-error-definition/)分开记录原始包络、计算角与独立参考；[伺服电机](/applications/servo-motor/)反转时尤其要留整周期跳变。

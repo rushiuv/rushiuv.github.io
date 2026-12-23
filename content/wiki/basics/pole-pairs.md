@@ -47,7 +47,7 @@ AB两通道按单边沿计数、双边沿计数或四倍频，结果也不相同
 
 ## 电机对极数不能代替传感器周期数
 
-[AS5047P手册](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf)将绝对测角、ABI步数及UVW可编程电机对极数分别列项，三者不是同一个数字。合成设电机7对极，机械位置u=0.1圈时换相电角为mod(7u,1)=0.7圈；编码器若另有8个信号周期，其原始相位却为mod(8u,1)=0.8圈。调试[无刷电机](/applications/brushless-dc-motor/)时分别记录这两个映射，再按[速率预算](/topics/guides/rate-budget/)换算频率，不能共用一个“极数”变量。
+[AS5047P手册](https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf)将绝对测角、ABI步数及UVW可编程电机对极数分别列项，三者不是同一个数字。合成设电机7对极，机械位置u=0.1圈时换相电角为mod(7u,1)=0.7圈；编码器若另有8个信号周期，其原始相位却为mod(8u,1)=0.8圈。调试[无刷电机](/applications/brushless-dc-motor/)时分别记录这两个映射，再按[速率预算](/wiki/basics/guides/rate-budget/)换算频率，不能共用一个“极数”变量。
 
 改变转速后同时检查机械频率与各路输出频率的比例，可以直接暴露周期数配置错误。
 

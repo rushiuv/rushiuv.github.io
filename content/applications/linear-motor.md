@@ -53,4 +53,4 @@ Renishaw ATOM属于光学增量编码器系统，可配线性标尺。读头、�
 
 [Renishaw热安装白皮书](https://www.renishaw.com/en/white-paper-mounting-encoder-scales-for-optimum-thermal-performance--44316)说明，标尺材料与固定方式共同影响热行为。先读[光学编码器](/wiki/basics/optical-encoder/)与[安装关系](/wiki/basics/mounting/)，不要把单周期细分能力当成长行程热稳定性。
 
-自设均匀自由膨胀的0.5m尺，热膨胀系数10µm/(m·°C)，升温10°C，长度变化为50µm；这不是ATOM系统的精度规格，约束安装后也不能照搬该值。测量时同时记录尺、基座和工作点温度，保留独立位移参考；若回到同温仍有残余，按[温度循环回测](/topics/guides/thermal-cycle-reversibility/)排查装配和基准，而非直接增加温补点。比较不同尺之前，用[参数条件核对](/topics/guides/parameter-conditions/)确认基准温度、安装状态及允许误差。
+自设均匀自由膨胀的0.5m尺，热膨胀系数10µm/(m·°C)，升温10°C，长度变化为50µm；这不是ATOM系统的精度规格，约束安装后也不能照搬该值。测量时同时记录尺、基座和工作点温度，保留独立位移参考；若回到同温仍有残余，按[温度循环回测](/wiki/basics/guides/thermal-cycle-reversibility/)排查装配和基准，而非直接增加温补点。比较不同尺之前，用[参数条件核对](/wiki/basics/guides/parameter-conditions/)确认基准温度、安装状态及允许误差。
