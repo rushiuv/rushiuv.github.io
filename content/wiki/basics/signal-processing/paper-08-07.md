@@ -1,25 +1,43 @@
 {
   "title": "绝对值频谱的广义反变换",
-  "description": "广东工业大学 2021 年 · 第一题第6小题",
+  "description": "广东工业大学 2021 · 第一题第6小题 · 填空题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-08/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第一题第6小题
+
+\(-\pi|\omega|\) 的傅里叶逆变换为＿＿。
+
+## 解题过程
 
 求 \(-\pi|\omega|\) 的傅里叶反变换。
 
-<div class="solve-flow" aria-label="推导顺序"><span>识别符号谱</span><span>乘角频率</span><span>负导数</span><span>有限部分</span></div>
+**第 1 步**　采用角频率表示时，连续傅里叶逆变换为
 
-## 原理与推导
+\[
+x(t)=\frac1{2\pi}\int_{-\infty}^{\infty}X(j\omega)e^{j\omega t}d\omega
+\]
 
-这个频谱随频率增长，普通反演积分不收敛。利用主值分布 \(1/t\) 对应 \(-j\pi\operatorname{sgn}\omega\)。对时域取负导数，频域乘 \(-j\omega\)，恰好得到题设。
+分段谱按非零区间分别积分，冲激谱线则按面积直接抽取对应复指数。
 
-## 结论与核对
+**第 2 步**　这个频谱随频率增长，普通反演积分不收敛。
+
+**第 3 步**　利用主值分布 \(1/t\) 对应
+
+\[
+-j\pi\operatorname{sgn}\omega
+\]
+
+**第 4 步**　对时域取负导数，频域乘 \(-j\omega\)，恰好得到题设。
+
+## 作答
 
 \[
 -\frac{d}{dt}\operatorname{pv}\frac1t=\operatorname{Fp}\frac1{t^2}

@@ -1,34 +1,52 @@
 {
   "title": "一阶系统的冲激响应",
-  "description": "北京工业大学 2021 年 · 第16题(2)",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 16 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 16 题（3 分）
 
-稳定系统满足 \(y'+ay=x\)，其中 \(a>0\)。求冲激响应。
-
-![一阶系统的冲激响应](/images/signal819/papers/paper-01-17.svg)
-
-<div class="solve-flow" aria-label="推导顺序"><span>排除左侧增长</span><span>冲激造成跳变</span><span>右侧自由衰减</span></div>
-
-## 原理与推导
-
-令输入为单位冲激。除零点外只有齐次解 \(Ce^{-at}\)。负时间若保留这一项，向过去延伸会无限增长，违背稳定性。跨零点积分得到跳跃量为一，因此右侧系数为 1。
+一个稳定的线性时不变系统可由下式表征。填出频率响应和单位冲激响应。
 
 \[
-h(t)=e^{-at}u(t)
+\frac{dy(t)}{dt}+ay(t)=x(t),\qquad a>0
 \]
 
-## 结论与核对
+## 解题过程
 
-积分面积为 \(1/a\)，与频响在零频率的值相符。时间常数 \(1/a\) 表示衰减至初值约 37% 的时间。
+**第 1 步**　两边取傅里叶变换，导数对应乘以 \(j\omega\)。
+
+\[
+(j\omega+a)Y(j\omega)=X(j\omega)
+\]
+
+**第 2 步**　两边除以输入频谱，得到第一空。
+
+\[
+H(j\omega)=\frac{1}{a+j\omega}
+\]
+
+**第 3 步**　验证反变换。由于 \(a>0\)，积分上限处的指数衰减到零。
+
+\[
+\int_0^\infty e^{-(a+j\omega)t}\,dt=\frac1{a+j\omega}
+\]
+
+所以响应只在非负时间出现。
+
+## 作答
+
+两空依次为
+
+\[
+H(j\omega)=\frac1{a+j\omega},\qquad h(t)=e^{-at}u(t)
+\]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-16/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-18/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-15/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-18/)

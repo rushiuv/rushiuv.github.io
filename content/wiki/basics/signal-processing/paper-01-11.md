@@ -1,34 +1,46 @@
 {
   "title": "固定时钟采样是否线性",
-  "description": "北京工业大学 2021 年 · 第11题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 11 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 11 题（3 分）
 
-用固定周期的冲激串 \(p(t)\) 乘连续信号实现理想采样。判断运算的线性与时不变性。
+由于数学上将采样操作描述成信号与单位梳状函数序列相乘的过程，故采样是一种______运算。
 
-<div class="solve-flow" aria-label="推导顺序"><span>固定时钟</span><span>每点取值</span><span>权重可提出</span><span>线性成立</span></div>
+## 解题过程
 
-## 原理与推导
-
-检验线性时，先区分输入和固定的时钟。任意两路信号加权后再采样，与逐路采样后加权完全一致。
+**第 1 步**　固定采样间隔，写出梳状函数和采样算子。
 
 \[
-p(ax_1+bx_2)=apx_1+bpx_2
+p(t)=\sum_{k\in\mathbb Z}\delta(t-kT)
 \]
 
-时移却不同。取输入恒为 1，先平移输入半个周期，采样点仍在原网格。先采样再平移，整排冲激都移到了网格中间。
+\[
+S[x](t)=x(t)p(t)
+\]
 
-## 结论与核对
+**第 2 步**　任取输入和两个常数，代入并展开。
 
-填线性。按连续时间输入输出比较，它是时变系统，只有整周期平移能和采样交换。
+\[
+S[ax_1+bx_2]=(ax_1+bx_2)p
+\]
+
+\[
+=aS[x_1]+bS[x_2]
+\]
+
+**第 3 步**　叠加性和齐次性同时成立。输入平移时，采样时钟未必随之平移，不能据此再填“时不变”。
+
+## 作答
+
+填“线性”。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-10/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-12/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-10/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-12/)

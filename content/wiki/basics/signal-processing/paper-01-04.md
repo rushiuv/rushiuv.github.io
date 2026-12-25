@@ -1,34 +1,48 @@
 {
-  "title": "数字频率为什么只需一圈",
-  "description": "北京工业大学 2021 年 · 第4题",
+  "title": "数字频率的取值区间",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 4 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 4 题（2 分）
 
-离散序列的 DTFT 需要保留多宽的数字角频率区间，才能完整表示频谱？
+从下列四个备选答案中选出正确答案。
 
-<div class="solve-flow" aria-label="推导顺序"><span>整数采样</span><span>相位多转整圈</span><span>指数不变</span><span>截取一个周期</span></div>
+对于模拟信号 \(x(t)\)，其频谱的模拟角频率范围是整个实轴。然而对于离散时间序列 \(x(n)\)，其频谱的数字频率只需取______频率区间。
 
-## 原理与推导
+**A.** \((-\infty,\infty)\)
 
-第 \(n\) 个样点对频谱的贡献含旋转因子。频率增加一整圈后，整数序号使新增相位恰好是整圈的整数倍。
+**B.** \((-\pi,0)\) 或 \((0,\pi)\)
+
+**C.** \((-2\pi,2\pi)\)
+
+**D.** \((-\pi,\pi)\) 或 \((0,2\pi)\)
+
+## 解题过程
+
+**第 1 步**　写出离散时间傅里叶变换。
 
 \[
-e^{-j(\omega+2\pi)n}=e^{-j\omega n}
+X(e^{j\omega})=\sum_{n=-\infty}^\infty x[n]e^{-j\omega n}
 \]
 
-因此对所有样点求和后仍会重复。连续时间里时间变量可取任意实数，不能使用这个整数条件。
+**第 2 步**　把角频率增加一圈。因为 \(n\) 是整数，新增因子恒为 1。
 
-## 结论与核对
+\[
+e^{-j(\omega+2\pi)n}=e^{-j\omega n}e^{-j2\pi n}=e^{-j\omega n}
+\]
 
-选 D 的周期含义。严格取 \([-\pi,\pi)\) 或 \([0,2\pi)\)，保留一个端点即可。只取半圈需要额外的共轭对称条件。
+**第 3 步**　所以只需取一个完整周期。A 重复无限次，B 只有半周期，C 有两个周期。原卷 D 用开区间，严格保留边界谱线时应取左闭右开区间。
+
+## 作答
+
+答 D。通常取 \([-\pi,\pi)\)。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-03/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-05/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-03/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-05/)

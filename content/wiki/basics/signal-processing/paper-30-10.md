@@ -1,25 +1,49 @@
 {
   "title": "低通滤波时先统一频率单位",
-  "description": "中国石油大学 2021 年 · 第一题第9小题",
+  "description": "中国石油大学 2021 · 第一题第9小题 · 简答题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-30/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 简答题 · 第一题第9小题
 
-理想低通截止 75 Hz，通带增益为 1 且相位为零。输入 \(1+\cos100\pi t+\cos200\pi t\)，求零状态输出。
+某理想低通滤波器的截止频率为 75 Hz，通带内的幅频响应为常数 1，相频特性 \(\varphi(\omega)=0\)。计算当输入为
 
-<div class="solve-flow" aria-label="推导顺序"><span>统一为赫兹</span><span>筛选谱线</span><span>叠加通带分量</span></div>
+\[
+f(t)=1+\cos(100\pi t)+\cos(200\pi t)
+\]
 
-## 原理与推导
+ 时，滤波器的零状态响应 \(y_{zs}(t)\)。
 
-常数是直流，两个余弦的角频率分别除以 \(2\pi\) 可得 50 Hz 和 100 Hz。低通只截掉最后一项，保留项的幅度和相位都不变。
+## 解题过程
 
-## 结论与核对
+理想低通截止 75 Hz，通带增益为 1 且相位为零。输入
+
+\[
+1+\cos100\pi t+\cos200\pi t
+\]
+
+求零状态输出。
+
+**第 1 步**　先把余弦的角频率转换成赫兹。
+
+\[
+100\pi/(2\pi)=50,\quad200\pi/(2\pi)=100
+\]
+
+将直流也列为 0 Hz 分量，三项分别与 75 Hz 比较。
+
+**第 2 步**　常数是直流，两个余弦的角频率分别除以 \(2\pi\) 可得 50 Hz 和 100 Hz。
+
+**第 3 步**　低通只截掉最后一项，保留项的幅度和相位都不变。
+
+## 作答
 
 \[
 y=1+\cos100\pi t

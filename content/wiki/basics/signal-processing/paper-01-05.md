@@ -1,32 +1,70 @@
 {
   "title": "平方和卷积的带宽为何不同",
-  "description": "北京工业大学 2021 年 · 第5题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 5 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 5 题（2 分）
 
-实低通信号最高频率 100 Hz。依次求平方、与自身二倍速版本作时域卷积、原信号加平方的奈奎斯特速率。
+从下列四个备选答案中选出正确答案。
 
-<div class="solve-flow" aria-label="推导顺序"><span>平方看频率和</span><span>卷积看交集</span><span>叠加看并集</span><span>带宽翻倍</span></div>
-
-## 原理与推导
-
-平方对应频域卷积，两频率相加，最远到 200 Hz。二倍速虽然把频谱撑到 200 Hz，时域卷积却让两张频谱逐点相乘，只有共同覆盖处能留下，所以第二项最远到 100 Hz。相加时取并集，平方贡献的高频仍在。
+限带信号 \(f(t)\) 的最高频率为 100 Hz。分别对以下三个信号进行时域采样，按顺序求奈奎斯特采样频率。
 
 \[
-B=(200,100,200)\ \mathrm{Hz}
+f^2(t),\qquad f(t)*f(2t),\qquad f(t)+f^2(t)
 \]
 
-## 结论与核对
+**A.** 400 Hz，200 Hz，400 Hz
 
-按通常满带宽上界取两倍，选 A，依次为 400、200、400 Hz。实际频谱若有空洞，乘积的带宽还可能更小。边界单频采样应留余量。
+**B.** 400 Hz，400 Hz，400 Hz
+
+**C.** 400 Hz，400 Hz，200 Hz
+
+**D.** 200 Hz，200 Hz，400 Hz
+
+## 解题过程
+
+**第 1 步**　设频率变量为 \(\nu\)，单位为 Hz。时域平方对应频域卷积，两份带宽上界相加。
+
+\[
+\mathcal F\{f^2(t)\}=(F*F)(\nu)
+\]
+
+\[
+B_1=100+100=200\ \mathrm{Hz}
+\]
+
+**第 2 步**　时间压缩两倍，频带扩展到 200 Hz。但这里两个函数在时域做卷积，频域相乘，只有重叠频带能留下。
+
+\[
+\mathcal F\{f(t)*f(2t)\}=\tfrac12 F(\nu)F(\nu/2)
+\]
+
+\[
+B_2=\min(100,200)=100\ \mathrm{Hz}
+\]
+
+**第 3 步**　时域相加对应频谱相加，取较宽的频带。
+
+\[
+B_3=\max(100,200)=200\ \mathrm{Hz}
+\]
+
+**第 4 步**　按题意取带宽上界的两倍。
+
+\[
+2(B_1,B_2,B_3)=(400,200,400)\ \mathrm{Hz}
+\]
+
+## 作答
+
+答 A。答案册中间一处把第二项写成 200 Hz，与后文矛盾。按频域交集计算，第二项的最高频率上界是 100 Hz。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-04/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-06/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-04/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-06/)

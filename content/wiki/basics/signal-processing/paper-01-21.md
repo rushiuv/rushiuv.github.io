@@ -1,34 +1,48 @@
 {
   "title": "已知极点和初值还差什么",
-  "description": "北京工业大学 2021 年 · 第19题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 19 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 19 题（3 分）
 
-某系统的极点为 \(-2\pm j\)，且 \(h(0^+)=-4\)。在因果、仅有这对单极点且无直通的条件下，能写出怎样的传递函数？
+某系统传递函数的极点位于 \(-2\pm j\) 处，且 \(h(0^+)=-4\)，求该系统的传递函数。
 
-<div class="solve-flow" aria-label="推导顺序"><span>共轭极点</span><span>列分母</span><span>初值约束首项</span><span>常数仍未知</span></div>
+## 解题过程
 
-## 原理与推导
-
-将共轭因子相乘得到 \(s^2+4s+5\)。严格真分式的分子至多一次，记为 \(bs+c\)。初值定理只能读出最高次项的比例。
+**第 1 步**　按普通实系数因果系统、无直通冲激、所给两极点均为单极点处理。由极点构造分母。
 
 \[
-\lim_{s\to\infty}sH(s)=b=-4
+(s+2-j)(s+2+j)=s^2+4s+5
 \]
 
-常数项被高次幂压掉，无法由这一条测量反推。
+**第 2 步**　分子至多一次，先保留两个待定系数。
 
-## 结论与核对
+\[
+H(s)=\frac{bs+c}{s^2+4s+5}
+\]
 
-\(H(s)=(-4s+c)/(s^2+4s+5)\)，实系数系统中 \(c\) 可为任意实数。再测直流增益才可用 \(c=5H(0)\) 确定它。
+**第 3 步**　用初值定理确定最高次项。
+
+\[
+-4=\lim_{s\to\infty}sH(s)=b
+\]
+
+常数项在极限中消失，不能由这一个初值确定。
+
+## 作答
+
+填一族函数，\(c\) 为任意实数。
+
+\[
+H(s)=\frac{-4s+c}{s^2+4s+5}
+\]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-20/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-22/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-19/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-22/)

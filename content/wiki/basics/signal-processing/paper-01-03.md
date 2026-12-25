@@ -1,40 +1,74 @@
 {
-  "title": "冲激导数为什么给出阶跃",
-  "description": "北京工业大学 2021 年 · 第3题",
+  "title": "含冲激导数的卷积",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 3 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 3 题（2 分）
 
-求 \(\sin t\,u(t)\) 与 \(\delta'(t)+u(t)\) 的卷积。
+从下列四个备选答案中选出正确答案。
 
-<div class="solve-flow" aria-label="推导顺序"><span>因果正弦</span><span>微分与积分两路</span><span>余弦抵消</span><span>单位阶跃</span></div>
-
-## 原理与推导
-
-利用卷积的分配律。与冲激的导数卷积，相当于对原信号求导。乘积求导在原点产生的冲激权重为 \(\sin 0=0\)。另一路与阶跃卷积，等于累积过去的面积。
+已知信号如下，求两者的卷积。
 
 \[
-y_1(t)=\cos t\,u(t)
+x_1(t)=\sin t\,u(t)
 \]
-
-
 
 \[
-y_2(t)=\int_0^t\sin v\,dv=1-\cos t\quad(t>0)
+x_2(t)=\delta'(t)+u(t)
 \]
 
-两条路径的振荡项相消。
+\[
+x_1(t)*x_2(t)=\underline{\qquad}
+\]
 
-## 结论与核对
+**A.** \(\delta(t)\)
 
-选 C，结果为 \(u(t)\)。负时间没有重叠，正时间恒为 1。若误把导数当普通冲激，两路就无法相消。
+**B.** \(\sin t\,\delta(t)\)
+
+**C.** \(u(t)\)
+
+**D.** \(\cos t\,u(t)\)
+
+## 解题过程
+
+**第 1 步**　利用卷积分配律，把冲激导数项和阶跃项拆开。
+
+\[
+y=x_1*\delta'+x_1*u
+\]
+
+**第 2 步**　与冲激导数卷积等于求导。用乘积法则，注意零点处正弦为零。
+
+\[
+x_1*\delta'=\cos t\,u(t)+\sin(0)\delta(t)
+\]
+
+\[
+=\cos t\,u(t)
+\]
+
+**第 3 步**　与阶跃卷积等于从负无穷累积到当前时刻。输入在负时间为零。
+
+\[
+x_1*u=u(t)\int_0^t\sin\tau\,d\tau
+\]
+
+\[
+=(1-\cos t)u(t)
+\]
+
+**第 4 步**　两项相加，余弦抵消。D 只算了第一项，A、B 均不能在正时间给出常数 1。
+
+## 作答
+
+答 C。卷积为 \(u(t)\)。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-02/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-04/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-02/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-04/)

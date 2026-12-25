@@ -1,25 +1,57 @@
 {
   "title": "复指数为什么是线性时不变系统的特征函数",
-  "description": "昆明理工大学 2021 年 · 第一题第2小题",
+  "description": "昆明理工大学 2021 · 第一题第2小题 · 选择题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-14/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第一题第2小题
+
+基本信号 \(e^{j\omega t}\) 作用于系统，系统的零状态响应 \(Y(t)=\)（　）。
+
+**A.**
+
+\[
+e^{j\omega t}H(j\omega)
+\]
+
+**B.**
+
+\[
+e^{j\omega t}*H(j\omega)
+\]
+
+**C.** \(e^{j\omega t}h(t)\)
+
+**D.** \(e^{j\omega t}\)
+
+## 解题过程
 
 输入为 \(e^{j\omega t}\)，系统频率响应存在，求零状态输出。
 
-<div class="solve-flow" aria-label="推导顺序"><span>延迟指数</span><span>提出原信号</span><span>识别频率响应</span></div>
+**第 1 步**　直接将复指数代入卷积。
 
-## 原理与推导
+\[
+y(t)=\int h(\tau)e^{j\omega(t-\tau)}d\tau
+\]
 
-在卷积中输入被延迟 \(\tau\) 后只多出因子 \(e^{-j\omega\tau}\)。提取与积分变量无关的原信号，余下积分就是冲激响应的傅里叶变换。
+\[
+=e^{j\omega t}\int h(\tau)e^{-j\omega\tau}d\tau
+\]
 
-## 结论与核对
+后一积分只取决于频率，输出的角频率不变。
+
+**第 2 步**　在卷积中输入被延迟 \(\tau\) 后只多出因子 \(e^{-j\omega\tau}\)。
+
+**第 3 步**　提取与积分变量无关的原信号，余下积分就是冲激响应的傅里叶变换。
+
+## 作答
 
 选 A，
 

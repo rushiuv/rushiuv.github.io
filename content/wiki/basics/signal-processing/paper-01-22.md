@@ -1,38 +1,46 @@
 {
-  "title": "负时间指数什么时候有傅里叶变换",
-  "description": "北京工业大学 2021 年 · 第20题",
+  "title": "左边指数序列的离散时间傅里叶变换",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 20 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 20 题（3 分）
 
-实数 \(a\) 给定，求 \(-a^nu[-n-1]\) 的普通 DTFT 及存在条件。
+某信号序列如下，其中 \(a\) 是实数。求其离散时间傅里叶变换（DTFT）。
 
-<div class="solve-flow" aria-label="推导顺序"><span>时间朝左</span><span>公比取倒数</span><span>检查模长</span><span>级数求和</span></div>
+\[
+x(n)=-a^n u(-n-1)
+\]
 
-## 原理与推导
+## 解题过程
 
-序列向负时间延伸，能否衰减取决于倒数。令 \(m=-n\)，求和变成从 1 开始的几何级数，公比为 \(e^{j\omega}/a\)。
+**第 1 步**　负指数要求 \(a\ne0\)。按序列的支撑范围写出变换。
+
+\[
+X(e^{j\omega})=-\sum_{n=-\infty}^{-1}a^n e^{-j\omega n}
+\]
+
+**第 2 步**　令 \(m=-n\)，化成从 1 开始的等比级数。
 
 \[
 X(e^{j\omega})=-\sum_{m=1}^\infty(e^{j\omega}/a)^m
 \]
 
-
+**第 3 步**　公比的模为 \(1/|a|\)，小于 1 时才收敛。代入求和公式。
 
 \[
-=\frac1{1-ae^{-j\omega}}\quad(|a|>1)
+-\frac{e^{j\omega}/a}{1-e^{j\omega}/a}=\frac1{1-ae^{-j\omega}}
 \]
 
-## 结论与核对
+## 作答
 
-\(0<|a|\le1\) 时项不趋零，不存在普通 DTFT。若 \(a=0\)，负整数幂本身无定义，应单独排除。
+当 \(|a|>1\) 时填上式。当 \(0<|a|\le1\) 时级数项不趋于零，通常意义下的 DTFT 不存在。取零时原序列本身无定义。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-21/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-23/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-21/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-23/)

@@ -1,25 +1,43 @@
 {
   "title": "六拍余弦的平均功率",
-  "description": "四川大学 2020 年 · 第一题第7小题",
+  "description": "四川大学 2020 · 第一题第7小题 · 填空题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-20/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第一题第7小题
+
+离散信号
+
+\[
+f(n)=\cos\frac{\pi n}3
+\]
+
+其平均功率为＿＿。
+
+## 解题过程
 
 求 \(\cos(\pi n/3)\) 的平均功率。
 
-<div class="solve-flow" aria-label="推导顺序"><span>列六个样值</span><span>平方求和</span><span>除以六</span></div>
+**第 1 步**　按平均功率定义，把幅度模平方后取时间平均。对周期波形只需计算一个周期。
 
-## 原理与推导
+\[
+P=\frac1T\int_{t_0}^{t_0+T}|x(t)|^2dt
+\]
 
-一个周期有六拍，样值为 1、0.5、−0.5、−1、−0.5、0.5。功率按样值的模平方取周期平均，负号不会造成相消。
+直流项直接平方，不同谐波的交叉项在整周期上相消。
 
-## 结论与核对
+**第 2 步**　一个周期有六拍，样值为 1、0.5、−0.5、−1、−0.5、0.5。
+
+**第 3 步**　功率按样值的模平方取周期平均，负号不会造成相消。
+
+## 作答
 
 \[
 P=(2+4/4)/6=1/2

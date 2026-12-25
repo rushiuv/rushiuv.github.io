@@ -1,25 +1,45 @@
 {
   "title": "冲激导数为什么引入负号",
-  "description": "西安理工大学 2020 年 · 第1题(2)",
+  "description": "西安理工大学 2020 · 第1题(2) · 计算题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-23/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 计算题 · 第1题(2)
 
-求 \(\int_{-5}^5(t^2-2t+3)\delta'(t-2)dt\)。
+计算积分
 
-<div class="solve-flow" aria-label="推导顺序"><span>支集在内部</span><span>分部积分</span><span>导数取负</span><span>抽样</span></div>
+\[
+\int_{-5}^5(t^2-2t+3)\delta'(t-2)dt
+\]
 
-## 原理与推导
+## 解题过程
 
-冲激位于区间内部。分部积分时端点处没有冲激，边界项为零。于是导数转移到多项式上并附加负号，再用冲激抽样。
+求
 
-## 结论与核对
+\[
+\int_{-5}^5(t^2-2t+3)\delta'(t-2)dt
+\]
+
+**第 1 步**　冲激导数的负号来自分部积分。边界不包含冲激，故边界项为零。
+
+\[
+\begin{aligned}&g'(t)=2t-2,\\&\quad -g'(2)=-(4-2)=-2\end{aligned}
+\]
+
+**第 2 步**　冲激位于区间内部。
+
+**第 3 步**　分部积分时端点处没有冲激，边界项为零。
+
+**第 4 步**　于是导数转移到多项式上并附加负号，再用冲激抽样。
+
+## 作答
 
 \[
 -\int_{-5}^5(2t-2)\delta(t-2)dt=-2

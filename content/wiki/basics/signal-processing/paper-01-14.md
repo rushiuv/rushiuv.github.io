@@ -1,34 +1,46 @@
 {
   "title": "正弦的正负频率各带多少相位",
-  "description": "北京工业大学 2021 年 · 第14题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 14 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 14 题（3 分）
 
-求 \(\sin(t+\pi/4)\) 在基函数 \(e^{jkt}\) 下的全部傅里叶级数系数。
-
-<div class="solve-flow" aria-label="推导顺序"><span>正弦改余弦</span><span>分成两支旋转</span><span>读出系数</span><span>核对共轭</span></div>
-
-## 原理与推导
-
-先改写为 \(\cos(t-\pi/4)\)，这样相位可以直接从两项指数读出。
+求周期函数的指数型傅里叶级数系数 \(c_k\)。
 
 \[
-x(t)=\tfrac12 e^{-j\pi/4}e^{jt}+\tfrac12 e^{j\pi/4}e^{-jt}
+x(t)=\sin(t+\pi/4)
 \]
 
-每一项中随时间旋转的部分决定下标，前面不随时间变化的复数才是系数。
+## 解题过程
 
-## 结论与核对
+**第 1 步**　角频率为 1，周期为 \(2\pi\)，指数基底为 \(e^{jkt}\)。
 
-\(c_1=e^{-j\pi/4}/2\)，\(c_{-1}=e^{j\pi/4}/2\)，其余均为零。两项共轭，代入零时刻求和得到 \(\sqrt2/2\)。
+**第 2 步**　用欧拉公式展开，分离时间变量。
+
+\[
+x(t)=\frac{e^{j\pi/4}}{2j}e^{jt}-\frac{e^{-j\pi/4}}{2j}e^{-jt}
+\]
+
+**第 3 步**　把除以 \(j\) 写成相位减去 \(\pi/2\)，再分别读出正负频率项。两项互为共轭，符合实信号的性质。
+
+## 作答
+
+填
+
+\[
+c_1=\tfrac12 e^{-j\pi/4},\qquad c_{-1}=\tfrac12 e^{j\pi/4}
+\]
+
+\[
+c_k=0\quad(k\ne\pm1)
+\]
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-13/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-15/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-13/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-15/)

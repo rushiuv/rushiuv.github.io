@@ -1,25 +1,43 @@
 {
   "title": "常量加阶跃与衰减指数卷积",
-  "description": "四川大学 2020 年 · 第四题第1小题",
+  "description": "四川大学 2020 · 第四题第1小题 · 计算题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-20/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 计算题 · 第四题第1小题
+
+用卷积法计算
+
+\[
+f(t)=e^{-t}u(t)*[1+u(t)]
+\]
+
+## 解题过程
 
 求 \(e^{-t}u(t)*[1+u(t)]\)。
 
-<div class="solve-flow" aria-label="推导顺序"><span>拆常量</span><span>计算核面积</span><span>加上阶跃响应</span></div>
+**第 1 步**　常数 1 在负时间也存在，故它对应的积分上限不是当前时刻。
 
-## 原理与推导
+\[
+\int_0^\infty e^{-\tau}d\tau=1,\qquad\int_0^t e^{-\tau}d\tau=1-e^{-t}
+\]
 
-用分配律拆开。全时间常数与核卷积等于核面积 1，在负时间也存在。阶跃部分只积从零到当前时刻，得到 \((1-e^{-t})u(t)\)。
+第二个积分仅在 \(t\ge0\) 时计入。
 
-## 结论与核对
+**第 2 步**　用分配律拆开。
+
+**第 3 步**　全时间常数与核卷积等于核面积 1，在负时间也存在。
+
+**第 4 步**　阶跃部分只积从零到当前时刻，得到 \((1-e^{-t})u(t)\)。
+
+## 作答
 
 \[
 y(t)=1+(1-e^{-t})u(t)

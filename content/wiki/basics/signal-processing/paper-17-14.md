@@ -1,25 +1,47 @@
 {
   "title": "卷积与时间反转能否交换",
-  "description": "南京大学 2021 年 · 第二题第4小题",
+  "description": "南京大学 2021 · 第二题第4小题 · 判断题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-17/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 判断题 · 第二题第4小题
+
+卷积 \(g(t)=x(t)*y(t)\)，则 \(g(-t)=x(-t)*y(-t)\)。
+
+## 解题过程
 
 已知 \(g=x*y\)，判断 \(g(-t)=x(-t)*y(-t)\)。
 
-<div class="solve-flow" aria-label="推导顺序"><span>写出积分</span><span>变量反向</span><span>对照卷积定义</span></div>
+**第 1 步**　在卷积的反折式中令 \(v=-\tau\)。
 
-## 原理与推导
+\[
+g(-t)=\int x(-v)h(-(t-v))dv
+\]
 
-把右式写成 \(\int x(-v)y(v-t)dv\)，积分范围为整个实轴。用 \(w=-v\) 换元，上下限颠倒与微分符号抵消，得到 \(\int x(w)y(-t-w)dw\)。
+负号随上下限交换而消失，积分范围仍为全轴。
 
-## 结论与核对
+**第 2 步**　把右式写成
+
+\[
+\int x(-v)y(v-t)dv
+\]
+
+积分范围为整个实轴。
+
+**第 3 步**　用 \(w=-v\) 换元，上下限颠倒与微分符号抵消，得到
+
+\[
+\int x(w)y(-t-w)dw
+\]
+
+## 作答
 
 成立。两个因子一起反转才对应整体反转，单独反转一个通常改变波形。
 

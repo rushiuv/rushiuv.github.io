@@ -1,32 +1,60 @@
 {
-  "title": "双路径会留下几根冲激",
-  "description": "北京工业大学 2021 年 · 第21题(2)",
+  "title": "二径系统的因果性、冲激响应与稳定性",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 分析计算证明题 · 第 21 题（10 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 分析计算证明题 · 第 21 题（10 分）
 
-两条路径分别延迟 \(\tau_1,\tau_2\)，乘以 \(\alpha_1,\alpha_2\) 后相加。求系统冲激响应。
+某二径系统如图 1 所示。输入为 \(x(t)\)，两支路各先延迟再乘衰减系数，最后相加。衰减系数为正，典型值小于 1，两个延迟均为正。
 
-<div class="solve-flow" aria-label="推导顺序"><span>输入一根冲激</span><span>两路分别延迟</span><span>按面积叠加</span></div>
+\[
+y(t)=\alpha_1x(t-\tau_1)+\alpha_2x(t-\tau_2)
+\]
 
-## 原理与推导
+（1）判断系统的因果性。
 
-把输入换成 \(\delta(t)\)。纯延迟只移动冲激发生的时刻，常数增益按比例改变冲激面积。因两条路径并联，输出相加。
+（2）求系统的冲激响应。
+
+（3）证明系统是 BIBO 稳定的。
+
+![图示](/images/signal819/papers/bjut-21.svg)
+
+## 解题过程
+
+**第 1 步**　（1）固定观察时刻 \(t_0\)。由于延迟均为正，有
+
+\[
+t_0-\tau_1<t_0,\qquad t_0-\tau_2<t_0
+\]
+
+两路输入都取自过去，未来输入不能改变当前输出，系统因果。
+
+**第 2 步**　（2）将输入换成单位冲激。每路冲激位置向右移，面积乘以该路系数。
 
 \[
 h(t)=\alpha_1\delta(t-\tau_1)+\alpha_2\delta(t-\tau_2)
 \]
 
-## 结论与核对
+**第 3 步**　（3）设任意有界输入的幅值不超过有限常数 \(M\)。平移不改变这个上界，利用三角不等式得
 
-若两延迟相同，两根冲激合成一根，面积为两系数之和。与任意输入卷积能恢复原来的双路径模型。
+\[
+|y(t)|\le\alpha_1|x(t-\tau_1)|+\alpha_2|x(t-\tau_2)|
+\]
+
+\[
+\le(\alpha_1+\alpha_2)M<\infty
+\]
+
+## 作答
+
+系统因果，冲激响应为两路延迟冲激的加权和，且 BIBO 稳定。证明只需系数有限，不要求各自小于 1。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-23/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-25/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-22/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-26/)

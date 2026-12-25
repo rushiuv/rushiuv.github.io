@@ -1,32 +1,48 @@
 {
   "title": "差分方程如何变成频率响应",
-  "description": "北京工业大学 2021 年 · 第25题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 分析计算证明题 · 第 25 题（15 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 分析计算证明题 · 第 25 题（15 分）
 
-前馈系数为 \(b_0\) 至 \(b_M\)，分母常数项为 1，其余系数为 \(a_1\) 至 \(a_N\)，各项按拍延迟。单位圆在收敛域内，求频响通式。
-
-<div class="solve-flow" aria-label="推导顺序"><span>逐拍延迟</span><span>转成相移</span><span>两组加权和</span><span>取复数比值</span></div>
-
-## 原理与推导
-
-一拍延迟让复指数乘 \(e^{-j\omega}\)。第 \(k\) 拍自然多出 \(k\) 倍相移。前馈路径的贡献在分子相加，含输出的各项移到同侧后成为分母。
+用差分方程描述离散时间系统时，传递函数的一般形式如下。若收敛域包括单位圆，试给出频率响应函数的通式。
 
 \[
-H(e^{j\omega})=\frac{\sum_{k=0}^{M}b_ke^{-jk\omega}}{1+\sum_{\ell=1}^{N}a_\ell e^{-j\ell\omega}}
+H(z)=\frac{Y(z)}{X(z)}=\frac{\sum_{k=0}^M b_kz^{-k}}{1+\sum_{\ell=1}^N a_\ell z^{-\ell}}
 \]
 
-## 结论与核对
+## 解题过程
 
-令频率为零，得到前馈系数和除以分母系数和。若只有一拍纯延迟，模应为 1，相位为 \(-\omega\)。
+**第 1 步**　由定义写出系统函数。
+
+\[
+H(z)=\sum_n h[n]z^{-n}
+\]
+
+**第 2 步**　单位圆位于收敛域内，故沿单位圆取值恰好得到冲激响应的 DTFT。
+
+\[
+H(e^{j\omega})=\sum_n h[n]e^{-j\omega n}
+\]
+
+**第 3 步**　将分子每个延迟 \(k\) 换为对应的相位因子，分母各延迟同理。常数项对应零延迟，保持为 1。
+
+## 作答
+
+频率响应为
+
+\[
+H(e^{j\omega})=\frac{\sum_{k=0}^M b_ke^{-jk\omega}}{1+\sum_{\ell=1}^N a_\ell e^{-j\ell\omega}}
+\]
+
+代入零频时所有指数为 1，可用系数和之比核对。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-33/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-35/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-31/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-35/)

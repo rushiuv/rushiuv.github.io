@@ -1,31 +1,49 @@
 {
   "title": "两倍展宽波形的采样间隔",
-  "description": "武汉理工大学 2021 年 · 第一题第6小题(2)（2）",
+  "description": "武汉理工大学 2021 · 第一题第6小题(2) · 计算题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-22/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 计算题 · 第一题第6小题(2)
+
+已知 \(f(t)\) 的最高频率为 100 Hz，则 \(f(t/4)\)、\(f(t/2)\) 的奈奎斯特频率和采样间隔分别为＿＿、＿＿。
+
+**本题各问**　[时间拉长四倍的采样率](/wiki/basics/signal-processing/paper-22-06/)　·　[四倍展宽波形的采样间隔](/wiki/basics/signal-processing/paper-22-06b/)　·　[时间拉长两倍的采样率](/wiki/basics/signal-processing/paper-22-07/)　·　**两倍展宽波形的采样间隔**
+
+## 解题过程
+
+**本问**　两倍展宽波形的采样间隔
 
 \(f\) 最高频率一百赫兹，求 \(f(t/2)\) 的奈奎斯特采样间隔。
 
-<div class="solve-flow" aria-label="推导顺序"><span>时间尺度减半</span><span>每秒一百次</span><span>十毫秒</span></div>
+**第 1 步**　先在连续频率轴上找到处理后信号的最高频率。基带信号的两份相邻谱副本刚好不重叠时满足
 
-## 原理与推导
+\[
+\Omega_s=2\Omega_m,\qquad T_s=\frac{2\pi}{\Omega_s}
+\]
 
-时间尺度变化后带宽为五十赫兹，最低采样率为每秒一百次。将一秒均分成一百个间隔。
+若用赫兹计算，则对应 \(f_s=2f_m\)。端点若有离散谱线，实际取样须避免两条谱线重合。
+
+**第 2 步**　时间尺度变化后带宽为五十赫兹，最低采样率为每秒一百次。
+
+**第 3 步**　将一秒均分成一百个间隔。
+
+**第 4 步**
 
 \[
 T_N=1/100\ \mathrm{s}=0.01\ \mathrm{s}
 \]
 
-## 结论与核对
+## 作答
 
-结果为十毫秒。另一解法末行的零点一秒只对应十赫兹，会导致频谱重叠。
+结果为十毫秒。参考解末行的零点一秒只对应十赫兹，会导致频谱重叠。
 
 ---
 

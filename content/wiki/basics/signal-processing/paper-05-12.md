@@ -1,25 +1,65 @@
 {
   "title": "用能量等式计算有理积分",
-  "description": "电子科技大学 2021 年 · 第二题第2小题",
+  "description": "电子科技大学 2021 · 第二题第2小题 · 简答题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-05/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 简答题 · 第二题第2小题
 
-求 \(A=\int_{-\infty}^\infty t^2/(1+t^2)^2\,dt\)。
+计算积分
 
-<div class="solve-flow" aria-label="推导顺序"><span>识别模平方</span><span>找双边指数</span><span>时域求能量</span><span>返回积分</span></div>
+\[
+A=\int_{-\infty}^{+\infty}\frac{t^2}{(1+t^2)^2}dt
+\]
 
-## 原理与推导
+## 解题过程
 
-选 \(x(t)=e^{-|t|}\operatorname{sgn}t\)，两侧指数积分给 \(X(j\omega)=-2j\omega/(1+\omega^2)\)。频谱模方恰好是被积函数的四倍。时域能量为 \(2\int_0^\infty e^{-2t}dt=1\)。
+求
 
-## 结论与核对
+\[
+A=\int_{-\infty}^\infty t^2/(1+t^2)^2\,dt
+\]
+
+**第 1 步**　可另用三角换元核对。令 \(t=\tan\theta\)，则
+
+\[
+dt=\sec^2\theta d\theta
+\]
+
+\[
+A=\int_{-\pi/2}^{\pi/2}\sin^2\theta\,d\theta=\pi/2
+\]
+
+分母的四次正割与换元产生的二次正割约掉，不能遗漏微分因子。
+
+**第 2 步**　选
+
+\[
+x(t)=e^{-|t|}\operatorname{sgn}t
+\]
+
+两侧指数积分给
+
+\[
+X(j\omega)=-2j\omega/(1+\omega^2)
+\]
+
+**第 3 步**　频谱模方恰好是被积函数的四倍。
+
+**第 4 步**　时域能量为
+
+\[
+2\int_0^\infty e^{-2t}dt=1
+\]
+
+## 作答
 
 按角频率形式的帕塞瓦尔等式，
 

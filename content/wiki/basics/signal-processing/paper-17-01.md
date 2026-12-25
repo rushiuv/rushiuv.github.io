@@ -1,25 +1,41 @@
 {
   "title": "实轴采样映射到哪里",
-  "description": "南京大学 2021 年 · 第一题第1小题(a)",
+  "description": "南京大学 2021 · 第一题第1小题(a) · 填空题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-17/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第一题第1小题(a)
+
+在 \(s\) 平面和 \(z\) 平面的映射关系中，\(s\) 平面的实轴映射到 \(z\) 平面是＿＿，\(s\) 平面中平行于虚轴的直线映射到 \(z\) 平面是＿＿。
+
+**本题各问**　**实轴采样映射到哪里**　·　[竖直线怎样卷成圆](/wiki/basics/signal-processing/paper-17-02/)
+
+## 解题过程
+
+**本问**　实轴采样映射到哪里
 
 按 \(z=e^{sT}\)，\(T>0\)，求整个复频域实轴的像。
 
-<div class="solve-flow" aria-label="推导顺序"><span>令虚部为零</span><span>指数取正值</span><span>标定一的位置</span></div>
+**第 1 步**　写出复指数的极坐标形式。
 
-## 原理与推导
+\[
+z=e^{(\sigma+j\omega)T}=e^{\sigma T}e^{j\omega T}
+\]
 
-实轴上虚部为零，故 \(z=e^{\sigma T}\) 始终是正实数。负实半轴压缩到 0 与 1 之间，原点变成 1，正实半轴映到 1 以外。
+沿实轴移动只改变半径，沿平行虚轴的直线移动只改变辐角。半径永远为正。
 
-## 结论与核对
+**第 2 步**　实轴上虚部为零，故 \(z=e^{\sigma T}\) 始终是正实数。
+
+**第 3 步**　负实半轴压缩到 0 与 1 之间，原点变成 1，正实半轴映到 1 以外。
+
+## 作答
 
 像为正实轴，有限 \(s\) 到不了 \(z=0\)。
 

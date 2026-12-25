@@ -1,36 +1,58 @@
 {
   "title": "二阶系统通带落在哪里",
-  "description": "北京工业大学 2021 年 · 第7题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 7 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 7 题（2 分）
 
-已知 \(H(s)=s/(s^2+3s+2)\)，判断滤波类型。
+从下列四个备选答案中选出正确答案。
 
-![二阶系统通带落在哪里](/images/signal819/papers/paper-01-07.svg)
-
-<div class="solve-flow" aria-label="推导顺序"><span>直流为零</span><span>中频出现峰值</span><span>高频衰减</span></div>
-
-## 原理与推导
-
-分母分解成 \((s+1)(s+2)\)，分子在直流处为零。频率很高时分母比分子多一阶，幅度也趋向零。中间频率有非零响应。为了找到最强处，把模平方的分子分母同除以 \(\omega^2\)。
+已知连续时间系统的系统函数如下，则其幅频特性响应所属类型为______。
 
 \[
-|H(j\omega)|^2=\frac{1}{\omega^2+5+4/\omega^2}
+H(s)=\frac{s}{s^2+3s+2}
 \]
 
-正频率上分母在 \(\omega^2=2\) 最小。
+**A.** 低通
 
-## 结论与核对
+**B.** 高通
 
-选 C，带通。峰值在 \(\sqrt2\) rad/s，增益为 \(1/3\)。若把分子改成常数，直流零点就会消失。
+**C.** 带通
+
+**D.** 带阻
+
+## 解题过程
+
+**第 1 步**　令 \(s=j\omega\)，先求幅值平方。
+
+\[
+H(j\omega)=\frac{j\omega}{2-\omega^2+j3\omega}
+\]
+
+\[
+|H(j\omega)|^2=\frac{\omega^2}{\omega^4+5\omega^2+4}
+\]
+
+**第 2 步**　直流处分子为零。高频时分母比分子高两阶，幅值也趋于零。由此排除低通、高通和带阻。
+
+**第 3 步**　再检验中间频段。令 \(v=\omega^2\)，求导找峰值。
+
+\[
+\frac{d}{dv}\frac{v}{v^2+5v+4}=\frac{4-v^2}{(v^2+5v+4)^2}
+\]
+
+导数在 \(v=2\) 处由正变负，此处幅值为三分之一。
+
+## 作答
+
+答 C。低频和高频被抑制，中间有通带。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-06/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-08/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-06/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-08/)

@@ -1,31 +1,61 @@
 {
   "title": "两条斜坡如何构成下降沿",
-  "description": "中南大学 2021 年 · 第一题(1)",
+  "description": "中南大学 2021 · 第一题(1) · 计算题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-31/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 计算题 · 第一题(1)
 
-画 \(f=2\delta(t+1)+2u(t)-(t-2)u(t-2)+(t-4)u(t-4)\)，\(u\) 为单位阶跃。
+\(\varepsilon(t)\) 表示单位阶跃信号，\(\delta(t)\) 表示单位冲激信号。
 
-![两条斜坡如何构成下降沿](/images/signal819/papers/paper-31-01.svg)
+\[
+\begin{aligned}&f(t)=2\delta(t+1)+2\varepsilon(t)\\&\quad -(t-2)\varepsilon(t-2)+(t-4)\varepsilon(t-4)\end{aligned}
+\]
 
-<div class="solve-flow" aria-label="推导顺序"><span>负一秒冲激</span><span>零至二秒平台</span><span>四秒归零</span></div>
+（1）画出 \(f(t)\) 的图像。
 
-## 原理与推导
+（2）画出 \(f(-1-2t)\) 的图像。
 
-负一秒有独立权重二的冲激。在零秒开启高度二的平台。第二秒启动负斜率斜坡，第四秒补入正斜率，使下降恰好停止。
+（3）写出 \(f(-1-2t)\) 的表达式。
+
+**本题各问**　**两条斜坡如何构成下降沿**　·　[反向压缩后的斜坡与冲激](/wiki/basics/signal-processing/paper-31-02/)　·　[把反折后的波形写成阶跃组合](/wiki/basics/signal-processing/paper-31-03/)
+
+## 解题过程
+
+**本问**　两条斜坡如何构成下降沿
+
+画
+
+\[
+\begin{aligned}&f=2\delta(t+1)+2u(t)\\&\quad -(t-2)u(t-2)+(t-4)u(t-4)\end{aligned}
+\]
+
+\(u\) 为单位阶跃。
+
+**第 1 步**　两个斜坡在时刻 2 和 4 依次开启。零到二秒只有常数项，二到四秒线性项使高度从 2 降至零，四秒以后两个斜率抵消。负一秒的冲激独立于这些普通函数段，须另标箭头及面积。
+
+**第 2 步**　负一秒有独立权重二的冲激。
+
+**第 3 步**　在零秒开启高度二的平台。
+
+**第 4 步**　第二秒启动负斜率斜坡，第四秒补入正斜率，使下降恰好停止。
+
+**第 5 步**
 
 \[
 f_{\rm reg}(t)=\begin{cases}2&0\le t<2\\4-t&2\le t<4\\0&\text{其他}\end{cases}
 \]
 
-## 结论与核对
+![两条斜坡如何构成下降沿](/images/signal819/papers/paper-31-01.svg)
+
+## 作答
 
 负一秒另画向上箭头标二。检查规则部分面积为矩形四加三角形二，共六。
 

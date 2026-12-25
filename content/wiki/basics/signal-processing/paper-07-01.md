@@ -1,29 +1,51 @@
 {
   "title": "压缩冲激的权重",
-  "description": "福州大学 2021 年 · 第一题第1小题",
+  "description": "福州大学 2021 · 第一题第1小题 · 计算题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-07/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 计算题 · 第一题第1小题
 
-求 \(\int_{-\infty}^\infty\cos(\pi t)\delta(3t-3)dt\)。
+计算
 
-<div class="solve-flow" aria-label="推导顺序"><span>落点为一</span><span>面积除三</span><span>余弦负峰</span></div>
+\[
+\int_{-\infty}^{+\infty}\cos(\pi t)\delta(3t-3)dt
+\]
 
-## 原理与推导
+## 解题过程
 
-先令冲激自变量为零，得到取样点一。再将 \(3(t-1)\) 作为积分变量，微元要除以三，因此冲激保留的面积只有三分之一。
+求
+
+\[
+\int_{-\infty}^\infty\cos(\pi t)\delta(3t-3)dt
+\]
+
+**第 1 步**　解抽取方程 \(3t-3=0\)，得 \(t=1\)。
+
+\[
+\delta(3t-3)=\tfrac13\delta(t-1)
+\]
+
+代入余弦得负一，再除以 3。
+
+**第 2 步**　先令冲激自变量为零，得到取样点一。
+
+**第 3 步**　再将 \(3(t-1)\) 作为积分变量，微元要除以三，因此冲激保留的面积只有三分之一。
+
+**第 4 步**
 
 \[
 I=\tfrac13\cos\pi=-\tfrac13
 \]
 
-## 结论与核对
+## 作答
 
 符号由余弦在取样点的值决定，幅度由自变量斜率的绝对值决定。
 

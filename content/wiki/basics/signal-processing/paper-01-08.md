@@ -1,34 +1,74 @@
 {
   "title": "左边序列的负号与收敛圆",
-  "description": "北京工业大学 2021 年 · 第8题",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 8 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 8 题（2 分）
 
-求 \(x[n]=-(-1/2)^nu[-n-1]\) 的双边 Z 变换和收敛域。
+从下列四个备选答案中选出正确答案。
 
-<div class="solve-flow" aria-label="推导顺序"><span>负下标</span><span>换正整数求和</span><span>检查公比</span><span>圆内收敛</span></div>
-
-## 原理与推导
-
-序列仅在负下标有值。令 \(m=-n\)，第一项从 1 起，公比是 \(-2z\)。
+已知离散时间信号如下，则其对应的 Z 变换为______。
 
 \[
-X(z)=-\sum_{m=1}^{\infty}(-2z)^m=\frac{z}{z+1/2}
+x(n)=-\left(-\frac12\right)^n u(-n-1)
 \]
 
-几何级数要求公比的模小于 1，因此在极点所在圆的内部收敛。
+**A.**
 
-## 结论与核对
+\[
+X(z)=\frac z{z-\tfrac12},\quad \lvert z\rvert>\tfrac12
+\]
 
-选 C，\(|z|<1/2\)。在原点附近展开首项为 \(2z\)，对应 \(x[-1]=2\)。同一分式若取外部，会给出另一串样点。
+**B.**
+
+\[
+X(z)=\frac z{z-\tfrac12},\quad \lvert z\rvert<\tfrac12
+\]
+
+**C.**
+
+\[
+X(z)=\frac z{z+\tfrac12},\quad \lvert z\rvert<\tfrac12
+\]
+
+**D.**
+
+\[
+X(z)=\frac z{z+\tfrac12},\quad \lvert z\rvert>\tfrac12
+\]
+
+## 解题过程
+
+**第 1 步**　记 \(a=-1/2\)。阶跃限定 \(n\le -1\)，所以求和上限是负一。
+
+\[
+X(z)=-\sum_{n=-\infty}^{-1}a^nz^{-n}
+\]
+
+**第 2 步**　令 \(m=-n\)，级数从 1 开始。
+
+\[
+X(z)=-\sum_{m=1}^{\infty}(z/a)^m
+\]
+
+公比模必须小于 1，因此只可能选 B 或 C。
+
+**第 3 步**　用首项除以一减公比，保留最外面的负号。
+
+\[
+X(z)=-\frac{z/a}{1-z/a}=\frac z{z-a}=\frac z{z+1/2}
+\]
+
+## 作答
+
+答 C。极点为负二分之一，收敛域在半径二分之一的圆内。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-07/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-09/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-07/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-09/)

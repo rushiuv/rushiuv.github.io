@@ -1,2 +1,8 @@
-{{- $opts := dict "output" "mathml" "displayMode" (eq .Type "block") -}}
+{{- $display := eq .Type "block" -}}
+{{- if and (eq .Type "inline") .Page.Params.question_bank -}}
+  {{- if or (gt (len .Inner) 26) (findRE `\\(d?frac|tfrac|sum|prod|int|begin|lim|overset|underbrace|overbrace|binom)\b` .Inner) -}}
+    {{- $display = true -}}
+  {{- end -}}
+{{- end -}}
+{{- $opts := dict "output" "mathml" "displayMode" $display -}}
 {{- transform.ToMath .Inner $opts -}}

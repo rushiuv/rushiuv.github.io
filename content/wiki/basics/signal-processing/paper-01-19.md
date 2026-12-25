@@ -1,34 +1,42 @@
 {
   "title": "没有给收敛域也能判断因果吗",
-  "description": "北京工业大学 2021 年 · 第18题(1)",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 18 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 18 题（3 分）
 
-系统函数为 \((z^3-2z^2+z)/(z^2+z/4+1/8)\)，不提供收敛域。能否确定因果性？
-
-<div class="solve-flow" aria-label="推导顺序"><span>比较次数</span><span>发现正幂</span><span>出现超前</span><span>排除因果</span></div>
-
-## 原理与推导
-
-因果序列从零下标起，在无穷远附近的展开只能出现常数和负幂。这里分子次数比分母大一，长除第一项就留下 \(z\)。
+某离散时间系统的系统函数如下。在不确定其收敛域的情况下，______（能或不能）判断其因果特性，理由是______。
 
 \[
-\lim_{z\to\infty}H(z)/z=1
+H(z)=\frac{z^3-2z^2+z}{z^2+\tfrac14z+\tfrac18}
 \]
 
-即使选最外层收敛区，也无法消除这个超前项。
+## 解题过程
 
-## 结论与核对
+**第 1 步**　因果响应只含非负时刻的样值。它的 Z 变换在无穷远处趋于有限的首项。
 
-能判断，系统非因果。用一个延迟去乘该分式会改变系统，不能在判断前随手补上。
+\[
+H(z)=h[0]+h[1]z^{-1}+\cdots
+\]
+
+**第 2 步**　检查题给有理式，分子次数比分母高一。长除的前两项为
+
+\[
+H(z)=z-\tfrac94+O(z^{-1})
+\]
+
+**第 3 步**　即使取最外侧收敛域，也出现对应 \(n=-1\) 的超前项。其他收敛域又不延伸到无穷远，均不符合因果条件。
+
+## 作答
+
+填“能”和“系统函数在无穷远处有极点，系统必为非因果”。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-18/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-20/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-18/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-21/)

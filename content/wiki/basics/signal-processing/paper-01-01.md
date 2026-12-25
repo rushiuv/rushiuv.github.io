@@ -1,34 +1,62 @@
 {
-  "title": "经典解为什么从零正时刻开始",
-  "description": "北京工业大学 2021 年 · 第1题",
+  "title": "经典法求解时怎样选择初始状态",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 选择题 · 第 1 题（2 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 选择题 · 第 1 题（2 分）
 
-LTI 系统在零时刻接入输入。用常系数微分方程的经典法求接入后的响应，确定齐次解系数时用哪个时刻的状态？
+从下列四个备选答案中选出正确答案。
 
-<div class="solve-flow" aria-label="推导顺序"><span>开关前储能</span><span>跨零积分</span><span>右侧初值</span><span>匹配通解</span></div>
+LTI 系统中的初始状态（或条件）有零负和零正之分。数学上在用经典法解微分方程时用到的“0”状态（或条件）通常是指 LTI 系统中的______状态（或条件）。
 
-## 原理与推导
+**A.** \(0_+\)
 
-零负记录开关动作前的储能。经典法在开关动作后的开区间求通解，要把右侧解延续到起点，所以匹配右极限。举例来说，若 \(y'+ay=\delta(t)\)，在零点两侧积分，有限的 \(ay\) 积分趋零，导数留下跳变量。
+**B.** \(0_-\)
+
+**C.** \(0\)
+
+**D.** \(0_-\) 和 \(0_+\)
+
+## 解题过程
+
+**第 1 步**　把求解区间定在输入接入后的 \(t>0\)。以一阶方程为例，把解写成特解和齐次解之和。
+
+\[
+y(t)=y_p(t)+Ce^{-at}
+\]
+
+**第 2 步**　从求解区间内部向零点取极限，代入并移项。
+
+\[
+y(0^+)=y_p(0^+)+C
+\]
+
+\[
+C=y(0^+)-y_p(0^+)
+\]
+
+**第 3 步**　检查能否直接用零负值。若输入含单位冲激，对方程跨零积分。
+
+\[
+y'+ay=\delta(t)
+\]
 
 \[
 y(0^+)-y(0^-)=1
 \]
 
-若此前静止，接入后的解是 \(e^{-at}\)，系数恰好等于跳变后的值。
+所以两侧状态未必相同。B 是开关前状态，C 没有区分左右，D 把两侧都列为定系数条件。
 
-## 结论与核对
+## 作答
 
-选 A，取 \(0^+\)。普通有界激励下状态常连续，两侧数值碰巧相同。遇到冲激，要先由方程求跳变。
+答 A。匹配右侧通解用零正初值。
 
 ---
 
-[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-02/)
+[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-02/)

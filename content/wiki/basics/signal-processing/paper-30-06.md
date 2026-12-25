@@ -1,25 +1,45 @@
 {
   "title": "延时多项式的拉普拉斯反变换",
-  "description": "中国石油大学 2021 年 · 第一题第5小题",
+  "description": "中国石油大学 2021 · 第一题第5小题 · 简答题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-30/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 简答题 · 第一题第5小题
+
+计算
+
+\[
+F(s)=\frac{(1-e^{-s})^2}{s}
+\]
+
+ 的单边拉普拉斯逆变换 \(f(t)\)。
+
+## 解题过程
 
 求 \(F(s)=(1-e^{-s})^2/s\) 的单边拉普拉斯反变换。
 
-<div class="solve-flow" aria-label="推导顺序"><span>平方展开</span><span>识别延时</span><span>累加阶跃</span></div>
+**第 1 步**　将平方展开后逐项除以 \(s\)。
 
-## 原理与推导
+\[
+F(s)=\frac1s-\frac{2e^{-s}}s+\frac{e^{-2s}}s
+\]
 
-先展开平方，三项的系数是 \(1,-2,1\)。基本对 \(1/s\) 对应单位阶跃。乘 \(e^{-as}\) 使这个阶跃延迟到 \(a\)，故三个跳变分别在 0、1、2 秒发生。
+每项都符合延迟阶跃的变换对，延迟量由指数中 \(-s\) 的系数给出。
 
-## 结论与核对
+**第 2 步**　先展开平方，三项的系数是 \(1,-2,1\)。
+
+**第 3 步**　基本对 \(1/s\) 对应单位阶跃。
+
+**第 4 步**　乘 \(e^{-as}\) 使这个阶跃延迟到 \(a\)，故三个跳变分别在 0、1、2 秒发生。
+
+## 作答
 
 \[
 f=u(t)-2u(t-1)+u(t-2)

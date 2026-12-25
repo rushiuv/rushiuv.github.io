@@ -1,25 +1,37 @@
 {
   "title": "反转后收敛域怎样变化",
-  "description": "四川大学 2020 年 · 第一题第6小题",
+  "description": "四川大学 2020 · 第一题第6小题 · 填空题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-20/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第一题第6小题
+
+因果信号 \(f(n)\) 的 Z 变换为 \(F(z)\)，\(|z|>5\)，则 \(f(-n)\) 的 Z 变换为＿＿。
+
+## 解题过程
 
 因果序列 \(f[n]\) 的变换 \(F(z)\) 收敛于 \(|z|>5\)，求 \(f[-n]\) 的变换。
 
-<div class="solve-flow" aria-label="推导顺序"><span>索引反号</span><span>变量取倒数</span><span>外域变内域</span></div>
+**第 1 步**　在双边求和式中令 \(m=-n\)。
 
-## 原理与推导
+\[
+\sum_n f[-n]z^{-n}=\sum_m f[m](1/z)^{-m}
+\]
 
-令 \(m=-n\) 后，变换和中的权重成为 \(z^m=(1/z)^{-m}\)。原变换的收敛条件也要代入同一个新变量。
+变换式和收敛条件里的变量都要换成倒数。
 
-## 结论与核对
+**第 2 步**　令 \(m=-n\) 后，变换和中的权重成为 \(z^m=(1/z)^{-m}\)。
+
+**第 3 步**　原变换的收敛条件也要代入同一个新变量。
+
+## 作答
 
 \[
 F(1/z),\qquad |z|<1/5

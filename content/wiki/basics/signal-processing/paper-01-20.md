@@ -1,34 +1,42 @@
 {
   "title": "为什么最外层区域也救不了超前项",
-  "description": "北京工业大学 2021 年 · 第18题(2)",
+  "description": "北京工业大学 2021 · 822 信号与系统 · 填空题 · 第 18 题（3 分）",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
   "exam": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第 18 题（3 分）
 
-继续考察分子为 \(z(z-1)^2\)、分母为 \(z^2+z/4+1/8\) 的系统，解释其他收敛域是否可能使其因果。
+某离散时间系统的系统函数如下。在不确定其收敛域的情况下，______（能或不能）判断其因果特性，理由是______。
 
-<div class="solve-flow" aria-label="推导顺序"><span>两极点同模</span><span>内区向左</span><span>外区仍有提前项</span></div>
+\[
+H(z)=\frac{z^3-2z^2+z}{z^2+\tfrac14z+\tfrac18}
+\]
 
-## 原理与推导
+## 解题过程
 
-两极点为 \((-1\pm j\sqrt7)/8\)，半径均为 \(\sqrt2/4\)，没有中间环带。内侧展开对应左边序列。外侧长除则有
+**第 1 步**　因果响应只含非负时刻的样值。它的 Z 变换在无穷远处趋于有限的首项。
+
+\[
+H(z)=h[0]+h[1]z^{-1}+\cdots
+\]
+
+**第 2 步**　检查题给有理式，分子次数比分母高一。长除的前两项为
 
 \[
 H(z)=z-\tfrac94+O(z^{-1})
 \]
 
-其中 \(z\) 对应 \(\delta[n+1]\)，卷积输出要读取 \(x[n+1]\)。
+**第 3 步**　即使取最外侧收敛域，也出现对应 \(n=-1\) 的超前项。其他收敛域又不延伸到无穷远，均不符合因果条件。
 
-## 结论与核对
+## 作答
 
-内侧不含无穷远，外侧在无穷远仍有极点。仅仅看到收敛区向外延伸，不能替代检查无穷远是否有限。
+填“能”和“系统函数在无穷远处有极点，系统必为非因果”。
 
 ---
 
-[← 上一问](/wiki/basics/signal-processing/paper-01-19/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一问 →](/wiki/basics/signal-processing/paper-01-21/)
+[← 上一题](/wiki/basics/signal-processing/paper-01-18/)　[全卷目录](/wiki/basics/signal-processing/paper-01/)　[多校试题](/wiki/basics/signal-processing/papers/)　[下一题 →](/wiki/basics/signal-processing/paper-01-21/)

@@ -13,7 +13,7 @@
 ## 第一题
 
 - [第1小题　恒压串联电阻时的二极管温漂](/wiki/basics/signal-processing/paper-02-01/)
-- [第2小题　从负阈值和零偏截止认出沟道类型](/wiki/basics/signal-processing/paper-02-02/)
+- [第2小题　由转移特性识别场效应管](/wiki/basics/signal-processing/paper-02-02/)
 - [第3小题　差分放大器怎样抑制共同温漂](/wiki/basics/signal-processing/paper-02-03/)
 - [第4小题　电阻反馈与单级放大器的稳定性](/wiki/basics/signal-processing/paper-02-04/)
 - [第5小题　乙类推挽为何省静态功耗](/wiki/basics/signal-processing/paper-02-05/)

@@ -1,25 +1,45 @@
 {
   "title": "抽样点被积分上限扫过",
-  "description": "四川大学 2020 年 · 第一题第1小题",
+  "description": "四川大学 2020 · 第一题第1小题 · 填空题",
   "layout": "signal-practice",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "question_bank": true,
-  "exam": true
+  "exam": true,
+  "exam_revised": true,
+  "typed_stem": true
 }
 
 [全卷目录](/wiki/basics/signal-processing/paper-20/)　[多校试题](/wiki/basics/signal-processing/papers/)
 
-## 题意
+## 填空题 · 第一题第1小题
 
-求 \(\int_{-\infty}^t\sin(\pi\tau)\delta(2\tau-1)d\tau\)。
+\[
+\int_{-\infty}^t\sin\pi\tau\cdot\delta(2\tau-1)d\tau=
+\]
 
-<div class="solve-flow" aria-label="推导顺序"><span>缩放冲激</span><span>取正弦峰值</span><span>积分成阶跃</span></div>
+＿＿。
 
-## 原理与推导
+## 解题过程
 
-将冲激变为 \(\delta(\tau-1/2)/2\)，它在半秒处取到正弦峰值 1。上限扫过该点前没有面积，扫过后留下半个单位面积。
+求
 
-## 结论与核对
+\[
+\int_{-\infty}^t\sin(\pi\tau)\delta(2\tau-1)d\tau
+\]
+
+**第 1 步**　先将冲激写成单位斜率的形式。若根落在积分区间内部，抽取公式为
+
+\[
+\int g(t)\delta(at-b)\,dt=\frac{g(b/a)}{|a|}
+\]
+
+若根在区间外，该项为零。端点要按题目的阶跃约定另判。
+
+**第 2 步**　将冲激变为 \(\delta(\tau-1/2)/2\)，它在半秒处取到正弦峰值 1。
+
+**第 3 步**　上限扫过该点前没有面积，扫过后留下半个单位面积。
+
+## 作答
 
 \[
 \tfrac12u(t-1/2)
