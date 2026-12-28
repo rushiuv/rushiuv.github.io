@@ -2,7 +2,22 @@
 &lt;/p>
 &lt;p>铜排穿过电流传感器 · AI 示意图&lt;/p>
 &lt;p>做了这么多年的磁传感器芯片，我有时候会想，中学物理课上学过的东西，怎么越做越复杂了？&lt;/p>
-&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>管脚兼容替代实战：TMR 芯片对标 AMR，迁移到底要改什么</title><link>https://sensor.fans/posts/wechat-q9cmo5namlgnkuu6ghrqfa/</link><pubDate>Sun, 18 Oct 2026 11:00:00 +0800</pubDate><guid>https://sensor.fans/posts/wechat-q9cmo5namlgnkuu6ghrqfa/</guid><description>&lt;p>&lt;img src="images/001-51afaccd23.png" alt="文章插图 1" loading="lazy" decoding="async">
+&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉</title><link>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3562ef72ad82b1e9eeabb32f25b8eee2.png" alt="一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>我把这消息翻成选型会上能听懂的话，大概是这样：&lt;/p>
+&lt;p>“这根手指，能换颗便宜点的吗？”&lt;/p>
+&lt;p>“可以试。拿你要夹的东西来。”&lt;/p>
+&lt;p>“你们不是卖编码器的吗？”&lt;/p>
+&lt;p>10 月 16 日，TDK 副总裁 Jung Do-hyung 在首尔 COEX 的人形机器人半导体会上说，TDK InvenSense 正在和机器人厂商开发这种方案。一块磁铁跟着关节转，一枚霍尔或 TMR 芯片在旁边读磁场，再算指节弯了多少。TDK 点名了手指。会上的说法也很实在，有些地方可以接受较低的测角精度，换小体积、低功耗和低成本。需要精密位置控制的关节，TDK 同时还在开发磁编码器。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上</title><link>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</link><pubDate>Wed, 09 Dec 2026 22:52:39 +0800</pubDate><guid>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/7c1f4cafbad14c59898382dbc5724aca.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>上周参加一场关节模组选型会，桌上摆着霍尔、AMR、TMR和电感方案。四家都说“能做中空”，可一问闭环精度，谁也接不住。&lt;/p>
+&lt;p>采购要价格，结构看尺寸，销售讲覆盖，控制端只关心装好后反馈够不够。同一句“能用”，四个意思。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来</title><link>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/964595874d25ab2d94eb8d984df55150.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>选型会最难结束的时刻，是几家供应商的资料都看完了，客户桌上的那个问题还没动：这个关节，到底选哪条？&lt;/p>
+&lt;p>一份资料讲霍尔，一份讲TMR，另一份说电感不用磁体。每份都有成立的理由，放在一起，却未必能直接比出谁更适合这台机器。&lt;/p></description></item><item><title>光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了</title><link>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/4917aff69ab8c7b8c613bd76d355c62f.jpg" alt="光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>一颗2×2毫米的角度传感器，凭什么去替灵巧手里的光学编码器？&lt;/p>
+&lt;p>Allegro在10月20日发布的人形机器人方案里，把CT310这颗TMR传感器和A33023霍尔角度传感器放到了手掌、手指这些微型关节的位置。它给出的理由，除了亚度级精度，还包括对污染、机械冲击和跳动的耐受能力。&lt;/p></description></item><item><title>管脚兼容替代实战：TMR 芯片对标 AMR，迁移到底要改什么</title><link>https://sensor.fans/posts/wechat-q9cmo5namlgnkuu6ghrqfa/</link><pubDate>Sun, 18 Oct 2026 11:00:00 +0800</pubDate><guid>https://sensor.fans/posts/wechat-q9cmo5namlgnkuu6ghrqfa/</guid><description>&lt;p>&lt;img src="images/001-51afaccd23.png" alt="文章插图 1" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>供应紧张的时候，最快的动作是找第二来源。&lt;/p>
 &lt;p>公开资料里有一组现成的例子：某国产 TMR 磁性编码器芯片，与某主流的 AMR 磁编码器芯片&lt;strong>封装与引脚定义一致&lt;/strong>，可以直接在原有板卡上做替换评估，不用重新设计 PCB。&lt;/p></description></item><item><title>当编码器变成机器人的「神经末梢」</title><link>https://sensor.fans/posts/dlkzfhsakerquhj43bqrvw/</link><pubDate>Sun, 11 Oct 2026 18:49:00 +0800</pubDate><guid>https://sensor.fans/posts/dlkzfhsakerquhj43bqrvw/</guid><description>&lt;p>ROBOTICS &amp;amp; SENSING / DEEP DIVE&lt;/p>

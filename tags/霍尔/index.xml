@@ -2,7 +2,27 @@
 &lt;/p>
 &lt;p>铜排穿过电流传感器 · AI 示意图&lt;/p>
 &lt;p>做了这么多年的磁传感器芯片，我有时候会想，中学物理课上学过的东西，怎么越做越复杂了？&lt;/p>
-&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>双极锁存霍尔：六对极6000rpm时1200个边沿的温漂账</title><link>https://sensor.fans/posts/ork9rdhwxomqjyae0vj7eg/</link><pubDate>Tue, 17 Nov 2026 13:19:10 +0800</pubDate><guid>https://sensor.fans/posts/ork9rdhwxomqjyae0vj7eg/</guid><description>&lt;p>在一台六对极、6000 rpm 的电机旁，KTH2502 这样的双极锁存霍尔每秒要给控制器交出1200个电平边沿。这条信号链有两笔误差账：计数器要防漏边沿，位置算法还要防边沿相位随磁场和电路条件移动。&lt;/p></description></item><item><title>Sensitec 推出 STK-GB/U8-S2：专为 HybridPACK Drive G2 设计的千安级无磁芯电流传感器</title><link>https://sensor.fans/posts/sensitec-stk-gb-u8-s2/</link><pubDate>Mon, 02 Nov 2026 13:06:00 +0800</pubDate><guid>https://sensor.fans/posts/sensitec-stk-gb-u8-s2/</guid><description>&lt;p>来源：Sensitec LinkedIn 发布（&lt;a href="https://lnkd.in/p/dGG3ub-D">原帖&lt;/a>）&lt;/p>
+&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>苏州医工所把霍尔传感器装进超声探头，我最佩服的是那根转轴</title><link>https://sensor.fans/posts/w1mzf6wju19pac_hji7lhw/</link><pubDate>Thu, 17 Dec 2026 00:32:27 +0800</pubDate><guid>https://sensor.fans/posts/w1mzf6wju19pac_hji7lhw/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/049d0e969d42ffe302a20d20f661093f.png" alt="苏州医工所把霍尔传感器装进超声探头，我最佩服的是那根转轴" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>做磁编码器的，看到一颗三轴霍尔装进了超声探头，还测到了小于 0.1°，我第一反应是去找磁铁。&lt;/p>
+&lt;p>翻到中国科学院苏州生物医学工程技术研究所这份专利的图 2，磁铁还没找着，我先看到了探头底下两排密密麻麻的阵元。&lt;/p></description></item><item><title>一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉</title><link>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3562ef72ad82b1e9eeabb32f25b8eee2.png" alt="一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>我把这消息翻成选型会上能听懂的话，大概是这样：&lt;/p>
+&lt;p>“这根手指，能换颗便宜点的吗？”&lt;/p>
+&lt;p>“可以试。拿你要夹的东西来。”&lt;/p>
+&lt;p>“你们不是卖编码器的吗？”&lt;/p>
+&lt;p>10 月 16 日，TDK 副总裁 Jung Do-hyung 在首尔 COEX 的人形机器人半导体会上说，TDK InvenSense 正在和机器人厂商开发这种方案。一块磁铁跟着关节转，一枚霍尔或 TMR 芯片在旁边读磁场，再算指节弯了多少。TDK 点名了手指。会上的说法也很实在，有些地方可以接受较低的测角精度，换小体积、低功耗和低成本。需要精密位置控制的关节，TDK 同时还在开发磁编码器。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上</title><link>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</link><pubDate>Wed, 09 Dec 2026 22:52:39 +0800</pubDate><guid>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/7c1f4cafbad14c59898382dbc5724aca.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>上周参加一场关节模组选型会，桌上摆着霍尔、AMR、TMR和电感方案。四家都说“能做中空”，可一问闭环精度，谁也接不住。&lt;/p>
+&lt;p>采购要价格，结构看尺寸，销售讲覆盖，控制端只关心装好后反馈够不够。同一句“能用”，四个意思。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来</title><link>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/964595874d25ab2d94eb8d984df55150.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>选型会最难结束的时刻，是几家供应商的资料都看完了，客户桌上的那个问题还没动：这个关节，到底选哪条？&lt;/p>
+&lt;p>一份资料讲霍尔，一份讲TMR，另一份说电感不用磁体。每份都有成立的理由，放在一起，却未必能直接比出谁更适合这台机器。&lt;/p></description></item><item><title>光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了</title><link>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/4917aff69ab8c7b8c613bd76d355c62f.jpg" alt="光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>一颗2×2毫米的角度传感器，凭什么去替灵巧手里的光学编码器？&lt;/p>
+&lt;p>Allegro在10月20日发布的人形机器人方案里，把CT310这颗TMR传感器和A33023霍尔角度传感器放到了手掌、手指这些微型关节的位置。它给出的理由，除了亚度级精度，还包括对污染、机械冲击和跳动的耐受能力。&lt;/p></description></item><item><title>从昆泰芯SPS展台说起，读懂编码器背后的德国认证</title><link>https://sensor.fans/posts/ya4s5i41v_tnf0nfqmy29w/</link><pubDate>Sat, 05 Dec 2026 11:12:44 +0800</pubDate><guid>https://sensor.fans/posts/ya4s5i41v_tnf0nfqmy29w/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/4e38e59b5a84f29f189fe3f59da5b4bb.jpg" alt="从昆泰芯SPS展台说起，读懂编码器背后的德国认证" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>德国纽伦堡的SPS展会刚刚结束。昆泰芯展台照片里，KTH71／KTH78旁边写着“Hall Encoder ICs”，也就是霍尔编码器芯片。KTH71的介绍上，还有两个醒目的词：High-precision、Self-calibration，高精度、自校准。&lt;/p></description></item><item><title>双极锁存霍尔：六对极6000rpm时1200个边沿的温漂账</title><link>https://sensor.fans/posts/ork9rdhwxomqjyae0vj7eg/</link><pubDate>Tue, 17 Nov 2026 13:19:10 +0800</pubDate><guid>https://sensor.fans/posts/ork9rdhwxomqjyae0vj7eg/</guid><description>&lt;p>在一台六对极、6000 rpm 的电机旁，KTH2502 这样的双极锁存霍尔每秒要给控制器交出1200个电平边沿。这条信号链有两笔误差账：计数器要防漏边沿，位置算法还要防边沿相位随磁场和电路条件移动。&lt;/p></description></item><item><title>Sensitec 推出 STK-GB/U8-S2：专为 HybridPACK Drive G2 设计的千安级无磁芯电流传感器</title><link>https://sensor.fans/posts/sensitec-stk-gb-u8-s2/</link><pubDate>Mon, 02 Nov 2026 13:06:00 +0800</pubDate><guid>https://sensor.fans/posts/sensitec-stk-gb-u8-s2/</guid><description>&lt;p>来源：Sensitec LinkedIn 发布（&lt;a href="https://lnkd.in/p/dGG3ub-D">原帖&lt;/a>）&lt;/p>
 &lt;figure style="margin:24px 0;">
 &lt;img alt="Sensitec STK-GB/U8-S2 系列宣传图" decoding="async" loading="eager" src="images/stk-gb-u8-s2.png"/>
 &lt;figcaption style="font-size:13px;line-height:1.8;color:#647482;text-align:center;">图：Sensitec STK-GB/U8-S2 系列宣传图（来源：Sensitec）&lt;/figcaption>

@@ -2,7 +2,19 @@
 &lt;/p>
 &lt;p>给你两个数。&lt;/p>
 &lt;p>第一个数是 37，表示已经转完了 37 圈。第二个数是 0.1°，表示这一圈刚刚开始。&lt;/p>
-&lt;p>两个数各自的校验都通过了。你敢把当前位置写成 37 圈加 0.1° 吗？&lt;/p></description></item><item><title>光编抗污染，信号恢复了，角度就准了吗</title><link>https://sensor.fans/posts/0aemeokfd13d1jxesy0k-w/</link><pubDate>Tue, 17 Nov 2026 13:16:15 +0800</pubDate><guid>https://sensor.fans/posts/0aemeokfd13d1jxesy0k-w/</guid><description>&lt;p>iC-Haus在SPS 2026参展预告中，展示了26位光学绝对编码器iC-RT2624。展会将于11月24日至26日在德国纽伦堡举行。相比26位这个数字，我更想聊它提到的“抗污染扫描”：码盘脏了以后，信号还能正常输出，与角度仍然准确，是两项需要分别验证的能力。&lt;/p></description></item><item><title>《KTH78修炼手册》：德国磁编做到21位，为什么这首歌还在唱磁铁和气隙？</title><link>https://sensor.fans/posts/t244u3knscguspcbu6tbva/</link><pubDate>Sat, 10 Oct 2026 13:31:00 +0800</pubDate><guid>https://sensor.fans/posts/t244u3knscguspcbu6tbva/</guid><description>&lt;p>ORIGINAL MUSIC · QQ 音乐&lt;/p>
+&lt;p>两个数各自的校验都通过了。你敢把当前位置写成 37 圈加 0.1° 吗？&lt;/p></description></item><item><title>24位编码器，有11位在抖， 为什么我还坚持全部读出来？</title><link>https://sensor.fans/posts/qyhpziammf_ijf6j7wdf7a/</link><pubDate>Wed, 16 Dec 2026 10:53:17 +0800</pubDate><guid>https://sensor.fans/posts/qyhpziammf_ijf6j7wdf7a/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/dde2b4b24fbf7dfcc3cf030a90bbc6fd.png" alt="24位编码器，有11位在抖， 为什么我还坚持全部读出来？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>如是有为 · 传感器工程随笔&lt;/p>
+&lt;p>角度解算 / 量化噪声 / 伺服控制&lt;/p>
+&lt;p>&lt;img src="https://sensor.fans/images/wx/18cf16fc3a0f99af6b26c81deb9da1ab.png" alt="24位编码器，有11位在抖， 为什么我还坚持全部读出来？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>题图｜iC-TW39 产品单页中的两种分辨率（原创示意，色块不代表固定的噪声位）。&lt;/p></description></item><item><title>磁环充磁一致性：同一块板换了只环，就这十几度过不去</title><link>https://sensor.fans/posts/xi24-cc3h8yq6gnthvpjag/</link><pubDate>Mon, 14 Dec 2026 08:57:28 +0800</pubDate><guid>https://sensor.fans/posts/xi24-cc3h8yq6gnthvpjag/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/d4a81daee0848e1da39377fffec51348.png" alt="磁环充磁一致性：同一块板换了只环，就这十几度过不去" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>假设两只磁环，同一个料号。旧环装上去，整圈能过。换上新环，校准也显示成功。可一拿基准编码器对拖，有一段怎么都过不了。&lt;/p>
+&lt;p>这时候要是有人说「再校一遍」，我会先伸手拦一下。&lt;strong>把这条误差曲线存下来。尤其是那一段，从第几度开始偏，过了第几度又回来。&lt;/strong> 再按一次，眼前这副样子就不一定找得回来了。&lt;/p></description></item><item><title>分得细、测得准、断电记得住：从iC-MUE看懂编码器参数</title><link>https://sensor.fans/posts/qsubpinqzu2fh77my8xsoq/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/qsubpinqzu2fh77my8xsoq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/969c6694ea924f14f6e1b0010fd0b347.png" alt="分得细、测得准、断电记得住：从iC-MUE看懂编码器参数" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>22位，一圈能分成419万多格。&lt;/p>
+&lt;p>这么细的编码器，测角精度是不是也到了360°除以419万的水平？如果产品还写着“绝对式”“支持多圈”，是不是连断电后的位置也不用操心了？&lt;/p></description></item><item><title>光编抗污染，信号恢复了，角度就准了吗</title><link>https://sensor.fans/posts/0aemeokfd13d1jxesy0k-w/</link><pubDate>Tue, 17 Nov 2026 13:16:15 +0800</pubDate><guid>https://sensor.fans/posts/0aemeokfd13d1jxesy0k-w/</guid><description>&lt;p>iC-Haus在SPS 2026参展预告中，展示了26位光学绝对编码器iC-RT2624。展会将于11月24日至26日在德国纽伦堡举行。相比26位这个数字，我更想聊它提到的“抗污染扫描”：码盘脏了以后，信号还能正常输出，与角度仍然准确，是两项需要分别验证的能力。&lt;/p></description></item><item><title>《KTH78修炼手册》：德国磁编做到21位，为什么这首歌还在唱磁铁和气隙？</title><link>https://sensor.fans/posts/t244u3knscguspcbu6tbva/</link><pubDate>Sat, 10 Oct 2026 13:31:00 +0800</pubDate><guid>https://sensor.fans/posts/t244u3knscguspcbu6tbva/</guid><description>&lt;p>ORIGINAL MUSIC · QQ 音乐&lt;/p>
 &lt;p>♫ KTH78修炼手册&lt;/p>
 &lt;p>已在 QQ 音乐发布，搜索完整歌名收听。&lt;/p>
 &lt;p>&lt;img src="https://sensor.fans/images/wx/cab5a901201dfffda80aa19e72258930.png" alt="《KTH78修炼手册》：德国磁编做到21位，为什么这首歌还在唱磁铁和气隙？" loading="lazy" decoding="async">

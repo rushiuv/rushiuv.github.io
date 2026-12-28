@@ -29,10 +29,73 @@
 &lt;p>这里容易漏掉一个条件：&lt;strong>一圈数到了 2000 次，不代表这一圈被均匀分成了 2000 份。&lt;/strong>&lt;/p></description></item><item><title>苏州医工所这张心电贴，我想给它多加一个测量通道</title><link>https://sensor.fans/posts/nysei4ddiyc1_hfktv7iga/</link><pubDate>Sat, 19 Dec 2026 02:59:58 +0800</pubDate><guid>https://sensor.fans/posts/nysei4ddiyc1_hfktv7iga/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3528d91d84c44a178519db68adb0acdf.jpg" alt="苏州医工所这张心电贴，我想给它多加一个测量通道" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>翻到苏州医工所这篇论文的图 4，我拿手挡住了上面那一排心电图。&lt;/p>
-&lt;p>单看下面两条呼吸曲线，黑的像一排小山，红的几乎贴着地面走。放开手再看上面，运动后那一根根红色尖峰，照样挺得很高。&lt;/p></description></item><item><title>印度首座商业规模烧结钕铁硼工厂正式启用</title><link>https://sensor.fans/posts/india-ndfeb-magnet-plant/</link><pubDate>Wed, 16 Dec 2026 08:08:00 +0800</pubDate><guid>https://sensor.fans/posts/india-ndfeb-magnet-plant/</guid><description>&lt;p>2026年12月14日，Midwest Energy位于印度海得拉巴附近Bollaram工业区的稀土永磁体工厂正式启用。&lt;strong>项目投资约25亿印度卢比，一期安装产能为年产500吨烧结钕铁硼磁体，面向汽车、风电及工业设备等市场。&lt;/strong>&lt;/p></description></item><item><title>圣邦、思瑞浦、纳芯微，第一颗上板容易，第二颗谁签字？</title><link>https://sensor.fans/posts/second-chip-signoff/</link><pubDate>Fri, 04 Dec 2026 12:40:56 +0800</pubDate><guid>https://sensor.fans/posts/second-chip-signoff/</guid><description>&lt;p>「运放都用他家的了，旁边那颗电源顺手也换了呗。采购还能再谈一轮价。」&lt;/p>
+&lt;p>单看下面两条呼吸曲线，黑的像一排小山，红的几乎贴着地面走。放开手再看上面，运动后那一根根红色尖峰，照样挺得很高。&lt;/p></description></item><item><title>手术机器人上电免回零、断电位置不丢：多圈编码器的这句话，是安全项不是便利项</title><link>https://sensor.fans/posts/d1xebv_1_oizxgczww3pka/</link><pubDate>Fri, 18 Dec 2026 10:51:13 +0800</pubDate><guid>https://sensor.fans/posts/d1xebv_1_oizxgczww3pka/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/136f3d5c96c5e08ceb6eeb0e799deee6.png" alt="手术机器人上电免回零、断电位置不丢：多圈编码器的这句话，是安全项不是便利项" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>“上电免回零，断电位置不丢。”&lt;/p>
+&lt;p>买多圈绝对值编码器时，这句话很容易被理解成省事：设备重新启动，少跑一次找零动作，早点恢复工作。&lt;/p>
+&lt;p>但把场景换成手术机器人，问题就变了。器械已经进入操作区域，电源突然中断，再恢复供电。此时控制器读到的角度，究竟对应现在的器械，还是断电前留在内存里的那个数字？&lt;/p></description></item><item><title>苏州医工所把霍尔传感器装进超声探头，我最佩服的是那根转轴</title><link>https://sensor.fans/posts/w1mzf6wju19pac_hji7lhw/</link><pubDate>Thu, 17 Dec 2026 00:32:27 +0800</pubDate><guid>https://sensor.fans/posts/w1mzf6wju19pac_hji7lhw/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/049d0e969d42ffe302a20d20f661093f.png" alt="苏州医工所把霍尔传感器装进超声探头，我最佩服的是那根转轴" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>做磁编码器的，看到一颗三轴霍尔装进了超声探头，还测到了小于 0.1°，我第一反应是去找磁铁。&lt;/p>
+&lt;p>翻到中国科学院苏州生物医学工程技术研究所这份专利的图 2，磁铁还没找着，我先看到了探头底下两排密密麻麻的阵元。&lt;/p></description></item><item><title>24位编码器，有11位在抖， 为什么我还坚持全部读出来？</title><link>https://sensor.fans/posts/qyhpziammf_ijf6j7wdf7a/</link><pubDate>Wed, 16 Dec 2026 10:53:17 +0800</pubDate><guid>https://sensor.fans/posts/qyhpziammf_ijf6j7wdf7a/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/dde2b4b24fbf7dfcc3cf030a90bbc6fd.png" alt="24位编码器，有11位在抖， 为什么我还坚持全部读出来？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>如是有为 · 传感器工程随笔&lt;/p>
+&lt;p>角度解算 / 量化噪声 / 伺服控制&lt;/p>
+&lt;p>&lt;img src="https://sensor.fans/images/wx/18cf16fc3a0f99af6b26c81deb9da1ab.png" alt="24位编码器，有11位在抖， 为什么我还坚持全部读出来？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>题图｜iC-TW39 产品单页中的两种分辨率（原创示意，色块不代表固定的噪声位）。&lt;/p></description></item><item><title>印度首座商业规模烧结钕铁硼工厂正式启用</title><link>https://sensor.fans/posts/india-ndfeb-magnet-plant/</link><pubDate>Wed, 16 Dec 2026 08:08:00 +0800</pubDate><guid>https://sensor.fans/posts/india-ndfeb-magnet-plant/</guid><description>&lt;p>2026年12月14日，Midwest Energy位于印度海得拉巴附近Bollaram工业区的稀土永磁体工厂正式启用。&lt;strong>项目投资约25亿印度卢比，一期安装产能为年产500吨烧结钕铁硼磁体，面向汽车、风电及工业设备等市场。&lt;/strong>&lt;/p></description></item><item><title>一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉</title><link>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/wp5p9ec8yopeqedawztdww/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3562ef72ad82b1e9eeabb32f25b8eee2.png" alt="一家卖高精度编码器的公司，开始帮机器人厂算，哪几颗高精度编码器可以省掉" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>我把这消息翻成选型会上能听懂的话，大概是这样：&lt;/p>
+&lt;p>“这根手指，能换颗便宜点的吗？”&lt;/p>
+&lt;p>“可以试。拿你要夹的东西来。”&lt;/p>
+&lt;p>“你们不是卖编码器的吗？”&lt;/p>
+&lt;p>10 月 16 日，TDK 副总裁 Jung Do-hyung 在首尔 COEX 的人形机器人半导体会上说，TDK InvenSense 正在和机器人厂商开发这种方案。一块磁铁跟着关节转，一枚霍尔或 TMR 芯片在旁边读磁场，再算指节弯了多少。TDK 点名了手指。会上的说法也很实在，有些地方可以接受较低的测角精度，换小体积、低功耗和低成本。需要精密位置控制的关节，TDK 同时还在开发磁编码器。&lt;/p></description></item><item><title>磁环充磁一致性：同一块板换了只环，就这十几度过不去</title><link>https://sensor.fans/posts/xi24-cc3h8yq6gnthvpjag/</link><pubDate>Mon, 14 Dec 2026 08:57:28 +0800</pubDate><guid>https://sensor.fans/posts/xi24-cc3h8yq6gnthvpjag/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/d4a81daee0848e1da39377fffec51348.png" alt="磁环充磁一致性：同一块板换了只环，就这十几度过不去" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>假设两只磁环，同一个料号。旧环装上去，整圈能过。换上新环，校准也显示成功。可一拿基准编码器对拖，有一段怎么都过不了。&lt;/p>
+&lt;p>这时候要是有人说「再校一遍」，我会先伸手拦一下。&lt;strong>把这条误差曲线存下来。尤其是那一段，从第几度开始偏，过了第几度又回来。&lt;/strong> 再按一次，眼前这副样子就不一定找得回来了。&lt;/p></description></item><item><title>Silica说在输出端测力矩：和电流估算比，缺的是同帧时戳</title><link>https://sensor.fans/posts/pcjdrt_bdll8vu4owcfqua/</link><pubDate>Sun, 13 Dec 2026 14:55:15 +0800</pubDate><guid>https://sensor.fans/posts/pcjdrt_bdll8vu4owcfqua/</guid><description>&lt;p>发布视频里，执行器被拿在手里展示；文案强调「更灵敏的执行器」和预购。对关节侧，真正要盯的不是形容词，而是力是在哪一端测出来的，以及它和角度读数是否落在同一时刻。&lt;/p></description></item><item><title>传感器公司上市：技术壁垒，怎么就成了自己的估值天花板？</title><link>https://sensor.fans/posts/xati20kagkb8okcnu8aviq/</link><pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/xati20kagkb8okcnu8aviq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/dfeff33653e6851fd9cb5c9aba6ec521.jpg" alt="传感器公司上市：技术壁垒，怎么就成了自己的估值天花板？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>资本市场特别喜欢一个词，叫技术壁垒。&lt;/p>
+&lt;p>技术越难，竞争对手越少，公司越值钱。这个逻辑听起来没什么问题。&lt;/p>
+&lt;p>但是做传感器的人可能有不同的感受。&lt;/p>
+&lt;p>有些技术壁垒是把竞争对手挡在门外，有些技术壁垒是把自己也锁在了屋里。&lt;/p></description></item><item><title>分得细、测得准、断电记得住：从iC-MUE看懂编码器参数</title><link>https://sensor.fans/posts/qsubpinqzu2fh77my8xsoq/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/qsubpinqzu2fh77my8xsoq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/969c6694ea924f14f6e1b0010fd0b347.png" alt="分得细、测得准、断电记得住：从iC-MUE看懂编码器参数" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>22位，一圈能分成419万多格。&lt;/p>
+&lt;p>这么细的编码器，测角精度是不是也到了360°除以419万的水平？如果产品还写着“绝对式”“支持多圈”，是不是连断电后的位置也不用操心了？&lt;/p></description></item><item><title>芯片设计：有些人玩着 AI，玩着玩着就把自己玩没了！</title><link>https://sensor.fans/posts/it2daenw-mt-cakfzxpzaa/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/it2daenw-mt-cakfzxpzaa/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3f651456ca3b017b61b5054e4093cdd4.jpg" alt="芯片设计：有些人玩着 AI，玩着玩着就把自己玩没了！" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>芯片设计   /   AI 时代&lt;/p>
+&lt;p>TECHNOLOGY &amp;amp; BUSINESS&lt;/p>
+&lt;p>最近跟人聊芯片设计。一个并非专业做模拟设计的人，靠 AI，用近乎许愿编程（Vibe Coding）的方式，把模拟电路做出来了。仿真结果还挺漂亮，言语之间颇有一种第四次工业革命就差他签字的兴奋。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上</title><link>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</link><pubDate>Wed, 09 Dec 2026 22:52:39 +0800</pubDate><guid>https://sensor.fans/posts/vtpxs7xnn14-st4vs4y42q/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/7c1f4cafbad14c59898382dbc5724aca.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>上周参加一场关节模组选型会，桌上摆着霍尔、AMR、TMR和电感方案。四家都说“能做中空”，可一问闭环精度，谁也接不住。&lt;/p>
+&lt;p>采购要价格，结构看尺寸，销售讲覆盖，控制端只关心装好后反馈够不够。同一句“能用”，四个意思。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来</title><link>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/964595874d25ab2d94eb8d984df55150.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>选型会最难结束的时刻，是几家供应商的资料都看完了，客户桌上的那个问题还没动：这个关节，到底选哪条？&lt;/p>
+&lt;p>一份资料讲霍尔，一份讲TMR，另一份说电感不用磁体。每份都有成立的理由，放在一起，却未必能直接比出谁更适合这台机器。&lt;/p></description></item><item><title>光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了</title><link>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/eqtbxi6jti_3__7ztrfrew/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/4917aff69ab8c7b8c613bd76d355c62f.jpg" alt="光编被赶出灵巧手，不是因为磁编更准，是因为它先脏了" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>一颗2×2毫米的角度传感器，凭什么去替灵巧手里的光学编码器？&lt;/p>
+&lt;p>Allegro在10月20日发布的人形机器人方案里，把CT310这颗TMR传感器和A33023霍尔角度传感器放到了手掌、手指这些微型关节的位置。它给出的理由，除了亚度级精度，还包括对污染、机械冲击和跳动的耐受能力。&lt;/p></description></item><item><title>同一颗 KTH71 既能在轴又能离轴：我盯着“即装即用”四个字看了半小时</title><link>https://sensor.fans/posts/xoddm_65gtwdatsinsbprw/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/xoddm_65gtwdatsinsbprw/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/c940e76e50a7f5a79a91926211e01d6e.png" alt="同一颗 KTH71 既能在轴又能离轴：我盯着“即装即用”四个字看了半小时" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>&lt;strong>“免标定”省掉的是一部分工序，误差还得有人算。&lt;/strong>&lt;/p>
+&lt;p>11月24日至26日的纽伦堡SPS刚结束。翻回昆泰芯的参展资料，磁编清单里的KTH71，让我又停在了“即装即用”这四个字上。&lt;/p></description></item><item><title>三家传感器企业冲A股：25位、机械多圈、0.01角秒，国产替代还要跨过客户验证</title><link>https://sensor.fans/posts/gutcckoivzsggqoqlek6ww/</link><pubDate>Sun, 06 Dec 2026 00:21:23 +0800</pubDate><guid>https://sensor.fans/posts/gutcckoivzsggqoqlek6ww/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/249319e4248d4385dd0561334d89f44a.jpg" alt="三家传感器企业冲A股：25位、机械多圈、0.01角秒，国产替代还要跨过客户验证" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>锐鹰传感、宜科股份、沃天科技，三家传感器企业的A股上市进程，让“国产替代”从技术介绍走进了资本市场的审视。&lt;/p>
+&lt;p>锐鹰近期走到上市辅导验收、拟申报科创板；宜科公开了创业板招股书；沃天此前已申报科创板，主营MEMS压力传感器。&lt;/p></description></item><item><title>客户说「板子坏了」，AE带回来的是什么？</title><link>https://sensor.fans/posts/5leg15tnkkygrhnpmhamqa/</link><pubDate>Sat, 05 Dec 2026 20:55:10 +0800</pubDate><guid>https://sensor.fans/posts/5leg15tnkkygrhnpmhamqa/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/6a1add1a44e1edb9fd5e34cc55c02749.jpg" alt="客户说「板子坏了」，AE带回来的是什么？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>看到一篇写AE离职的文章，里面有段对话。&lt;/p>
+&lt;p>「项目怎么没做完？」&lt;/p>
+&lt;p>「板子坏了。」&lt;/p>
+&lt;p>「哪里坏了？怎么坏的？」&lt;/p>
+&lt;p>「不知道。」&lt;/p>
+&lt;p>现场一时查不出根因，很正常。AE的价值，往往就在根因还没查出来的时候。他能不能把客户的一句「坏了」，变成研发今天就能动手查的问题？&lt;/p></description></item><item><title>豪威84亿买镭芯，下一代光源由谁来定规格？</title><link>https://sensor.fans/posts/2r96zvubmu7u1rb69kbs3g/</link><pubDate>Sat, 05 Dec 2026 20:37:09 +0800</pubDate><guid>https://sensor.fans/posts/2r96zvubmu7u1rb69kbs3g/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/17f3ce5f7b9d3c5c918558ca5e77eb88.jpg" alt="豪威84亿买镭芯，下一代光源由谁来定规格？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>12月4日，豪威披露拟收购镭芯，上交所当天发来问询函。我在收购公告里留意到一处细节。已经有客户出钱，请镭芯一起开发和验证下一代产品。&lt;/p>
+&lt;p>这比一笔现成的订单更值得看。采购一颗已经定型的激光器，买的是交付。肯出开发费，意味着客户愿意在产品定型前，就和镭芯一起定规格、排样品、做验证。等模块做出来以后，谁来供货这件事，往往早在这时就开始决定了。&lt;/p></description></item><item><title>从昆泰芯SPS展台说起，读懂编码器背后的德国认证</title><link>https://sensor.fans/posts/ya4s5i41v_tnf0nfqmy29w/</link><pubDate>Sat, 05 Dec 2026 11:12:44 +0800</pubDate><guid>https://sensor.fans/posts/ya4s5i41v_tnf0nfqmy29w/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/4e38e59b5a84f29f189fe3f59da5b4bb.jpg" alt="从昆泰芯SPS展台说起，读懂编码器背后的德国认证" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>德国纽伦堡的SPS展会刚刚结束。昆泰芯展台照片里，KTH71／KTH78旁边写着“Hall Encoder ICs”，也就是霍尔编码器芯片。KTH71的介绍上，还有两个醒目的词：High-precision、Self-calibration，高精度、自校准。&lt;/p></description></item><item><title>圣邦、思瑞浦、纳芯微，第一颗上板容易，第二颗谁签字？</title><link>https://sensor.fans/posts/second-chip-signoff/</link><pubDate>Fri, 04 Dec 2026 12:40:56 +0800</pubDate><guid>https://sensor.fans/posts/second-chip-signoff/</guid><description>&lt;p>「运放都用他家的了，旁边那颗电源顺手也换了呗。采购还能再谈一轮价。」&lt;/p>
 &lt;p>「行，BOM上我先填你的名字。」&lt;/p>
 &lt;p>「你填型号啊，填我名字干什么？」&lt;/p>
-&lt;p>「周一要过板。谁说能直接换，谁来签字。」&lt;/p></description></item><item><title>从昆泰芯SPS展台说起，读懂编码器背后的德国认证</title><link>https://sensor.fans/posts/50-encoders-tuv-consistency/</link><pubDate>Thu, 03 Dec 2026 18:30:12 +0800</pubDate><guid>https://sensor.fans/posts/50-encoders-tuv-consistency/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/bb66d51d67171e053ae06ef58d142643.webp" alt="50个编码器，谁签一致性？读懂德国认证" loading="lazy" decoding="async">
+&lt;p>「周一要过板。谁说能直接换，谁来签字。」&lt;/p></description></item><item><title>KTM5220 的 21 位和 KTH71 的 16 位都按同一个“一键自校准”——这一键按下去，基准是谁的？</title><link>https://sensor.fans/posts/obey60cuxsja8kgih_01fa/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/obey60cuxsja8kgih_01fa/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/bed0b1ed7650814d45345f885eaa2c56.jpg" alt="KTM5220 的 21 位和 KTH71 的 16 位都按同一个“一键自校准”——这一键按下去，基准是谁的？" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>今年11月24日至26日的纽伦堡SPS展会上，昆泰芯把KTM52/53、KTH71/78等磁编码器系列带到了欧洲客户面前。德国分销商MEV的同期介绍，把21位、自动校准和装机后的误差补偿放在了一起。&lt;/p></description></item><item><title>从昆泰芯SPS展台说起，读懂编码器背后的德国认证</title><link>https://sensor.fans/posts/50-encoders-tuv-consistency/</link><pubDate>Thu, 03 Dec 2026 18:30:12 +0800</pubDate><guid>https://sensor.fans/posts/50-encoders-tuv-consistency/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/bb66d51d67171e053ae06ef58d142643.webp" alt="50个编码器，谁签一致性？读懂德国认证" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>德国纽伦堡的SPS展会刚刚结束。昆泰芯展台照片里，KTH71／KTH78旁边写着“Hall Encoder ICs”，也就是霍尔编码器芯片。KTH71的介绍上，还有两个醒目的词：High-precision、Self-calibration，高精度、自校准。&lt;/p></description></item><item><title>SIL3编码器装上了，机器人可没跟着拿证</title><link>https://sensor.fans/posts/win36s-sil3-certificate/</link><pubDate>Thu, 03 Dec 2026 18:28:23 +0800</pubDate><guid>https://sensor.fans/posts/win36s-sil3-certificate/</guid><description>&lt;p>微信公众号｜如是有为&lt;/p>
 &lt;p>&lt;img src="https://sensor.fans/images/wx/d0b8a1f417992c48db796f1e989d9bf8.webp" alt="SIL3编码器装上了，机器人可没跟着拿证——主人公封面" loading="lazy" decoding="async">
@@ -63,7 +126,10 @@
 &lt;p>假设两只磁环，同一个料号。旧环装上去，整圈能过。换上新环，校准也显示成功。可一拿基准编码器对拖，有一段怎么都过不了。&lt;/p></description></item><item><title>分得细、测得准、断电记得住：从iC-MUE看懂编码器参数</title><link>https://sensor.fans/posts/ic-mue-encoder-parameters/</link><pubDate>Thu, 03 Dec 2026 17:16:14 +0800</pubDate><guid>https://sensor.fans/posts/ic-mue-encoder-parameters/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/3398fb301fc529f4bb33d48382efb353.webp" alt="主人公手转磁环，封面题字为22位就准、断电再转还认得" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>22位，一圈能分成419万多格。&lt;/p>
-&lt;p>这么细的编码器，测角精度是不是也到了360°除以419万的水平？如果产品还写着“绝对式”“支持多圈”，是不是连断电后的位置也不用操心了？&lt;/p></description></item><item><title>人形机器人关节模组为什么要配双编码器？</title><link>https://sensor.fans/posts/humanoid-joint-dual-encoder/</link><pubDate>Wed, 02 Dec 2026 14:26:43 +0800</pubDate><guid>https://sensor.fans/posts/humanoid-joint-dual-encoder/</guid><description>&lt;p>同样是谐波一体化关节，为什么有的样机一走、一受力就抖个不停，有的却能实现轻触式的柔顺交互，差距往往不在减速器本身，而在角度反馈这块，只在电机端装一只编码器的话，减速器后端的弹性形变是永远看不到的。&lt;strong>双编码器，就是给关节前后两端各装一套独立的角度感知，这也是当下人形机器人高性能关节用来解决传动误差的主流方案。&lt;/strong>&lt;/p></description></item><item><title>“这个关节不到200牛米”——我先问，这个数是电流算的，还是轴上测的？</title><link>https://sensor.fans/posts/joint-export-torque-measured/</link><pubDate>Wed, 02 Dec 2026 11:24:01 +0800</pubDate><guid>https://sensor.fans/posts/joint-export-torque-measured/</guid><description>&lt;p>微信公众号｜如是有为&lt;/p>
+&lt;p>这么细的编码器，测角精度是不是也到了360°除以419万的水平？如果产品还写着“绝对式”“支持多圈”，是不是连断电后的位置也不用操心了？&lt;/p></description></item><item><title>一家编码器企业冲刺科创板，一只安全编码器到底替系统省了什么</title><link>https://sensor.fans/posts/tuqubdwh_j8hapkqn0hpfq/</link><pubDate>Thu, 03 Dec 2026 11:34:23 +0800</pubDate><guid>https://sensor.fans/posts/tuqubdwh_j8hapkqn0hpfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/02dfe1a5b268d9e1ba7627dc5f3ebf6e.png" alt="一家编码器企业冲刺科创板，一只安全编码器到底替系统省了什么" loading="lazy" decoding="async">
+&lt;/p>
+&lt;p>一家编码器企业走到上市辅导验收，财经报道会追问收入、增长和市场份额。我更想把它刚发布的安全编码器拿出来，看一眼参数表。&lt;/p>
+&lt;p>11月29日，北京商报报道，浙江锐鹰传感IPO已辅导验收，拟申请在科创板上市。几天前，锐鹰发布WIN36S功能安全编码器，宣布取得TÜV的SIL3/PLe产品认证，并将其称为国内首个单编码器安全认证产品。&lt;/p></description></item><item><title>人形机器人关节模组为什么要配双编码器？</title><link>https://sensor.fans/posts/humanoid-joint-dual-encoder/</link><pubDate>Wed, 02 Dec 2026 14:26:43 +0800</pubDate><guid>https://sensor.fans/posts/humanoid-joint-dual-encoder/</guid><description>&lt;p>同样是谐波一体化关节，为什么有的样机一走、一受力就抖个不停，有的却能实现轻触式的柔顺交互，差距往往不在减速器本身，而在角度反馈这块，只在电机端装一只编码器的话，减速器后端的弹性形变是永远看不到的。&lt;strong>双编码器，就是给关节前后两端各装一套独立的角度感知，这也是当下人形机器人高性能关节用来解决传动误差的主流方案。&lt;/strong>&lt;/p></description></item><item><title>“这个关节不到200牛米”——我先问，这个数是电流算的，还是轴上测的？</title><link>https://sensor.fans/posts/joint-export-torque-measured/</link><pubDate>Wed, 02 Dec 2026 11:24:01 +0800</pubDate><guid>https://sensor.fans/posts/joint-export-torque-measured/</guid><description>&lt;p>微信公众号｜如是有为&lt;/p>
 &lt;p>&lt;img src="https://sensor.fans/images/wx/cecc1ff7bec0eef8a6b54eaacf46d8ea.webp" alt="主人公在关节台架前追问199牛米的测量来源" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>“我们这个不算，最大扭矩不到200牛米。”&lt;/p>
