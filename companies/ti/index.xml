@@ -2,7 +2,8 @@
 &lt;/p>
 &lt;p>铜排穿过电流传感器 · AI 示意图&lt;/p>
 &lt;p>做了这么多年的磁传感器芯片，我有时候会想，中学物理课上学过的东西，怎么越做越复杂了？&lt;/p>
-&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来</title><link>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/964595874d25ab2d94eb8d984df55150.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来" loading="lazy" decoding="async">
+&lt;p>比如测电流。串联一个电阻，量一下两端的电压，除以电阻值，电流就出来了。&lt;/p></description></item><item><title>芯片原厂培养销售新人，这条路可行吗？</title><link>https://sensor.fans/posts/3b1dw_if6as3xvi1ykkqoa/</link><pubDate>Wed, 16 Dec 2026 19:10:03 +0800</pubDate><guid>https://sensor.fans/posts/3b1dw_if6as3xvi1ykkqoa/</guid><description>&lt;p>我有一个预感，不一定对，但越来越强烈。&lt;/p>
+&lt;p>随着AI辅助芯片设计的到来，技术差距在拉近。这里说的不是技术不重要，而是技术会从差异化变量变成准入变量。当越来越多原厂都能把芯片做出来、参数做得差不多的时候，客户凭什么选你？&lt;/p></description></item><item><title>霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来</title><link>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://sensor.fans/posts/ty9enykfrto2w1iln61nfq/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/964595874d25ab2d94eb8d984df55150.jpg" alt="霍尔、AMR、TMR、电感都能选，关节采购会上谁把方案定下来" loading="lazy" decoding="async">
 &lt;/p>
 &lt;p>选型会最难结束的时刻，是几家供应商的资料都看完了，客户桌上的那个问题还没动：这个关节，到底选哪条？&lt;/p>
 &lt;p>一份资料讲霍尔，一份讲TMR，另一份说电感不用磁体。每份都有成立的理由，放在一起，却未必能直接比出谁更适合这台机器。&lt;/p></description></item><item><title>机器人关节的角度补偿，该补到电流采样，还是数据到达？</title><link>https://sensor.fans/posts/jyjsvcpkkip4leucs-jhsa/</link><pubDate>Mon, 02 Nov 2026 11:20:00 +0800</pubDate><guid>https://sensor.fans/posts/jyjsvcpkkip4leucs-jhsa/</guid><description>&lt;p>&lt;img src="https://sensor.fans/images/wx/2406c200b466688f5d085d016191fa31.png" alt="机器人关节的角度补偿，该补到电流采样，还是数据到达？" loading="lazy" decoding="async">
